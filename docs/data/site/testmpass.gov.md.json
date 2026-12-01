@@ -1,6 +1,6 @@
 {
   "host": "testmpass.gov.md",
-  "auditedAt": "2026-11-13T20:40:54.243Z",
+  "auditedAt": "2026-12-01T07:08:06.234Z",
   "url": "https://testmpass.gov.md/",
   "finalHost": "testmpass.gov.md",
   "status": null,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 66110
+  "durationMs": 66101
 }

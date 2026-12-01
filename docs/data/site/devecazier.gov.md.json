@@ -1,6 +1,6 @@
 {
   "host": "devecazier.gov.md",
-  "auditedAt": "2026-11-13T20:38:22.248Z",
+  "auditedAt": "2026-12-01T07:05:09.413Z",
   "url": "https://devecazier.gov.md/",
   "finalHost": "devecazier.gov.md",
   "status": null,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 66081
+  "durationMs": 66129
 }

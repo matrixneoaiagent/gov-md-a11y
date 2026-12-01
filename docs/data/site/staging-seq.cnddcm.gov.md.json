@@ -1,6 +1,6 @@
 {
   "host": "staging-seq.cnddcm.gov.md",
-  "auditedAt": "2026-11-13T20:38:15.346Z",
+  "auditedAt": "2026-12-01T07:05:55.635Z",
   "url": "https://staging-seq.cnddcm.gov.md/",
   "finalHost": "staging-seq.cnddcm.gov.md",
   "status": null,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 66114
+  "durationMs": 66098
 }

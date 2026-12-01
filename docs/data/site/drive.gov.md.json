@@ -1,6 +1,6 @@
 {
   "host": "drive.gov.md",
-  "auditedAt": "2026-11-13T20:37:46.049Z",
+  "auditedAt": "2026-12-01T07:05:22.392Z",
   "url": "http://drive.gov.md/",
   "finalHost": "drive.gov.md",
   "status": 301,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 46878
+  "durationMs": 46958
 }

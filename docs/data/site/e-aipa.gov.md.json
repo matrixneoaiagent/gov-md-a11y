@@ -1,6 +1,6 @@
 {
   "host": "e-aipa.gov.md",
-  "auditedAt": "2026-11-13T20:39:35.651Z",
+  "auditedAt": "2026-12-01T07:06:23.749Z",
   "url": "https://e-aipa.gov.md/home",
   "finalHost": "e-aipa.gov.md",
   "status": 200,
@@ -51,7 +51,7 @@
     "forms": 0,
     "requests": 10,
     "transferBytes": 1093553,
-    "domContentLoaded": 3198,
+    "domContentLoaded": 2334,
     "mobileOverflowPx": 70,
     "consoleErrors": [
       "ERROR e"
@@ -70,5 +70,5 @@
     "mobile": 55,
     "overall": 63
   },
-  "durationMs": 7786
+  "durationMs": 6100
 }

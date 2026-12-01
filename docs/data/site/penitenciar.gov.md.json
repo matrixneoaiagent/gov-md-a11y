@@ -1,6 +1,6 @@
 {
   "host": "penitenciar.gov.md",
-  "auditedAt": "2026-11-13T20:40:13.488Z",
+  "auditedAt": "2026-12-01T07:07:05.076Z",
   "url": "https://penitenciar.gov.md/",
   "finalHost": "penitenciar.gov.md",
   "status": 200,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Dec 30 16:32:49 2026 GMT"
+    "validTo": "Feb 28 16:32:49 2027 GMT"
   },
   "headers": {
     "content-type": "text/html; charset=UTF-8",
@@ -24,7 +24,7 @@
   "redirects": 0,
   "axe": {
     "version": "4.14.0",
-    "passes": 28,
+    "passes": 29,
     "incomplete": 1,
     "violations": [
       {
@@ -37,7 +37,7 @@
         "sample": [
           "a[href=\"#\"]",
           "a[href$=\"rss.xml\"]",
-          ".node--view-mode-teaser-5.node--type-article[data-history-node-id=\"10792\"] > .post-thumbnail > .field--name-field-image."
+          ".node--view-mode-teaser-5.node--type-article[data-history-node-id=\"10864\"] > .post-thumbnail > .field--name-field-image."
         ]
       },
       {
@@ -48,9 +48,9 @@
         "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
         "nodes": 11,
         "sample": [
-          ".active.owl-item > .item > div > .node--view-mode-slider-2.slider-2[data-history-node-id=\"10792\"] > .post-content > .pos",
-          ".node--view-mode-teaser-5.node--type-article[data-history-node-id=\"10792\"] > .post-content > .post-meta > .post-created",
-          ".node--view-mode-teaser-5.node--type-article[data-history-node-id=\"10773\"] > .post-content > .post-meta > .post-created"
+          ".active.owl-item > .item > div > .node--view-mode-slider-2.slider-2[data-history-node-id=\"10864\"] > .post-content > .pos",
+          ".node--view-mode-teaser-5.node--type-article[data-history-node-id=\"10864\"] > .post-content > .post-meta > .post-created",
+          ".node--view-mode-teaser-5.node--type-article[data-history-node-id=\"10863\"] > .post-content > .post-meta > .post-created"
         ]
       }
     ],
@@ -67,15 +67,15 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 0,
-    "nodes": 1446,
+    "nodes": 1444,
     "links": 255,
     "badLinkText": 0,
     "images": 89,
     "imagesNoAlt": 0,
     "forms": 1,
     "requests": 115,
-    "transferBytes": 1748295,
-    "domContentLoaded": 1976,
+    "transferBytes": 1805818,
+    "domContentLoaded": 1287,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -99,5 +99,5 @@
     "mobile": 100,
     "overall": 69
   },
-  "durationMs": 6575
+  "durationMs": 5391
 }

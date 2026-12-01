@@ -1,6 +1,6 @@
 {
   "host": "www.carabinier.gov.md",
-  "auditedAt": "2026-11-13T20:43:24.724Z",
+  "auditedAt": "2026-12-01T07:10:55.789Z",
   "url": "https://www.carabinier.gov.md/",
   "finalHost": "www.carabinier.gov.md",
   "status": 200,
@@ -85,8 +85,8 @@
     "imagesNoAlt": 0,
     "forms": 1,
     "requests": 229,
-    "transferBytes": 4542957,
-    "domContentLoaded": 2689,
+    "transferBytes": 4512429,
+    "domContentLoaded": 1932,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Mixed Content: The page at 'https://www.carabinier.gov.md/' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,",
@@ -108,5 +108,5 @@
     "mobile": 100,
     "overall": 64
   },
-  "durationMs": 7880
+  "durationMs": 6298
 }

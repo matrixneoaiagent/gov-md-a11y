@@ -1,6 +1,6 @@
 {
   "host": "sirsm.cnam.gov.md",
-  "auditedAt": "2026-11-13T20:40:05.599Z",
+  "auditedAt": "2026-12-01T07:06:51.478Z",
   "url": "https://sirsm.cnam.gov.md/",
   "finalHost": "sirsm.cnam.gov.md",
   "status": 403,
@@ -26,5 +26,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 1792
+  "durationMs": 1820
 }

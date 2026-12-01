@@ -1,6 +1,6 @@
 {
   "host": "www.cbn.mecc.gov.md",
-  "auditedAt": "2026-11-13T20:42:24.642Z",
+  "auditedAt": "2026-12-01T07:09:23.993Z",
   "url": "https://www.cbn.mecc.gov.md/",
   "finalHost": "www.cbn.mecc.gov.md",
   "status": 200,
@@ -89,8 +89,8 @@
     "imagesNoAlt": 5,
     "forms": 1,
     "requests": 116,
-    "transferBytes": 1122714,
-    "domContentLoaded": 1803,
+    "transferBytes": 1122712,
+    "domContentLoaded": 1828,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Mixed Content: The page at 'https://www.cbn.mecc.gov.md/' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,70",
@@ -112,5 +112,5 @@
     "mobile": 100,
     "overall": 45
   },
-  "durationMs": 6154
+  "durationMs": 6519
 }

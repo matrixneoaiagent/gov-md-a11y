@@ -1,21 +1,118 @@
 {
   "host": "www.gu.justice.gov.md",
-  "auditedAt": "2026-11-13T20:43:55.473Z",
-  "url": "http://www.gu.justice.gov.md/",
+  "auditedAt": "2026-12-01T07:10:24.465Z",
+  "url": "https://gu.justice.gov.md/User/site/login",
   "finalHost": "www.gu.justice.gov.md",
-  "status": 301,
-  "ok": false,
+  "status": 200,
+  "ok": true,
   "stub": false,
-  "error": "Error: page.goto: net::ERR_EMPTY_RESPONSE at http://www.gu.justice.gov.md/\nCall log:\n  - navigating to \"http://www.gu.justice.gov.md/\", waiting until \"domcontentloaded\"\n",
+  "error": null,
   "tls": {
     "ok": false,
     "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
   },
   "headers": {},
   "redirects": 1,
-  "axe": null,
-  "meta": null,
-  "flags": [],
-  "scores": null,
-  "durationMs": 2763
+  "axe": {
+    "version": "4.14.0",
+    "passes": 15,
+    "incomplete": 1,
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+        "nodes": 2,
+        "sample": [
+          "input[name=\"yt0\"]",
+          "a[href=\"?_run_as=client\"]"
+        ]
+      },
+      {
+        "id": "html-has-lang",
+        "impact": "serious",
+        "help": "<html> element must have a lang attribute",
+        "description": "Ensure every HTML document has a lang attribute",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=playwright",
+        "nodes": 1,
+        "sample": [
+          "html"
+        ]
+      },
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "help": "Links must have discernible text",
+        "description": "Ensure links have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+        "nodes": 1,
+        "sample": [
+          "li:nth-child(1) > a[href=\"/\"]:nth-child(1)"
+        ]
+      },
+      {
+        "id": "list",
+        "impact": "serious",
+        "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+        "description": "Ensure that lists are structured correctly",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=playwright",
+        "nodes": 1,
+        "sample": [
+          ".breadcrumb"
+        ]
+      }
+    ],
+    "impactCounts": {
+      "critical": 0,
+      "serious": 4,
+      "moderate": 0,
+      "minor": 0
+    }
+  },
+  "meta": {
+    "lang": "",
+    "title": "Ghișeul unic - Logare",
+    "hasViewport": false,
+    "hasDescription": false,
+    "h1": 0,
+    "nodes": 178,
+    "links": 13,
+    "badLinkText": 0,
+    "images": 0,
+    "imagesNoAlt": 0,
+    "forms": 2,
+    "requests": 62,
+    "transferBytes": 456154,
+    "domContentLoaded": 3067,
+    "mobileOverflowPx": 0,
+    "consoleErrors": [
+      "Failed to load resource: net::ERR_FAILED",
+      "Failed to load resource: net::ERR_FAILED",
+      "Failed to load resource: net::ERR_FAILED",
+      "Failed to load resource: net::ERR_FAILED",
+      "Failed to load resource: net::ERR_FAILED",
+      "Failed to load resource: net::ERR_FAILED",
+      "Failed to load resource: net::ERR_FAILED",
+      "Failed to load resource: net::ERR_FAILED",
+      "Failed to load resource: net::ERR_FAILED",
+      "Failed to load resource: net::ERR_FAILED"
+    ],
+    "failedRequests": []
+  },
+  "flags": [
+    "no-lang",
+    "no-viewport",
+    "no-h1",
+    "tls-error"
+  ],
+  "scores": {
+    "a11y": 74,
+    "security": 0,
+    "performance": 100,
+    "mobile": 100,
+    "overall": 62
+  },
+  "durationMs": 6845
 }

@@ -1,6 +1,6 @@
 {
   "host": "dev.mediu.gov.md",
-  "auditedAt": "2026-11-13T20:37:49.392Z",
+  "auditedAt": "2026-12-01T07:05:10.029Z",
   "url": "https://dev.mediu.gov.md/",
   "finalHost": "dev.mediu.gov.md",
   "status": 200,
@@ -130,8 +130,8 @@
     "imagesNoAlt": 0,
     "forms": 2,
     "requests": 166,
-    "transferBytes": 3903533,
-    "domContentLoaded": 1506,
+    "transferBytes": 3903557,
+    "domContentLoaded": 1079,
     "mobileOverflowPx": 830,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -160,5 +160,5 @@
     "mobile": 55,
     "overall": 51
   },
-  "durationMs": 7094
+  "durationMs": 5898
 }

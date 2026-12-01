@@ -1,6 +1,6 @@
 {
   "host": "sia.im.gov.md",
-  "auditedAt": "2026-11-13T20:41:13.503Z",
+  "auditedAt": "2026-12-01T07:07:52.618Z",
   "url": "https://sia.im.gov.md/login",
   "finalHost": "sia.im.gov.md",
   "status": 200,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Dec 19 07:16:46 2026 GMT"
+    "validTo": "Feb 17 10:43:46 2027 GMT"
   },
   "headers": {
     "content-type": "text/html; charset=UTF-8",
@@ -93,8 +93,8 @@
     "imagesNoAlt": 0,
     "forms": 1,
     "requests": 17,
-    "transferBytes": 1250536,
-    "domContentLoaded": 1997,
+    "transferBytes": 1250537,
+    "domContentLoaded": 1481,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -115,5 +115,5 @@
     "mobile": 100,
     "overall": 74
   },
-  "durationMs": 6019
+  "durationMs": 5139
 }

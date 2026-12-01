@@ -1,6 +1,6 @@
 {
   "host": "mediere.gov.md",
-  "auditedAt": "2026-11-13T20:38:12.867Z",
+  "auditedAt": "2026-12-01T07:05:30.374Z",
   "url": "https://mediere.gov.md/",
   "finalHost": "mediere.gov.md",
   "status": 200,
@@ -121,7 +121,7 @@
     "forms": 1,
     "requests": 121,
     "transferBytes": 574353,
-    "domContentLoaded": 1568,
+    "domContentLoaded": 1173,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -144,5 +144,5 @@
     "mobile": 100,
     "overall": 57
   },
-  "durationMs": 6140
+  "durationMs": 5192
 }

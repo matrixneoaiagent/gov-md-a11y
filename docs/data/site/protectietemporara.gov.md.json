@@ -1,6 +1,6 @@
 {
   "host": "protectietemporara.gov.md",
-  "auditedAt": "2026-11-13T20:42:12.093Z",
+  "auditedAt": "2026-12-01T07:09:44.004Z",
   "url": "https://protectietemporara.gov.md/",
   "finalHost": "protectietemporara.gov.md",
   "status": 200,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Dec 15 11:31:43 2026 GMT"
+    "validTo": "Feb 12 19:57:17 2027 GMT"
   },
   "headers": {
     "content-type": "text/html; charset=UTF-8",
@@ -82,8 +82,8 @@
     "imagesNoAlt": 0,
     "forms": 1,
     "requests": 17,
-    "transferBytes": 169346,
-    "domContentLoaded": 1063,
+    "transferBytes": 154302,
+    "domContentLoaded": 758,
     "mobileOverflowPx": 25,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -103,5 +103,5 @@
     "mobile": 55,
     "overall": 76
   },
-  "durationMs": 4894
+  "durationMs": 4073
 }

@@ -1,6 +1,6 @@
 {
   "host": "www.evisa.gov.md",
-  "auditedAt": "2026-11-13T20:41:58.711Z",
+  "auditedAt": "2026-12-01T07:09:22.285Z",
   "url": "https://www.evisa.gov.md/",
   "finalHost": "www.evisa.gov.md",
   "status": 200,
@@ -8,11 +8,20 @@
   "stub": false,
   "error": null,
   "tls": {
-    "ok": false,
-    "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
+    "ok": true,
+    "error": null,
+    "validTo": "Jun  7 11:07:58 2027 GMT"
   },
-  "headers": {},
-  "redirects": 1,
+  "headers": {
+    "content-type": "text/html; charset=utf-8",
+    "strict-transport-security": "max-age=31536000",
+    "content-security-policy": "SELF",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "referrer-policy": null,
+    "permissions-policy": null
+  },
+  "redirects": 0,
   "axe": {
     "version": "4.14.0",
     "passes": 13,
@@ -74,8 +83,8 @@
     "imagesNoAlt": 1,
     "forms": 1,
     "requests": 23,
-    "transferBytes": 170908,
-    "domContentLoaded": 1506,
+    "transferBytes": 170890,
+    "domContentLoaded": 1938,
     "mobileOverflowPx": 570,
     "consoleErrors": [
       "Unrecognized Content-Security-Policy directive 'SELF'."
@@ -84,15 +93,14 @@
   },
   "flags": [
     "no-h1",
-    "mobile-overflow",
-    "tls-error"
+    "mobile-overflow"
   ],
   "scores": {
     "a11y": 70,
-    "security": 0,
+    "security": 90,
     "performance": 100,
     "mobile": 55,
-    "overall": 53
+    "overall": 76
   },
-  "durationMs": 5582
+  "durationMs": 5348
 }

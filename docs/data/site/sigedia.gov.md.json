@@ -1,6 +1,6 @@
 {
   "host": "sigedia.gov.md",
-  "auditedAt": "2026-11-13T20:39:33.959Z",
+  "auditedAt": "2026-12-01T07:07:49.740Z",
   "url": "https://sigedia.gov.md/",
   "finalHost": "sigedia.gov.md",
   "status": null,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 66122
+  "durationMs": 66090
 }

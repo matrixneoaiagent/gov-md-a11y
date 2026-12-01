@@ -1,6 +1,6 @@
 {
   "host": "msign.gov.md",
-  "auditedAt": "2026-11-13T20:40:57.951Z",
+  "auditedAt": "2026-12-01T07:07:43.470Z",
   "url": "https://msign.gov.md/#/",
   "finalHost": "msign.gov.md",
   "status": 200,
@@ -40,15 +40,15 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 1,
-    "nodes": 274,
+    "nodes": 275,
     "links": 21,
     "badLinkText": 0,
     "images": 1,
     "imagesNoAlt": 0,
     "forms": 0,
-    "requests": 102,
-    "transferBytes": 574308,
-    "domContentLoaded": 2412,
+    "requests": 103,
+    "transferBytes": 575632,
+    "domContentLoaded": 1819,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -66,5 +66,5 @@
     "mobile": 100,
     "overall": 90
   },
-  "durationMs": 5901
+  "durationMs": 4993
 }

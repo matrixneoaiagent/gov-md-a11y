@@ -1,6 +1,6 @@
 {
   "host": "mtender.gov.md",
-  "auditedAt": "2026-11-13T20:41:02.843Z",
+  "auditedAt": "2026-12-01T07:08:25.946Z",
   "url": "https://mtender.gov.md/",
   "finalHost": "mtender.gov.md",
   "status": 200,
@@ -84,8 +84,8 @@
     "imagesNoAlt": 0,
     "forms": 0,
     "requests": 40,
-    "transferBytes": 2637991,
-    "domContentLoaded": 1146,
+    "transferBytes": 2637993,
+    "domContentLoaded": 1285,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_BLOCKED_BY_RESPONSE.NotSameOrigin",
@@ -113,5 +113,5 @@
     "mobile": 100,
     "overall": 80
   },
-  "durationMs": 4646
+  "durationMs": 4852
 }

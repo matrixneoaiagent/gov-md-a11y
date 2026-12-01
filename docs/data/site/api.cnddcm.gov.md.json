@@ -1,6 +1,6 @@
 {
   "host": "api.cnddcm.gov.md",
-  "auditedAt": "2026-11-13T20:38:05.532Z",
+  "auditedAt": "2026-12-01T07:04:55.704Z",
   "url": "https://api.cnddcm.gov.md/",
   "finalHost": "api.cnddcm.gov.md",
   "status": 404,
@@ -13,18 +13,18 @@
     "validTo": "Jan  2 09:09:16 2027 GMT"
   },
   "headers": {
-    "content-type": null,
-    "strict-transport-security": "max-age=2592000",
+    "content-type": "text/html",
+    "strict-transport-security": "max-age=63072000",
     "content-security-policy": null,
     "x-content-type-options": null,
-    "x-frame-options": null,
+    "x-frame-options": "SAMEORIGIN",
     "referrer-policy": null,
-    "permissions-policy": null
+    "permissions-policy": "autoplay=(), camera=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), midi=(), payment=(), usb=(), interest-cohort=()"
   },
   "redirects": 0,
   "axe": null,
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 632
+  "durationMs": 786
 }

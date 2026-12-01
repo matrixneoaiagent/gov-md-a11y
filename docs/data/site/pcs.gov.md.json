@@ -1,6 +1,6 @@
 {
   "host": "pcs.gov.md",
-  "auditedAt": "2026-11-13T20:38:08.021Z",
+  "auditedAt": "2026-12-01T07:05:46.545Z",
   "url": "https://pcs.gov.md/",
   "finalHost": "pcs.gov.md",
   "status": 200,
@@ -26,5 +26,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 3454
+  "durationMs": 5424
 }

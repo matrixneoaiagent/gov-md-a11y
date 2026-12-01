@@ -1,6 +1,6 @@
 {
   "host": "www.mec.gov.md",
-  "auditedAt": "2026-11-13T20:43:44.494Z",
+  "auditedAt": "2026-12-01T07:11:11.706Z",
   "url": "https://www.mec.gov.md/",
   "finalHost": "www.mec.gov.md",
   "status": 200,
@@ -24,7 +24,7 @@
   "redirects": 0,
   "axe": {
     "version": "4.14.0",
-    "passes": 18,
+    "passes": 29,
     "incomplete": 2,
     "violations": [
       {
@@ -44,7 +44,7 @@
         "help": "Links must have discernible text",
         "description": "Ensure links have discernible text",
         "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
-        "nodes": 39,
+        "nodes": 40,
         "sample": [
           ".selected > .views-field-field-feature-image.views-field > .field-content > a",
           ".next > .views-field-field-feature-image.views-field > .field-content > a",
@@ -111,25 +111,26 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 1,
-    "nodes": 963,
+    "nodes": 964,
     "links": 236,
     "badLinkText": 9,
     "images": 54,
     "imagesNoAlt": 1,
     "forms": 1,
-    "requests": 189,
-    "transferBytes": 2808275,
-    "domContentLoaded": 1402,
+    "requests": 194,
+    "transferBytes": 3272635,
+    "domContentLoaded": 1100,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
       "Failed to load resource: net::ERR_FAILED",
-      "Failed to load resource: the server responded with a status of 400 ()",
-      "Refused to display 'https://www.facebook.com/' in a frame because it set 'X-Frame-Options' to 'deny'."
+      "Permissions policy violation: unload is not allowed in this document.",
+      "Permissions policy violation: unload is not allowed in this document.",
+      "Permissions policy violation: unload is not allowed in this document.",
+      "Failed to load resource: the server responded with a status of 404 ()",
+      "ErrorUtils caught an error:\n\nAsync request failed with error 404: A apărut o problemă. Lucrăm pentru a o rezolva în cel mai scurt timp. Poţi încerca din nou mai târziu. when requesting /platform/plugi"
     ],
-    "failedRequests": [
-      "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fplugins%2Fpage.php%3Fhref%3Dhttps%253A%252F%252Fww (net::ERR_BLOCKED_BY_RESPONSE)"
-    ]
+    "failedRequests": []
   },
   "flags": [
     "no-lang",
@@ -138,9 +139,9 @@
   "scores": {
     "a11y": 39,
     "security": 70,
-    "performance": 78,
+    "performance": 74,
     "mobile": 100,
-    "overall": 60
+    "overall": 59
   },
-  "durationMs": 6218
+  "durationMs": 5037
 }

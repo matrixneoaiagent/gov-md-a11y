@@ -1,6 +1,6 @@
 {
   "host": "essc.gov.md",
-  "auditedAt": "2026-11-13T20:39:43.437Z",
+  "auditedAt": "2026-12-01T07:06:29.849Z",
   "url": "https://essc.gov.md/",
   "finalHost": "essc.gov.md",
   "status": null,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 66088
+  "durationMs": 66095
 }

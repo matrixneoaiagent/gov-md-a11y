@@ -1,6 +1,6 @@
 {
   "host": "testccp.anta.gov.md",
-  "auditedAt": "2026-11-13T20:40:07.401Z",
+  "auditedAt": "2026-12-01T07:06:53.305Z",
   "url": "https://testccp.anta.gov.md/",
   "finalHost": "testccp.anta.gov.md",
   "status": 200,
@@ -60,7 +60,7 @@
     "forms": 1,
     "requests": 21,
     "transferBytes": 178411,
-    "domContentLoaded": 1356,
+    "domContentLoaded": 1180,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Mixed Content: The page at 'https://testccp.anta.gov.md/' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,70",
@@ -81,5 +81,5 @@
     "mobile": 100,
     "overall": 87
   },
-  "durationMs": 4554
+  "durationMs": 4434
 }

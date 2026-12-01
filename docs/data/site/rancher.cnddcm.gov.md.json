@@ -1,6 +1,6 @@
 {
   "host": "rancher.cnddcm.gov.md",
-  "auditedAt": "2026-11-13T20:39:24.895Z",
+  "auditedAt": "2026-12-01T07:06:45.753Z",
   "url": "https://rancher.cnddcm.gov.md/",
   "finalHost": "rancher.cnddcm.gov.md",
   "status": 403,
@@ -26,5 +26,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 2639
+  "durationMs": 2521
 }

@@ -1,6 +1,6 @@
 {
   "host": "www.etender.gov.md",
-  "auditedAt": "2026-11-13T20:42:39.114Z",
+  "auditedAt": "2026-12-01T07:09:10.505Z",
   "url": "http://www.etender.gov.md/",
   "finalHost": "www.etender.gov.md",
   "status": 301,
@@ -9,7 +9,7 @@
   "error": "TimeoutError: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"http://www.etender.gov.md/\", waiting until \"domcontentloaded\"\n",
   "tls": {
     "ok": false,
-    "error": "CERT_HAS_EXPIRED"
+    "error": "ERR_TLS_CERT_ALTNAME_INVALID"
   },
   "headers": {},
   "redirects": 1,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 46638
+  "durationMs": 46441
 }

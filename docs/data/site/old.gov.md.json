@@ -1,6 +1,6 @@
 {
   "host": "old.gov.md",
-  "auditedAt": "2026-11-13T20:42:05.181Z",
+  "auditedAt": "2026-12-01T07:09:38.537Z",
   "url": "https://old.gov.md/ro",
   "finalHost": "old.gov.md",
   "status": 200,
@@ -98,8 +98,8 @@
     "imagesNoAlt": 4,
     "forms": 1,
     "requests": 53,
-    "transferBytes": 22998675,
-    "domContentLoaded": 2348,
+    "transferBytes": 22998667,
+    "domContentLoaded": 1643,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -125,5 +125,5 @@
     "mobile": 100,
     "overall": 54
   },
-  "durationMs": 6911
+  "durationMs": 5467
 }

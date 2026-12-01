@@ -1,6 +1,6 @@
 {
   "host": "intern.epermis.border.gov.md",
-  "auditedAt": "2026-11-13T20:40:49.526Z",
+  "auditedAt": "2026-12-01T07:07:35.945Z",
   "url": "https://intern.epermis.border.gov.md/",
   "finalHost": "intern.epermis.border.gov.md",
   "status": 403,
@@ -26,5 +26,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 2921
+  "durationMs": 2562
 }

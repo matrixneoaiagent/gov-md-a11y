@@ -1,6 +1,6 @@
 {
   "host": "www.old.mf.gov.md",
-  "auditedAt": "2026-11-13T20:42:43.732Z",
+  "auditedAt": "2026-12-01T07:10:09.564Z",
   "url": "https://www.old.mf.gov.md/",
   "finalHost": "www.old.mf.gov.md",
   "status": 200,
@@ -15,7 +15,7 @@
   "redirects": 1,
   "axe": {
     "version": "4.14.0",
-    "passes": 28,
+    "passes": 31,
     "incomplete": 1,
     "violations": [
       {
@@ -37,7 +37,7 @@
         "help": "Links must have discernible text",
         "description": "Ensure links have discernible text",
         "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
-        "nodes": 10,
+        "nodes": 9,
         "sample": [
           "a[href$=\"fisc.md/\"][target=\"_blank\"]",
           "a[href$=\"customs.gov.md/\"]",
@@ -58,17 +58,6 @@
         ]
       },
       {
-        "id": "aria-prohibited-attr",
-        "impact": "serious",
-        "help": "Elements must only use permitted ARIA attributes",
-        "description": "Ensure ARIA attributes are not prohibited for an element's role",
-        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=playwright",
-        "nodes": 1,
-        "sample": [
-          "iframe"
-        ]
-      },
-      {
         "id": "frame-title",
         "impact": "serious",
         "help": "Frames must have an accessible name",
@@ -82,7 +71,7 @@
     ],
     "impactCounts": {
       "critical": 0,
-      "serious": 5,
+      "serious": 4,
       "moderate": 0,
       "minor": 0
     }
@@ -99,11 +88,18 @@
     "images": 16,
     "imagesNoAlt": 0,
     "forms": 1,
-    "requests": 57,
+    "requests": 62,
     "transferBytes": 1568739,
-    "domContentLoaded": 1279,
-    "mobileOverflowPx": 810,
-    "consoleErrors": [],
+    "domContentLoaded": 1445,
+    "mobileOverflowPx": 1596,
+    "consoleErrors": [
+      "Permissions policy violation: unload is not allowed in this document.",
+      "Permissions policy violation: unload is not allowed in this document.",
+      "Permissions policy violation: unload is not allowed in this document.",
+      "Permissions policy violation: unload is not allowed in this document.",
+      "Failed to load resource: the server responded with a status of 404 ()",
+      "ErrorUtils caught an error:\n\nAsync request failed with error 404: A apărut o problemă. Lucrăm pentru a o rezolva în cel mai scurt timp. Poţi încerca din nou mai târziu. when requesting /platform/plugi"
+    ],
     "failedRequests": [
       "https://chart.apis.google.com/chart?cht=lc&chtt=Rata+medie+ponderat%C4%83+a+dob%C3%AEnzii%2C+%25&chs=330x230&chxt=x,y&ch (net::ERR_BLOCKED_BY_ORB)",
       "https://chart.apis.google.com/chart?cht=lc&chtt=Rata+medie+ponderat%C4%83+a+dob%C3%AEnzii%2C+%25&chs=330x230&chxt=x,y&ch (net::ERR_BLOCKED_BY_ORB)"
@@ -116,11 +112,11 @@
     "tls-error"
   ],
   "scores": {
-    "a11y": 39,
+    "a11y": 42,
     "security": 0,
     "performance": 100,
     "mobile": 55,
-    "overall": 38
+    "overall": 39
   },
-  "durationMs": 5467
+  "durationMs": 5858
 }

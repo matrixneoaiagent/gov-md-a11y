@@ -1,6 +1,6 @@
 {
   "host": "essc.servicii.gov.md",
-  "auditedAt": "2026-11-13T20:39:28.825Z",
+  "auditedAt": "2026-12-01T07:06:24.063Z",
   "url": "https://essc.servicii.gov.md/",
   "finalHost": "essc.servicii.gov.md",
   "status": null,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 66106
+  "durationMs": 66123
 }

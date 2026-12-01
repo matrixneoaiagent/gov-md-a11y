@@ -1,6 +1,6 @@
 {
   "host": "barcelona.mfa.gov.md",
-  "auditedAt": "2026-11-13T20:38:05.503Z",
+  "auditedAt": "2026-12-01T07:04:59.342Z",
   "url": "https://barcelona.mfa.gov.md/",
   "finalHost": "barcelona.mfa.gov.md",
   "status": 200,
@@ -8,20 +8,11 @@
   "stub": false,
   "error": null,
   "tls": {
-    "ok": true,
-    "error": null,
-    "validTo": "Jan 20 06:50:32 2027 GMT"
+    "ok": false,
+    "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
   },
-  "headers": {
-    "content-type": "text/html",
-    "strict-transport-security": null,
-    "content-security-policy": null,
-    "x-content-type-options": null,
-    "x-frame-options": null,
-    "referrer-policy": null,
-    "permissions-policy": null
-  },
-  "redirects": 0,
+  "headers": {},
+  "redirects": 1,
   "axe": {
     "version": "4.14.0",
     "passes": 18,
@@ -65,15 +56,15 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 1,
-    "nodes": 587,
+    "nodes": 588,
     "links": 160,
     "badLinkText": 7,
     "images": 17,
     "imagesNoAlt": 0,
     "forms": 1,
     "requests": 128,
-    "transferBytes": 561261,
-    "domContentLoaded": 1561,
+    "transferBytes": 561224,
+    "domContentLoaded": 1739,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Mixed Content: The page at 'https://barcelona.mfa.gov.md/' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,7",
@@ -85,14 +76,15 @@
     ]
   },
   "flags": [
-    "vague-link-text"
+    "vague-link-text",
+    "tls-error"
   ],
   "scores": {
     "a11y": 76,
-    "security": 60,
+    "security": 0,
     "performance": 92,
     "mobile": 100,
-    "overall": 77
+    "overall": 62
   },
-  "durationMs": 5286
+  "durationMs": 6709
 }

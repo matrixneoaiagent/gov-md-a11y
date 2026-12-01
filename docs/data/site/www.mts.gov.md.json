@@ -1,6 +1,6 @@
 {
   "host": "www.mts.gov.md",
-  "auditedAt": "2026-11-13T20:40:51.517Z",
+  "auditedAt": "2026-12-01T07:08:30.083Z",
   "url": "https://www.mts.gov.md/",
   "finalHost": "www.mts.gov.md",
   "status": 200,
@@ -15,7 +15,7 @@
   "redirects": 1,
   "axe": {
     "version": "4.14.0",
-    "passes": 18,
+    "passes": 29,
     "incomplete": 2,
     "violations": [
       {
@@ -35,7 +35,7 @@
         "help": "Links must have discernible text",
         "description": "Ensure links have discernible text",
         "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
-        "nodes": 39,
+        "nodes": 40,
         "sample": [
           ".selected > .views-field-field-feature-image.views-field > .field-content > a",
           ".next > .views-field-field-feature-image.views-field > .field-content > a",
@@ -109,18 +109,19 @@
     "imagesNoAlt": 1,
     "forms": 1,
     "requests": 192,
-    "transferBytes": 3229765,
-    "domContentLoaded": 1526,
+    "transferBytes": 3272417,
+    "domContentLoaded": 1480,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
       "Failed to load resource: net::ERR_FAILED",
-      "Failed to load resource: the server responded with a status of 400 ()",
-      "Refused to display 'https://www.facebook.com/' in a frame because it set 'X-Frame-Options' to 'deny'."
+      "Permissions policy violation: unload is not allowed in this document.",
+      "Permissions policy violation: unload is not allowed in this document.",
+      "Permissions policy violation: unload is not allowed in this document.",
+      "Failed to load resource: the server responded with a status of 404 ()",
+      "ErrorUtils caught an error:\n\nAsync request failed with error 404: A apărut o problemă. Lucrăm pentru a o rezolva în cel mai scurt timp. Poţi încerca din nou mai târziu. when requesting /platform/plugi"
     ],
-    "failedRequests": [
-      "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fplugins%2Fpage.php%3Fhref%3Dhttps%253A%252F%252Fww (net::ERR_BLOCKED_BY_RESPONSE)"
-    ]
+    "failedRequests": []
   },
   "flags": [
     "no-lang",
@@ -134,5 +135,5 @@
     "mobile": 100,
     "overall": 42
   },
-  "durationMs": 6358
+  "durationMs": 6253
 }

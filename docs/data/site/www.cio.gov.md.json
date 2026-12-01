@@ -1,6 +1,6 @@
 {
   "host": "www.cio.gov.md",
-  "auditedAt": "2026-11-13T20:40:52.199Z",
+  "auditedAt": "2026-12-01T07:09:10.658Z",
   "url": "https://www.cio.gov.md/",
   "finalHost": "www.cio.gov.md",
   "status": 400,
@@ -26,5 +26,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 1076
+  "durationMs": 1650
 }

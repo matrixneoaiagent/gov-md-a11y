@@ -1,6 +1,6 @@
 {
   "host": "www.cnej.gov.md",
-  "auditedAt": "2026-11-13T20:40:38.707Z",
+  "auditedAt": "2026-12-01T07:08:19.011Z",
   "url": "https://www.cnej.gov.md/",
   "finalHost": "www.cnej.gov.md",
   "status": 200,
@@ -85,8 +85,8 @@
     "imagesNoAlt": 0,
     "forms": 1,
     "requests": 152,
-    "transferBytes": 2488838,
-    "domContentLoaded": 1696,
+    "transferBytes": 2215363,
+    "domContentLoaded": 1430,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -106,9 +106,9 @@
   "scores": {
     "a11y": 55,
     "security": 70,
-    "performance": 86,
+    "performance": 87,
     "mobile": 100,
     "overall": 69
   },
-  "durationMs": 6417
+  "durationMs": 5835
 }

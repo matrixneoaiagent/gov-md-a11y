@@ -1,6 +1,6 @@
 {
   "host": "rapoarte.siddcm.cnddcm.gov.md",
-  "auditedAt": "2026-11-13T20:41:12.893Z",
+  "auditedAt": "2026-12-01T07:07:52.067Z",
   "url": "https://rapoarte.siddcm.cnddcm.gov.md/",
   "finalHost": "rapoarte.siddcm.cnddcm.gov.md",
   "status": 401,
@@ -14,17 +14,17 @@
   },
   "headers": {
     "content-type": "text/html",
-    "strict-transport-security": null,
+    "strict-transport-security": "max-age=63072000",
     "content-security-policy": null,
     "x-content-type-options": null,
     "x-frame-options": null,
     "referrer-policy": null,
-    "permissions-policy": null
+    "permissions-policy": "autoplay=(), camera=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), midi=(), payment=(), usb=(), interest-cohort=()"
   },
   "redirects": 0,
   "axe": null,
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 610
+  "durationMs": 551
 }

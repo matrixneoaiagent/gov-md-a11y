@@ -1,6 +1,6 @@
 {
   "host": "www.ari.gov.md",
-  "auditedAt": "2026-11-13T20:40:50.631Z",
+  "auditedAt": "2026-12-01T07:07:24.679Z",
   "url": "https://www.ari.gov.md/",
   "finalHost": "www.ari.gov.md",
   "status": 200,
@@ -72,8 +72,8 @@
     "imagesNoAlt": 0,
     "forms": 1,
     "requests": 109,
-    "transferBytes": 347840,
-    "domContentLoaded": 1512,
+    "transferBytes": 296220,
+    "domContentLoaded": 1305,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Mixed Content: The page at 'https://www.ari.gov.md/' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700ital",
@@ -94,5 +94,5 @@
     "mobile": 100,
     "overall": 83
   },
-  "durationMs": 5345
+  "durationMs": 5069
 }

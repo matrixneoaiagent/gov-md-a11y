@@ -1,6 +1,6 @@
 {
   "host": "probatiune.gov.md",
-  "auditedAt": "2026-11-13T20:38:34.124Z",
+  "auditedAt": "2026-12-01T07:05:44.536Z",
   "url": "https://probatiune.gov.md/",
   "finalHost": "probatiune.gov.md",
   "status": 200,
@@ -24,8 +24,8 @@
   "redirects": 0,
   "axe": {
     "version": "4.14.0",
-    "passes": 23,
-    "incomplete": 2,
+    "passes": 28,
+    "incomplete": 1,
     "violations": [
       {
         "id": "button-name",
@@ -108,14 +108,18 @@
     "images": 5,
     "imagesNoAlt": 0,
     "forms": 2,
-    "requests": 69,
-    "transferBytes": 14195623,
-    "domContentLoaded": 1164,
+    "requests": 70,
+    "transferBytes": 14349070,
+    "domContentLoaded": 1375,
     "mobileOverflowPx": 7,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
       "Failed to load resource: net::ERR_FAILED",
       "Failed to load resource: net::ERR_FAILED",
+      "Permissions policy violation: unload is not allowed in this document.",
+      "Permissions policy violation: unload is not allowed in this document.",
+      "Permissions policy violation: unload is not allowed in this document.",
+      "Permissions policy violation: unload is not allowed in this document.",
       "Google Maps JavaScript API error: RefererNotAllowedMapError\nhttps://developers.google.com/maps/documentation/javascript/error-messages#referer-not-allowed-map-error\nYour site URL to be authorized: htt"
     ],
     "failedRequests": []
@@ -127,9 +131,9 @@
   "scores": {
     "a11y": 43,
     "security": 60,
-    "performance": 31,
+    "performance": 30,
     "mobile": 100,
     "overall": 55
   },
-  "durationMs": 5245
+  "durationMs": 5692
 }

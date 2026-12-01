@@ -1,6 +1,6 @@
 {
   "host": "s.cloud.gov.md",
-  "auditedAt": "2026-11-13T20:40:20.063Z",
+  "auditedAt": "2026-12-01T07:07:10.468Z",
   "url": "https://s.cloud.gov.md/",
   "finalHost": "s.cloud.gov.md",
   "status": 502,
@@ -26,5 +26,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 3797
+  "durationMs": 3584
 }

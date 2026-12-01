@@ -1,6 +1,6 @@
 {
   "host": "aee.gov.md",
-  "auditedAt": "2026-11-13T20:37:56.044Z",
+  "auditedAt": "2026-12-01T07:04:46.051Z",
   "url": "https://cned.gov.md/ro",
   "finalHost": "cned.gov.md",
   "status": 200,
@@ -96,8 +96,8 @@
     "imagesNoAlt": 0,
     "forms": 1,
     "requests": 197,
-    "transferBytes": 1230947,
-    "domContentLoaded": 1878,
+    "transferBytes": 1237717,
+    "domContentLoaded": 1905,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -123,5 +123,5 @@
     "mobile": 100,
     "overall": 67
   },
-  "durationMs": 9487
+  "durationMs": 9652
 }

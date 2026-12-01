@@ -1,6 +1,6 @@
 {
   "host": "www.antitrafic.gov.md",
-  "auditedAt": "2026-11-13T20:42:30.361Z",
+  "auditedAt": "2026-12-01T07:09:07.880Z",
   "url": "https://www.antitrafic.gov.md/",
   "finalHost": "www.antitrafic.gov.md",
   "status": 200,
@@ -10,116 +10,60 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Dec 16 12:35:45 2026 GMT"
+    "validTo": "Feb 14 12:35:52 2027 GMT"
   },
   "headers": {
     "content-type": "text/html",
     "strict-transport-security": null,
-    "content-security-policy": null,
-    "x-content-type-options": null,
-    "x-frame-options": null,
-    "referrer-policy": null,
+    "content-security-policy": "script-src 'nonce-Qj89RUHDqBe75A+/F3zuKg=='; style-src 'nonce-Qj89RUHDqBe75A+/F3zuKg=='; frame-ancestors 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "referrer-policy": "strict-origin-when-cross-origin",
     "permissions-policy": null
   },
   "redirects": 0,
   "axe": {
     "version": "4.14.0",
-    "passes": 26,
-    "incomplete": 2,
-    "violations": [
-      {
-        "id": "image-alt",
-        "impact": "critical",
-        "help": "Images must have alternative text",
-        "description": "Ensure <img> elements have alternative text or a role of none or presentation",
-        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright",
-        "nodes": 195,
-        "sample": [
-          "img[height=\"30\"]",
-          "img[src$=\"btn_search_ro.png\"]",
-          "img[height=\"89\"]"
-        ]
-      },
-      {
-        "id": "color-contrast",
-        "impact": "serious",
-        "help": "Elements must meet minimum color contrast ratio thresholds",
-        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
-        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
-        "nodes": 43,
-        "sample": [
-          "a[oldtitle=\"Prima\"]",
-          "a[href=\"sitemap.php?l=ro\"]",
-          "a[href=\"feedbacktxt.php?l=ro&idc=65\"]"
-        ]
-      },
-      {
-        "id": "link-name",
-        "impact": "serious",
-        "help": "Links must have discernible text",
-        "description": "Ensure links have discernible text",
-        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
-        "nodes": 20,
-        "sample": [
-          ".bg35 > a[onmouseout=\"MM_swapImgRestore()\"][href=\"#\"]",
-          ".logo1_ro > a[href=\"index.php?l=ro\"]",
-          ".logo_ro > a[href=\"index.php?l=ro\"]"
-        ]
-      },
-      {
-        "id": "html-has-lang",
-        "impact": "serious",
-        "help": "<html> element must have a lang attribute",
-        "description": "Ensure every HTML document has a lang attribute",
-        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=playwright",
-        "nodes": 1,
-        "sample": [
-          "html"
-        ]
-      }
-    ],
+    "passes": 6,
+    "incomplete": 0,
+    "violations": [],
     "impactCounts": {
-      "critical": 1,
-      "serious": 3,
+      "critical": 0,
+      "serious": 0,
       "moderate": 0,
       "minor": 0
     }
   },
   "meta": {
-    "lang": "",
-    "title": "Comitetul Naţional pentru Combaterea Traficului de Fiinţe Umane",
-    "hasViewport": false,
+    "lang": "en",
+    "title": "Un moment, vă rog…",
+    "hasViewport": true,
     "hasDescription": false,
-    "h1": 2,
-    "nodes": 1982,
-    "links": 138,
+    "h1": 0,
+    "nodes": 34,
+    "links": 0,
     "badLinkText": 0,
-    "images": 238,
-    "imagesNoAlt": 231,
-    "forms": 2,
-    "requests": 148,
-    "transferBytes": 1868994,
-    "domContentLoaded": 4865,
-    "mobileOverflowPx": 904,
+    "images": 0,
+    "imagesNoAlt": 0,
+    "forms": 0,
+    "requests": 2,
+    "transferBytes": 12904,
+    "domContentLoaded": 542,
+    "mobileOverflowPx": 0,
     "consoleErrors": [
-      "Mixed Content: The page at 'https://www.antitrafic.gov.md/' was loaded over HTTPS, but requested an insecure script 'http://www.youtube.com/iframe_api'. This request has been blocked; the content must"
+      "Failed to load resource: the server responded with a status of 404 ()"
     ],
-    "failedRequests": [
-      "http://www.youtube.com/iframe_api (mixed-content)"
-    ]
+    "failedRequests": []
   },
   "flags": [
-    "no-lang",
-    "no-viewport",
-    "many-h1",
-    "mobile-overflow"
+    "no-h1"
   ],
   "scores": {
-    "a11y": 28,
-    "security": 60,
-    "performance": 81,
-    "mobile": 55,
-    "overall": 45
+    "a11y": 100,
+    "security": 85,
+    "performance": 100,
+    "mobile": 100,
+    "overall": 96
   },
-  "durationMs": 10889
+  "durationMs": 3621
 }

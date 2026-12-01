@@ -1,6 +1,6 @@
 {
   "host": "statistica.gov.md",
-  "auditedAt": "2026-11-13T20:38:45.526Z",
+  "auditedAt": "2026-12-01T07:05:56.331Z",
   "url": "https://statistica.gov.md/ro",
   "finalHost": "statistica.gov.md",
   "status": 200,
@@ -59,7 +59,7 @@
         "help": "Elements must meet minimum color contrast ratio thresholds",
         "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
         "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
-        "nodes": 20,
+        "nodes": 22,
         "sample": [
           ".title_bns",
           "#keyimg_0 > div:nth-child(4)",
@@ -93,15 +93,15 @@
     "hasViewport": true,
     "hasDescription": true,
     "h1": 1,
-    "nodes": 2641,
-    "links": 374,
+    "nodes": 2487,
+    "links": 356,
     "badLinkText": 0,
     "images": 98,
     "imagesNoAlt": 90,
     "forms": 1,
     "requests": 151,
-    "transferBytes": 4455271,
-    "domContentLoaded": 5303,
+    "transferBytes": 4279867,
+    "domContentLoaded": 10627,
     "mobileOverflowPx": 14,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -123,9 +123,9 @@
   "scores": {
     "a11y": 25,
     "security": 75,
-    "performance": 56,
+    "performance": 59,
     "mobile": 55,
     "overall": 45
   },
-  "durationMs": 12449
+  "durationMs": 18485
 }

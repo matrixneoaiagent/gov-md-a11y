@@ -1,6 +1,6 @@
 {
   "host": "sua.mfa.gov.md",
-  "auditedAt": "2026-11-13T20:41:25.762Z",
+  "auditedAt": "2026-12-01T07:08:57.568Z",
   "url": "https://sua.mfa.gov.md/",
   "finalHost": "sua.mfa.gov.md",
   "status": 200,
@@ -8,20 +8,11 @@
   "stub": false,
   "error": null,
   "tls": {
-    "ok": true,
-    "error": null,
-    "validTo": "Jan 20 06:50:32 2027 GMT"
+    "ok": false,
+    "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
   },
-  "headers": {
-    "content-type": "text/html; charset=utf-8",
-    "strict-transport-security": null,
-    "content-security-policy": null,
-    "x-content-type-options": "nosniff",
-    "x-frame-options": "SAMEORIGIN",
-    "referrer-policy": null,
-    "permissions-policy": null
-  },
-  "redirects": 0,
+  "headers": {},
+  "redirects": 1,
   "axe": {
     "version": "4.14.0",
     "passes": 19,
@@ -88,14 +79,14 @@
     "hasDescription": false,
     "h1": 2,
     "nodes": 655,
-    "links": 187,
+    "links": 188,
     "badLinkText": 4,
     "images": 16,
     "imagesNoAlt": 1,
     "forms": 1,
     "requests": 129,
-    "transferBytes": 832221,
-    "domContentLoaded": 1205,
+    "transferBytes": 816428,
+    "domContentLoaded": 1454,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Mixed Content: The page at 'https://sua.mfa.gov.md/' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700ital",
@@ -108,14 +99,15 @@
   },
   "flags": [
     "many-h1",
-    "vague-link-text"
+    "vague-link-text",
+    "tls-error"
   ],
   "scores": {
     "a11y": 65,
-    "security": 70,
+    "security": 0,
     "performance": 92,
     "mobile": 100,
-    "overall": 74
+    "overall": 57
   },
-  "durationMs": 5356
+  "durationMs": 5959
 }

@@ -1,10 +1,11 @@
 {
-  "generatedAt": "2026-11-13T20:45:06.465Z",
-  "total": 378,
-  "audited": 238,
+  "generatedAt": "2026-12-01T07:28:29.283Z",
+  "total": 382,
+  "audited": 229,
   "stubs": 19,
   "stubList": [
     "100.gov.md",
+    "ajutoare.gov.md",
     "cis.gov.md",
     "cnddcm.msmps.gov.md",
     "dev-justice.gov.md",
@@ -17,34 +18,33 @@
     "registru.ansa.gov.md",
     "test.asp.gov.md",
     "test1.maia.gov.md",
-    "www.100.gov.md",
     "www.cis.gov.md",
     "www.cnddcm.msmps.gov.md",
     "www.emoldovata.gov.md",
     "www.licentiere.gov.md",
     "www.old.cancelaria.gov.md"
   ],
-  "failed": 121,
+  "failed": 134,
   "average": {
-    "overall": 65,
-    "a11y": 57,
+    "overall": 66,
+    "a11y": 60,
     "security": 56,
     "performance": 88,
     "mobile": 88
   },
-  "cleanPages": 13,
-  "perfectScores": 10,
-  "https": 238,
-  "tlsOk": 191,
-  "hsts": 34,
-  "csp": 17,
-  "lang": 186,
-  "viewport": 218,
-  "mobileOverflow": 62,
+  "cleanPages": 19,
+  "perfectScores": 19,
+  "https": 229,
+  "tlsOk": 178,
+  "hsts": 40,
+  "csp": 29,
+  "lang": 181,
+  "viewport": 207,
+  "mobileOverflow": 59,
   "impacts": {
-    "critical": 179,
-    "serious": 573,
-    "moderate": 102,
+    "critical": 164,
+    "serious": 515,
+    "moderate": 94,
     "minor": 0
   },
   "violations": [
@@ -53,8 +53,8 @@
       "help": "Links must have discernible text",
       "impact": "serious",
       "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
-      "sites": 167,
-      "nodes": 2495,
+      "sites": 156,
+      "nodes": 2233,
       "pages": [
         "actpermisiv.gov.md",
         "adma.gov.md",
@@ -68,14 +68,14 @@
       "help": "Elements must meet minimum color contrast ratio thresholds",
       "impact": "serious",
       "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
-      "sites": 137,
-      "nodes": 1765,
+      "sites": 122,
+      "nodes": 1468,
       "pages": [
-        "aap.gov.md",
         "actpermisiv.gov.md",
         "adma.gov.md",
         "admin.particip.gov.md",
-        "aee.gov.md"
+        "aee.gov.md",
+        "www.aipa.gov.md"
       ]
     },
     {
@@ -83,8 +83,8 @@
       "help": "Zooming and scaling must not be disabled",
       "impact": "moderate",
       "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=playwright",
-      "sites": 102,
-      "nodes": 104,
+      "sites": 94,
+      "nodes": 94,
       "pages": [
         "aee.gov.md",
         "agepi.gov.md",
@@ -98,8 +98,8 @@
       "help": "Images must have alternative text",
       "impact": "critical",
       "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright",
-      "sites": 83,
-      "nodes": 813,
+      "sites": 76,
+      "nodes": 570,
       "pages": [
         "admin.particip.gov.md",
         "agepi.gov.md",
@@ -113,11 +113,11 @@
       "help": "All touch targets must be 24px large, or leave sufficient space",
       "impact": "serious",
       "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=playwright",
-      "sites": 77,
-      "nodes": 601,
+      "sites": 70,
+      "nodes": 534,
       "pages": [
         "agepi.gov.md",
-        "aipa.gov.md",
+        "www.aipa.gov.md",
         "amdm.gov.md",
         "anad.gov.md",
         "ance.gov.md"
@@ -128,14 +128,14 @@
       "help": "<html> element must have a lang attribute",
       "impact": "serious",
       "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=playwright",
-      "sites": 52,
-      "nodes": 52,
+      "sites": 48,
+      "nodes": 48,
       "pages": [
-        "ajutoare.gov.md",
         "amfsa.gov.md",
         "antaeat.anta.gov.md",
         "antitrafic.gov.md",
-        "apostila.gov.md"
+        "apostila.gov.md",
+        "ast.gov.md"
       ]
     },
     {
@@ -144,7 +144,7 @@
       "impact": "critical",
       "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=playwright",
       "sites": 30,
-      "nodes": 103,
+      "nodes": 91,
       "pages": [
         "amdm.gov.md",
         "ancd.gov.md",
@@ -158,14 +158,14 @@
       "help": "Elements must only use supported ARIA attributes",
       "impact": "critical",
       "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=playwright",
-      "sites": 29,
-      "nodes": 88,
+      "sites": 28,
+      "nodes": 91,
       "pages": [
         "actpermisiv.gov.md",
         "ancd.gov.md",
         "ansa.gov.md",
         "border.gov.md",
-        "dev.mediu.gov.md"
+        "chisinau.md"
       ]
     },
     {
@@ -173,7 +173,7 @@
       "help": "Elements must only use permitted ARIA attributes",
       "impact": "serious",
       "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=playwright",
-      "sites": 24,
+      "sites": 21,
       "nodes": 58,
       "pages": [
         "ancd.gov.md",
@@ -188,8 +188,8 @@
       "help": "Links must be distinguishable without relying on color",
       "impact": "serious",
       "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=playwright",
-      "sites": 24,
-      "nodes": 31,
+      "sites": 21,
+      "nodes": 28,
       "pages": [
         "admin.particip.gov.md",
         "am.gov.md",
@@ -203,14 +203,14 @@
       "help": "Frames must have an accessible name",
       "impact": "serious",
       "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/frame-title?application=playwright",
-      "sites": 23,
-      "nodes": 27,
+      "sites": 17,
+      "nodes": 21,
       "pages": [
-        "aap.gov.md",
         "amdm.gov.md",
         "ansa.gov.md",
         "antiviolenta.gov.md",
-        "apostila.gov.md"
+        "apostila.gov.md",
+        "if.gov.md"
       ]
     },
     {
@@ -218,29 +218,14 @@
       "help": "Form elements must have labels",
       "impact": "critical",
       "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label?application=playwright",
-      "sites": 17,
-      "nodes": 68,
+      "sites": 12,
+      "nodes": 34,
       "pages": [
         "admin.particip.gov.md",
         "antaeat.anta.gov.md",
         "apostila.gov.md",
-        "app.transplant.gov.md",
-        "bnm.md"
-      ]
-    },
-    {
-      "id": "nested-interactive",
-      "help": "Interactive controls must not be nested",
-      "impact": "serious",
-      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=playwright",
-      "sites": 9,
-      "nodes": 59,
-      "pages": [
-        "anre.md",
         "bnm.md",
-        "mmpsf.gov.md",
-        "raportare.gov.md",
-        "social.gov.md"
+        "brd.gov.md"
       ]
     },
     {
@@ -248,14 +233,29 @@
       "help": "Elements must have their visible text as part of their accessible name",
       "impact": "serious",
       "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
-      "sites": 9,
-      "nodes": 15,
+      "sites": 12,
+      "nodes": 22,
       "pages": [
         "adma.gov.md",
         "aee.gov.md",
-        "aipa.gov.md",
+        "www.aipa.gov.md",
         "cnas.gov.md",
         "cnddcm.gov.md"
+      ]
+    },
+    {
+      "id": "list",
+      "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+      "impact": "serious",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=playwright",
+      "sites": 10,
+      "nodes": 12,
+      "pages": [
+        "border.gov.md",
+        "csa.gov.md",
+        "gu.justice.gov.md",
+        "igp.gov.md",
+        "ism.gov.md"
       ]
     },
     {
@@ -263,14 +263,14 @@
       "help": "<li> elements must be contained in a <ul> or <ol>",
       "impact": "serious",
       "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/listitem?application=playwright",
-      "sites": 8,
-      "nodes": 41,
+      "sites": 7,
+      "nodes": 38,
       "pages": [
-        "ajutoare.gov.md",
         "apostila.gov.md",
         "border.gov.md",
         "prog.amdm.gov.md",
-        "satuleuropean.gov.md"
+        "satuleuropean.gov.md",
+        "sia.im.gov.md"
       ]
     },
     {
@@ -278,8 +278,8 @@
       "help": "Certain ARIA roles must contain particular children",
       "impact": "critical",
       "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-required-children?application=playwright",
-      "sites": 8,
-      "nodes": 16,
+      "sites": 7,
+      "nodes": 13,
       "pages": [
         "bnm.md",
         "mmpsf.gov.md",
@@ -289,91 +289,32 @@
       ]
     },
     {
-      "id": "list",
-      "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
-      "impact": "serious",
-      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=playwright",
-      "sites": 8,
-      "nodes": 10,
-      "pages": [
-        "border.gov.md",
-        "csa.gov.md",
-        "igp.gov.md",
-        "ism.gov.md",
-        "raportare.gov.md"
-      ]
-    },
-    {
-      "id": "aria-toggle-field-name",
-      "help": "ARIA toggle fields must have an accessible name",
-      "impact": "serious",
-      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-toggle-field-name?application=playwright",
-      "sites": 6,
-      "nodes": 56,
-      "pages": [
-        "mmpsf.gov.md",
-        "social.gov.md",
-        "www.mmuncii.gov.md",
-        "www.ms.gov.md",
-        "www.msmps.gov.md"
-      ]
-    },
-    {
       "id": "aria-hidden-focus",
       "help": "ARIA hidden element must not be focusable or contain focusable elements",
       "impact": "serious",
       "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=playwright",
-      "sites": 6,
-      "nodes": 50,
+      "sites": 5,
+      "nodes": 41,
       "pages": [
         "mconnect.gov.md",
         "mmpsf.gov.md",
         "statistica.gov.md",
         "www.mmuncii.gov.md",
-        "www.ms.gov.md"
-      ]
-    },
-    {
-      "id": "aria-input-field-name",
-      "help": "ARIA input fields must have an accessible name",
-      "impact": "serious",
-      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-input-field-name?application=playwright",
-      "sites": 6,
-      "nodes": 18,
-      "pages": [
-        "mmpsf.gov.md",
-        "social.gov.md",
-        "www.mmuncii.gov.md",
-        "www.ms.gov.md",
         "www.msmps.gov.md"
       ]
     },
     {
-      "id": "document-title",
-      "help": "Documents must have <title> element to aid in navigation",
+      "id": "nested-interactive",
+      "help": "Interactive controls must not be nested",
       "impact": "serious",
-      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/document-title?application=playwright",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=playwright",
       "sites": 5,
-      "nodes": 5,
+      "nodes": 26,
       "pages": [
-        "app.transplant.gov.md",
-        "registru.anta.gov.md",
-        "siddcm.cnddcm.gov.md",
-        "verifica.anta.gov.md",
-        "www.registru.anta.gov.md"
-      ]
-    },
-    {
-      "id": "aria-valid-attr-value",
-      "help": "ARIA attributes must conform to valid values",
-      "impact": "critical",
-      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-valid-attr-value?application=playwright",
-      "sites": 4,
-      "nodes": 12,
-      "pages": [
+        "bnm.md",
         "mmpsf.gov.md",
+        "raportare.gov.md",
         "www.mmuncii.gov.md",
-        "www.ms.gov.md",
         "www.msmps.gov.md"
       ]
     },
@@ -420,6 +361,58 @@
       ]
     },
     {
+      "id": "aria-toggle-field-name",
+      "help": "ARIA toggle fields must have an accessible name",
+      "impact": "serious",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-toggle-field-name?application=playwright",
+      "sites": 3,
+      "nodes": 24,
+      "pages": [
+        "mmpsf.gov.md",
+        "www.mmuncii.gov.md",
+        "www.msmps.gov.md"
+      ]
+    },
+    {
+      "id": "aria-valid-attr-value",
+      "help": "ARIA attributes must conform to valid values",
+      "impact": "critical",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-valid-attr-value?application=playwright",
+      "sites": 3,
+      "nodes": 9,
+      "pages": [
+        "mmpsf.gov.md",
+        "www.mmuncii.gov.md",
+        "www.msmps.gov.md"
+      ]
+    },
+    {
+      "id": "aria-input-field-name",
+      "help": "ARIA input fields must have an accessible name",
+      "impact": "serious",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-input-field-name?application=playwright",
+      "sites": 3,
+      "nodes": 9,
+      "pages": [
+        "mmpsf.gov.md",
+        "www.mmuncii.gov.md",
+        "www.msmps.gov.md"
+      ]
+    },
+    {
+      "id": "document-title",
+      "help": "Documents must have <title> element to aid in navigation",
+      "impact": "serious",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/document-title?application=playwright",
+      "sites": 3,
+      "nodes": 3,
+      "pages": [
+        "registru.anta.gov.md",
+        "verifica.anta.gov.md",
+        "www.registru.anta.gov.md"
+      ]
+    },
+    {
       "id": "object-alt",
       "help": "<object> elements must have alternative text",
       "impact": "serious",
@@ -437,20 +430,9 @@
       "impact": "serious",
       "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/autocomplete-valid?application=playwright",
       "sites": 1,
-      "nodes": 8,
-      "pages": [
-        "scoliauto.gov.md"
-      ]
-    },
-    {
-      "id": "svg-img-alt",
-      "help": "<svg> elements with an img or image role must have alternative text",
-      "impact": "serious",
-      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/svg-img-alt?application=playwright",
-      "sites": 1,
       "nodes": 6,
       "pages": [
-        "customs.gov.md"
+        "scoliauto.gov.md"
       ]
     },
     {
@@ -462,6 +444,17 @@
       "nodes": 2,
       "pages": [
         "amfsa.gov.md"
+      ]
+    },
+    {
+      "id": "svg-img-alt",
+      "help": "<svg> elements with an img or image role must have alternative text",
+      "impact": "serious",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/svg-img-alt?application=playwright",
+      "sites": 1,
+      "nodes": 2,
+      "pages": [
+        "customs.gov.md"
       ]
     },
     {
@@ -501,39 +494,39 @@
   "flags": [
     {
       "id": "no-h1",
-      "sites": 120
+      "sites": 116
     },
     {
       "id": "mobile-overflow",
-      "sites": 62
-    },
-    {
-      "id": "no-lang",
-      "sites": 52
+      "sites": 59
     },
     {
       "id": "tls-error",
-      "sites": 47
+      "sites": 51
+    },
+    {
+      "id": "no-lang",
+      "sites": 48
     },
     {
       "id": "vague-link-text",
-      "sites": 43
+      "sites": 40
     },
     {
       "id": "no-viewport",
-      "sites": 20
+      "sites": 22
     },
     {
       "id": "many-h1",
-      "sites": 13
+      "sites": 10
     },
     {
       "id": "no-title",
-      "sites": 5
+      "sites": 3
     },
     {
       "id": "broken-requests",
-      "sites": 4
+      "sites": 2
     },
     {
       "id": "bad-lang",
@@ -543,7 +536,7 @@
   "worst": [
     {
       "host": "www.old.aap.gov.md",
-      "auditedAt": "2026-11-13T20:41:12.825Z",
+      "auditedAt": "2026-12-01T07:08:33.854Z",
       "url": "https://old.aap.gov.md/",
       "finalHost": "www.old.aap.gov.md",
       "status": 200,
@@ -705,8 +698,8 @@
         "imagesNoAlt": 2,
         "forms": 2,
         "requests": 98,
-        "transferBytes": 11241355,
-        "domContentLoaded": 2087,
+        "transferBytes": 11241347,
+        "domContentLoaded": 1967,
         "mobileOverflowPx": 151,
         "consoleErrors": [
           "Failed to load resource: net::ERR_FAILED",
@@ -717,8 +710,8 @@
           "Failed to load resource: net::ERR_FAILED",
           "Failed to load resource: net::ERR_FAILED",
           "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: the server responded with a status of 404 ()",
-          "Failed to load resource: the server responded with a status of 404 ()"
+          "Failed to load resource: net::ERR_FAILED",
+          "Failed to load resource: net::ERR_FAILED"
         ],
         "failedRequests": [
           "https://inamp.gov.md/sites/default/files/anunt2.jpg (net::ERR_BLOCKED_BY_ORB)"
@@ -737,11 +730,11 @@
         "mobile": 55,
         "overall": 18
       },
-      "durationMs": 7237
+      "durationMs": 6630
     },
     {
       "host": "www.mmuncii.gov.md",
-      "auditedAt": "2026-11-13T20:40:43.926Z",
+      "auditedAt": "2026-12-01T07:07:28.212Z",
       "url": "https://ms.gov.md/",
       "finalHost": "www.mmuncii.gov.md",
       "status": 200,
@@ -916,15 +909,15 @@
         "hasViewport": true,
         "hasDescription": true,
         "h1": 0,
-        "nodes": 1346,
+        "nodes": 1350,
         "links": 320,
         "badLinkText": 0,
         "images": 59,
         "imagesNoAlt": 19,
         "forms": 2,
-        "requests": 85,
-        "transferBytes": 1563211,
-        "domContentLoaded": 3508,
+        "requests": 87,
+        "transferBytes": 1571247,
+        "domContentLoaded": 3043,
         "mobileOverflowPx": 0,
         "consoleErrors": [
           "Failed to load resource: net::ERR_FAILED",
@@ -951,237 +944,11 @@
         "mobile": 100,
         "overall": 27
       },
-      "durationMs": 7684
-    },
-    {
-      "host": "www.ms.gov.md",
-      "auditedAt": "2026-11-13T20:43:57.634Z",
-      "url": "https://www.ms.gov.md/",
-      "finalHost": "www.ms.gov.md",
-      "status": 200,
-      "ok": true,
-      "stub": false,
-      "error": null,
-      "tls": {
-        "ok": false,
-        "error": "ERR_TLS_CERT_ALTNAME_INVALID"
-      },
-      "headers": {},
-      "redirects": 1,
-      "axe": {
-        "version": "4.14.0",
-        "passes": 32,
-        "incomplete": 2,
-        "violations": [
-          {
-            "id": "image-alt",
-            "impact": "critical",
-            "help": "Images must have alternative text",
-            "description": "Ensure <img> elements have alternative text or a role of none or presentation",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright",
-            "nodes": 4,
-            "sample": [
-              "div[aria-describedby=\"slick-slide20\"] > .media__photo-img-overlay > .video_overlay.media__photo-img-wrapper > .media__ph",
-              "div[aria-describedby=\"slick-slide21\"] > .media__photo-img-overlay[href$=\"cumtesimtiazi.md/\"] > .video_overlay.media__pho",
-              "div[aria-describedby=\"slick-slide22\"] > .media__photo-img-overlay > .video_overlay.media__photo-img-wrapper > .media__ph"
-            ]
-          },
-          {
-            "id": "aria-allowed-attr",
-            "impact": "critical",
-            "help": "Elements must only use supported ARIA attributes",
-            "description": "Ensure an element's role supports its ARIA attributes",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=playwright",
-            "nodes": 3,
-            "sample": [
-              "#slick-slide00",
-              "#slick-slide10",
-              "#slick-slide20"
-            ]
-          },
-          {
-            "id": "aria-required-children",
-            "impact": "critical",
-            "help": "Certain ARIA roles must contain particular children",
-            "description": "Ensure elements with an ARIA role that require child roles contain them",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-required-children?application=playwright",
-            "nodes": 3,
-            "sample": [
-              ".container:nth-child(4) > .services.media[role=\"toolbar\"] > .services_slider.slider.slick-initialized > .slick-dots[role",
-              ".container:nth-child(5) > .services.media[role=\"toolbar\"] > .services_slider.slider.slick-initialized > .slick-dots[role",
-              ".banner_slider > .slick-dots[role=\"tablist\"]"
-            ]
-          },
-          {
-            "id": "aria-valid-attr-value",
-            "impact": "critical",
-            "help": "ARIA attributes must conform to valid values",
-            "description": "Ensure all ARIA attributes have valid values",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-valid-attr-value?application=playwright",
-            "nodes": 3,
-            "sample": [
-              "#slick-slide00",
-              "#slick-slide10",
-              "#slick-slide20"
-            ]
-          },
-          {
-            "id": "link-name",
-            "impact": "serious",
-            "help": "Links must have discernible text",
-            "description": "Ensure links have discernible text",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
-            "nodes": 22,
-            "sample": [
-              ".header__logo-link",
-              "a[href$=\"tel:\"]",
-              ".container > .header__social.ms-grayscale > .header__social-logo[target=\"_blank\"]:nth-child(1)"
-            ]
-          },
-          {
-            "id": "color-contrast",
-            "impact": "serious",
-            "help": "Elements must meet minimum color contrast ratio thresholds",
-            "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
-            "nodes": 10,
-            "sample": [
-              ".font_green.regular.h5",
-              "a[href=\"tel:022 721 010\"]",
-              ".container > .header__social.ms-grayscale > .dropdown > .dropbtn"
-            ]
-          },
-          {
-            "id": "aria-hidden-focus",
-            "impact": "serious",
-            "help": "ARIA hidden element must not be focusable or contain focusable elements",
-            "description": "Ensure aria-hidden elements are not focusable nor contain focusable elements",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=playwright",
-            "nodes": 9,
-            "sample": [
-              "#slick-slide01",
-              "#slick-slide02",
-              "#slick-slide11"
-            ]
-          },
-          {
-            "id": "aria-toggle-field-name",
-            "impact": "serious",
-            "help": "ARIA toggle fields must have an accessible name",
-            "description": "Ensure every ARIA toggle field has an accessible name",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-toggle-field-name?application=playwright",
-            "nodes": 8,
-            "sample": [
-              "div[aria-describedby=\"slick-slide00\"]",
-              "div[aria-describedby=\"slick-slide01\"]",
-              "div[aria-describedby=\"slick-slide10\"]"
-            ]
-          },
-          {
-            "id": "nested-interactive",
-            "impact": "serious",
-            "help": "Interactive controls must not be nested",
-            "description": "Ensure interactive controls are not nested as they are not always announced by screen readers or can cause focus problems for assistive technologies",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=playwright",
-            "nodes": 8,
-            "sample": [
-              "div[aria-describedby=\"slick-slide00\"]",
-              "div[aria-describedby=\"slick-slide01\"]",
-              "div[aria-describedby=\"slick-slide10\"]"
-            ]
-          },
-          {
-            "id": "aria-input-field-name",
-            "impact": "serious",
-            "help": "ARIA input fields must have an accessible name",
-            "description": "Ensure every ARIA input field has an accessible name",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-input-field-name?application=playwright",
-            "nodes": 3,
-            "sample": [
-              ".container:nth-child(4) > .services.media[role=\"toolbar\"] > .services_slider.slider.slick-initialized > .slick-list.drag",
-              ".container:nth-child(5) > .services.media[role=\"toolbar\"] > .services_slider.slider.slick-initialized > .slick-list.drag",
-              ".banner_slider > .slick-list.draggable[aria-live=\"polite\"] > .slick-track[role=\"listbox\"]"
-            ]
-          },
-          {
-            "id": "target-size",
-            "impact": "serious",
-            "help": "All touch targets must be 24px large, or leave sufficient space",
-            "description": "Ensure touch targets have sufficient size and space",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=playwright",
-            "nodes": 3,
-            "sample": [
-              "#slick-slide00 > button[type=\"button\"][data-role=\"none\"][role=\"button\"]",
-              "#slick-slide10 > button[type=\"button\"][data-role=\"none\"][role=\"button\"]",
-              "#slick-slide20 > button[type=\"button\"][data-role=\"none\"][role=\"button\"]"
-            ]
-          }
-        ],
-        "impactCounts": {
-          "critical": 4,
-          "serious": 7,
-          "moderate": 0,
-          "minor": 0
-        }
-      },
-      "meta": {
-        "lang": "en",
-        "title": "Ministerul Sănătății al Republicii Moldova",
-        "hasViewport": true,
-        "hasDescription": true,
-        "h1": 0,
-        "nodes": 1347,
-        "links": 320,
-        "badLinkText": 0,
-        "images": 59,
-        "imagesNoAlt": 19,
-        "forms": 2,
-        "requests": 87,
-        "transferBytes": 18138,
-        "domContentLoaded": 3338,
-        "mobileOverflowPx": 0,
-        "consoleErrors": [
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: the server responded with a status of 404 ()"
-        ],
-        "failedRequests": [
-          "https://ms.gov.md/wp-includes/css/dist/block-library/style.min.css?ver=5.4.1 (net::ERR_FAILED)",
-          "https://ms.gov.md/wp-content/plugins/maxslider/assets/css/maxslider.css?ver=1.2.4 (net::ERR_FAILED)",
-          "https://ms.gov.md/wp-content/themes/ms/css/nav.css?ver=1 (net::ERR_FAILED)",
-          "https://ms.gov.md/wp-content/themes/ms/css/all.css?ver=1 (net::ERR_FAILED)",
-          "https://ms.gov.md/wp-content/plugins/wpfront-scroll-top/css/wpfront-scroll-top.min.css?ver=2.0.2 (net::ERR_FAILED)",
-          "https://ms.gov.md/wp-content/plugins/sassy-social-share/admin/css/sassy-social-share-svg.css?ver=3.3.10 (net::ERR_FAILED)",
-          "https://ms.gov.md/wp-content/plugins/sassy-social-share/public/css/sassy-social-share-public.css?ver=3.3.10 (net::ERR_FAILED)",
-          "https://ms.gov.md/wp-content/plugins/embed-any-document/css/embed-public.min.css?ver=2.7.1 (net::ERR_FAILED)",
-          "https://ms.gov.md/wp-includes/css/dashicons.min.css?ver=5.4.1 (net::ERR_FAILED)",
-          "https://ms.gov.md/wp-content/plugins/document-emberdder/dist/public.css?ver=1.7.9 (net::ERR_FAILED)"
-        ]
-      },
-      "flags": [
-        "no-h1",
-        "tls-error",
-        "broken-requests"
-      ],
-      "scores": {
-        "a11y": 5,
-        "security": 0,
-        "performance": 99,
-        "mobile": 100,
-        "overall": 27
-      },
-      "durationMs": 8849
+      "durationMs": 7576
     },
     {
       "host": "www.msmps.gov.md",
-      "auditedAt": "2026-11-13T20:40:30.283Z",
+      "auditedAt": "2026-12-01T07:07:21.166Z",
       "url": "https://ms.gov.md/",
       "finalHost": "www.msmps.gov.md",
       "status": 200,
@@ -1363,8 +1130,8 @@
         "imagesNoAlt": 19,
         "forms": 2,
         "requests": 87,
-        "transferBytes": 1563211,
-        "domContentLoaded": 3418,
+        "transferBytes": 1571247,
+        "domContentLoaded": 3497,
         "mobileOverflowPx": 0,
         "consoleErrors": [
           "Failed to load resource: net::ERR_FAILED",
@@ -1391,192 +1158,11 @@
         "mobile": 100,
         "overall": 27
       },
-      "durationMs": 8061
-    },
-    {
-      "host": "www.social.gov.md",
-      "auditedAt": "2026-11-13T20:41:16.021Z",
-      "url": "https://www.social.gov.md/",
-      "finalHost": "www.social.gov.md",
-      "status": 200,
-      "ok": true,
-      "stub": false,
-      "error": null,
-      "tls": {
-        "ok": false,
-        "error": "ERR_TLS_CERT_ALTNAME_INVALID"
-      },
-      "headers": {},
-      "redirects": 1,
-      "axe": {
-        "version": "4.14.0",
-        "passes": 29,
-        "incomplete": 2,
-        "violations": [
-          {
-            "id": "image-alt",
-            "impact": "critical",
-            "help": "Images must have alternative text",
-            "description": "Ensure <img> elements have alternative text or a role of none or presentation",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright",
-            "nodes": 12,
-            "sample": [
-              ".slick-current[data-slick-index=\"0\"][aria-describedby=\"slick-slide00\"] > a[href=\"\"] > img",
-              "div[aria-describedby=\"slick-slide10\"] > .media__photo-img-overlay[href$=\"siguronline.md/\"] > .video_overlay.media__photo",
-              "div[aria-describedby=\"slick-slide11\"] > .media__photo-img-overlay[href$=\"telefonulcopilului.md/\"] > .video_overlay.media"
-            ]
-          },
-          {
-            "id": "link-name",
-            "impact": "serious",
-            "help": "Links must have discernible text",
-            "description": "Ensure links have discernible text",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
-            "nodes": 26,
-            "sample": [
-              ".header__logo-link",
-              ".container > .header__social.ms-grayscale > .header__social-logo[target=\"_blank\"]:nth-child(1)",
-              ".container > .header__social.ms-grayscale > .header__social-logo[target=\"_blank\"]:nth-child(2)"
-            ]
-          },
-          {
-            "id": "aria-toggle-field-name",
-            "impact": "serious",
-            "help": "ARIA toggle fields must have an accessible name",
-            "description": "Ensure every ARIA toggle field has an accessible name",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-toggle-field-name?application=playwright",
-            "nodes": 12,
-            "sample": [
-              ".slick-current[data-slick-index=\"0\"][aria-describedby=\"slick-slide00\"]",
-              "div[aria-describedby=\"slick-slide10\"]",
-              "div[aria-describedby=\"slick-slide11\"]"
-            ]
-          },
-          {
-            "id": "nested-interactive",
-            "impact": "serious",
-            "help": "Interactive controls must not be nested",
-            "description": "Ensure interactive controls are not nested as they are not always announced by screen readers or can cause focus problems for assistive technologies",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=playwright",
-            "nodes": 12,
-            "sample": [
-              ".slick-current[data-slick-index=\"0\"][aria-describedby=\"slick-slide00\"]",
-              "div[aria-describedby=\"slick-slide10\"]",
-              "div[aria-describedby=\"slick-slide11\"]"
-            ]
-          },
-          {
-            "id": "color-contrast",
-            "impact": "serious",
-            "help": "Elements must meet minimum color contrast ratio thresholds",
-            "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
-            "nodes": 7,
-            "sample": [
-              ".container > .header__social.ms-grayscale > .dropdown > .dropbtn",
-              ".press__news-secondary-item:nth-child(1) > .press__news-secondary-desc > .press__news-secondary-desc-date.font_gray-to-b",
-              ".press__news-secondary-item:nth-child(2) > .press__news-secondary-desc > .press__news-secondary-desc-date.font_gray-to-b"
-            ]
-          },
-          {
-            "id": "aria-input-field-name",
-            "impact": "serious",
-            "help": "ARIA input fields must have an accessible name",
-            "description": "Ensure every ARIA input field has an accessible name",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-input-field-name?application=playwright",
-            "nodes": 3,
-            "sample": [
-              ".main_slider > .slick-list.draggable[aria-live=\"polite\"] > .slick-track[role=\"listbox\"]",
-              ".banner_slider > .slick-list.draggable[aria-live=\"polite\"] > .slick-track[role=\"listbox\"]",
-              ".gov_slider > .slick-list.draggable[aria-live=\"polite\"] > .slick-track[role=\"listbox\"]"
-            ]
-          },
-          {
-            "id": "frame-title",
-            "impact": "serious",
-            "help": "Frames must have an accessible name",
-            "description": "Ensure <iframe> and <frame> elements have an accessible name",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/frame-title?application=playwright",
-            "nodes": 1,
-            "sample": [
-              ".facebook-widget-sidebar"
-            ]
-          },
-          {
-            "id": "target-size",
-            "impact": "serious",
-            "help": "All touch targets must be 24px large, or leave sufficient space",
-            "description": "Ensure touch targets have sufficient size and space",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=playwright",
-            "nodes": 1,
-            "sample": [
-              ".banner_slider > .slick-next.slick-arrow[aria-label=\"Next\"]"
-            ]
-          }
-        ],
-        "impactCounts": {
-          "critical": 1,
-          "serious": 7,
-          "moderate": 0,
-          "minor": 0
-        }
-      },
-      "meta": {
-        "lang": "en",
-        "title": "Ministerul Muncii și Protecţiei Sociale",
-        "hasViewport": true,
-        "hasDescription": false,
-        "h1": 0,
-        "nodes": 599,
-        "links": 130,
-        "badLinkText": 0,
-        "images": 70,
-        "imagesNoAlt": 46,
-        "forms": 1,
-        "requests": 66,
-        "transferBytes": 19351,
-        "domContentLoaded": 4100,
-        "mobileOverflowPx": 0,
-        "consoleErrors": [
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED"
-        ],
-        "failedRequests": [
-          "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fplugins%2Fpage.php%3Fhref%3Dhttps%253A%252F%252Fww (net::ERR_BLOCKED_BY_RESPONSE)",
-          "https://social.gov.md/wp-includes/css/dist/block-library/style.min.css?ver=6.0.1 (net::ERR_FAILED)",
-          "https://social.gov.md/wp-content/plugins/sassy-social-share/public/css/sassy-social-share-public.css?ver=3.3.10 (net::ERR_FAILED)",
-          "https://social.gov.md/wp-content/plugins/sassy-social-share/admin/css/sassy-social-share-svg.css?ver=3.3.10 (net::ERR_FAILED)",
-          "https://social.gov.md/wp-content/plugins/sitepress-multilingual-cms/templates/language-switchers/legacy-list-horizontal/ (net::ERR_FAILED)",
-          "https://social.gov.md/wp-content/themes/ms/css/all.css?ver=1 (net::ERR_FAILED)",
-          "https://social.gov.md/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=5.1.8 (net::ERR_FAILED)",
-          "https://social.gov.md/wp-content/plugins/wpfront-scroll-top/css/wpfront-scroll-top.min.css?ver=2.0.2 (net::ERR_FAILED)"
-        ]
-      },
-      "flags": [
-        "no-h1",
-        "tls-error",
-        "broken-requests"
-      ],
-      "scores": {
-        "a11y": 15,
-        "security": 0,
-        "performance": 100,
-        "mobile": 100,
-        "overall": 33
-      },
-      "durationMs": 8449
+      "durationMs": 7878
     },
     {
       "host": "old.aap.gov.md",
-      "auditedAt": "2026-11-13T20:38:14.238Z",
+      "auditedAt": "2026-12-01T07:05:32.085Z",
       "url": "https://old.aap.gov.md/",
       "finalHost": "old.aap.gov.md",
       "status": 200,
@@ -1747,8 +1333,8 @@
         "imagesNoAlt": 2,
         "forms": 2,
         "requests": 98,
-        "transferBytes": 11241427,
-        "domContentLoaded": 1585,
+        "transferBytes": 11241347,
+        "domContentLoaded": 1317,
         "mobileOverflowPx": 151,
         "consoleErrors": [
           "Failed to load resource: net::ERR_FAILED",
@@ -1759,8 +1345,8 @@
           "Failed to load resource: net::ERR_FAILED",
           "Failed to load resource: net::ERR_FAILED",
           "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED"
+          "Failed to load resource: the server responded with a status of 404 ()",
+          "Failed to load resource: the server responded with a status of 404 ()"
         ],
         "failedRequests": [
           "https://inamp.gov.md/sites/default/files/anunt2.jpg (net::ERR_BLOCKED_BY_ORB)"
@@ -1778,11 +1364,11 @@
         "mobile": 55,
         "overall": 35
       },
-      "durationMs": 6137
+      "durationMs": 5570
     },
     {
       "host": "www.old.mediu.gov.md",
-      "auditedAt": "2026-11-13T20:43:49.840Z",
+      "auditedAt": "2026-12-01T07:10:49.778Z",
       "url": "https://www.old.mediu.gov.md/",
       "finalHost": "www.old.mediu.gov.md",
       "status": 200,
@@ -1806,6 +1392,17 @@
             "help": "Elements must only use supported ARIA attributes",
             "description": "Ensure an element's role supports its ARIA attributes",
             "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=playwright",
+            "nodes": 1,
+            "sample": [
+              ".media-youtube-1 > iframe"
+            ]
+          },
+          {
+            "id": "button-name",
+            "impact": "critical",
+            "help": "Buttons must have discernible text",
+            "description": "Ensure buttons have discernible text",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=playwright",
             "nodes": 1,
             "sample": [
               ".media-youtube-1 > iframe"
@@ -1873,7 +1470,7 @@
           }
         ],
         "impactCounts": {
-          "critical": 1,
+          "critical": 2,
           "serious": 4,
           "moderate": 1,
           "minor": 0
@@ -1891,9 +1488,9 @@
         "images": 38,
         "imagesNoAlt": 0,
         "forms": 2,
-        "requests": 153,
-        "transferBytes": 5866145,
-        "domContentLoaded": 1675,
+        "requests": 146,
+        "transferBytes": 5808897,
+        "domContentLoaded": 2469,
         "mobileOverflowPx": 830,
         "consoleErrors": [
           "Failed to load resource: net::ERR_FAILED",
@@ -1914,356 +1511,17 @@
         "tls-error"
       ],
       "scores": {
-        "a11y": 43,
-        "security": 0,
-        "performance": 66,
-        "mobile": 55,
-        "overall": 36
-      },
-      "durationMs": 6124
-    },
-    {
-      "host": "bnm.md",
-      "auditedAt": "2026-11-13T20:38:19.191Z",
-      "url": "https://bnm.md/",
-      "finalHost": "bnm.md",
-      "status": 200,
-      "ok": true,
-      "stub": false,
-      "error": null,
-      "tls": {
-        "ok": true,
-        "error": null,
-        "validTo": "Apr 30 23:59:59 2027 GMT"
-      },
-      "headers": {
-        "content-type": "text/html; charset=utf-8",
-        "strict-transport-security": null,
-        "content-security-policy": "default-src 'self' www.google-analytics.com analytics.google.com www.google.md stats.g.doubleclick.net; script-src 'self' 'unsafe-inline' 'unsafe-eval' *.google.com www.gstatic.com www.google-analytics.com www.googletagmanager.com; style-src 'self' 'unsafe-inline' fonts.googleapis.com; font-src 'self' fonts.gstatic.com cdn.jsdelivr.net; frame-src 'self' www.google.com www.youtube.com www.facebook.com yc.bnm.md",
-        "x-content-type-options": "nosniff",
-        "x-frame-options": "SAMEORIGIN",
-        "referrer-policy": null,
-        "permissions-policy": null
-      },
-      "redirects": 0,
-      "axe": {
-        "version": "4.14.0",
-        "passes": 31,
-        "incomplete": 1,
-        "violations": [
-          {
-            "id": "image-alt",
-            "impact": "critical",
-            "help": "Images must have alternative text",
-            "description": "Ensure <img> elements have alternative text or a role of none or presentation",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright",
-            "nodes": 5,
-            "sample": [
-              ".social-item:nth-child(1) > a > img",
-              ".social-item:nth-child(2) > a > img",
-              ".social-item:nth-child(3) > a > img"
-            ]
-          },
-          {
-            "id": "label",
-            "impact": "critical",
-            "help": "Form elements must have labels",
-            "description": "Ensure every form element has a label",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label?application=playwright",
-            "nodes": 2,
-            "sample": [
-              "#exchange-form-ajax-input",
-              "#metal-form-ajax-input"
-            ]
-          },
-          {
-            "id": "aria-required-children",
-            "impact": "critical",
-            "help": "Certain ARIA roles must contain particular children",
-            "description": "Ensure elements with an ARIA role that require child roles contain them",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-required-children?application=playwright",
-            "nodes": 1,
-            "sample": [
-              ".calendar-teaser-accordion"
-            ]
-          },
-          {
-            "id": "aria-required-parent",
-            "impact": "critical",
-            "help": "Certain ARIA roles must be contained by particular parents",
-            "description": "Ensure elements with an ARIA role that require parent roles are contained by them",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-required-parent?application=playwright",
-            "nodes": 1,
-            "sample": [
-              "#ui-accordion-1-header-0"
-            ]
-          },
-          {
-            "id": "button-name",
-            "impact": "critical",
-            "help": "Buttons must have discernible text",
-            "description": "Ensure buttons have discernible text",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=playwright",
-            "nodes": 1,
-            "sample": [
-              ".submit-wrapper > .form-submit[name=\"op\"]"
-            ]
-          },
-          {
-            "id": "color-contrast",
-            "impact": "serious",
-            "help": "Elements must meet minimum color contrast ratio thresholds",
-            "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
-            "nodes": 62,
-            "sample": [
-              ".text > p > a",
-              ".currency[title=\"Euro\"]",
-              ".currency[title=\"Dolar S.U.A.\"]"
-            ]
-          },
-          {
-            "id": "link-name",
-            "impact": "serious",
-            "help": "Links must have discernible text",
-            "description": "Ensure links have discernible text",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
-            "nodes": 24,
-            "sample": [
-              ".phone-button",
-              ".contact-form-button",
-              ".filter-button"
-            ]
-          },
-          {
-            "id": "target-size",
-            "impact": "serious",
-            "help": "All touch targets must be 24px large, or leave sufficient space",
-            "description": "Ensure touch targets have sufficient size and space",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=playwright",
-            "nodes": 11,
-            "sample": [
-              "a[swift=\"CMTB_MD_2X\"]",
-              "a[swift=\"ENEG_MD_22\"]",
-              "a[swift=\"ECBMMD2X\"]"
-            ]
-          },
-          {
-            "id": "html-has-lang",
-            "impact": "serious",
-            "help": "<html> element must have a lang attribute",
-            "description": "Ensure every HTML document has a lang attribute",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=playwright",
-            "nodes": 1,
-            "sample": [
-              "html"
-            ]
-          },
-          {
-            "id": "nested-interactive",
-            "impact": "serious",
-            "help": "Interactive controls must not be nested",
-            "description": "Ensure interactive controls are not nested as they are not always announced by screen readers or can cause focus problems for assistive technologies",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=playwright",
-            "nodes": 1,
-            "sample": [
-              "#ui-accordion-1-header-0"
-            ]
-          },
-          {
-            "id": "meta-viewport",
-            "impact": "moderate",
-            "help": "Zooming and scaling must not be disabled",
-            "description": "Ensure <meta name=\"viewport\"> does not disable text scaling and zooming",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=playwright",
-            "nodes": 1,
-            "sample": [
-              "meta[name=\"viewport\"]"
-            ]
-          }
-        ],
-        "impactCounts": {
-          "critical": 5,
-          "serious": 5,
-          "moderate": 1,
-          "minor": 0
-        }
-      },
-      "meta": {
-        "lang": "",
-        "title": "Banca Națională a Moldovei |",
-        "hasViewport": true,
-        "hasDescription": false,
-        "h1": 1,
-        "nodes": 3643,
-        "links": 680,
-        "badLinkText": 0,
-        "images": 92,
-        "imagesNoAlt": 45,
-        "forms": 6,
-        "requests": 180,
-        "transferBytes": 3052931,
-        "domContentLoaded": 3076,
-        "mobileOverflowPx": 41,
-        "consoleErrors": [
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED"
-        ],
-        "failedRequests": [
-          "https://fonts.googleapis.com/css?family=PT+Sans:400,700&subset=latin,cyrillic-ext,latin-ext,cyrillic (csp)",
-          "https://fonts.googleapis.com/css?family=PT+Serif:400,700&subset=latin,cyrillic-ext (csp)"
-        ]
-      },
-      "flags": [
-        "no-lang",
-        "mobile-overflow"
-      ],
-      "scores": {
-        "a11y": 11,
-        "security": 80,
-        "performance": 42,
-        "mobile": 55,
-        "overall": 38
-      },
-      "durationMs": 8948
-    },
-    {
-      "host": "www.old.mf.gov.md",
-      "auditedAt": "2026-11-13T20:42:43.732Z",
-      "url": "https://www.old.mf.gov.md/",
-      "finalHost": "www.old.mf.gov.md",
-      "status": 200,
-      "ok": true,
-      "stub": false,
-      "error": null,
-      "tls": {
-        "ok": false,
-        "error": "ERR_TLS_CERT_ALTNAME_INVALID"
-      },
-      "headers": {},
-      "redirects": 1,
-      "axe": {
-        "version": "4.14.0",
-        "passes": 28,
-        "incomplete": 1,
-        "violations": [
-          {
-            "id": "target-size",
-            "impact": "serious",
-            "help": "All touch targets must be 24px large, or leave sufficient space",
-            "description": "Ensure touch targets have sufficient size and space",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=playwright",
-            "nodes": 25,
-            "sample": [
-              "#edit-submit",
-              "a[href$=\"write\"]",
-              "a[href$=\"writesp\"]"
-            ]
-          },
-          {
-            "id": "link-name",
-            "impact": "serious",
-            "help": "Links must have discernible text",
-            "description": "Ensure links have discernible text",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
-            "nodes": 10,
-            "sample": [
-              "a[href$=\"fisc.md/\"][target=\"_blank\"]",
-              "a[href$=\"customs.gov.md/\"]",
-              "a[href=\"http://tender.gov.md/ro\"]"
-            ]
-          },
-          {
-            "id": "color-contrast",
-            "impact": "serious",
-            "help": "Elements must meet minimum color contrast ratio thresholds",
-            "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
-            "nodes": 6,
-            "sample": [
-              ".tableHeader-processed > tr > th:nth-child(1)",
-              ".tableHeader-processed > tr > th:nth-child(2)",
-              ".tableHeader-processed > tr > th:nth-child(3)"
-            ]
-          },
-          {
-            "id": "aria-prohibited-attr",
-            "impact": "serious",
-            "help": "Elements must only use permitted ARIA attributes",
-            "description": "Ensure ARIA attributes are not prohibited for an element's role",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=playwright",
-            "nodes": 1,
-            "sample": [
-              "iframe"
-            ]
-          },
-          {
-            "id": "frame-title",
-            "impact": "serious",
-            "help": "Frames must have an accessible name",
-            "description": "Ensure <iframe> and <frame> elements have an accessible name",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/frame-title?application=playwright",
-            "nodes": 1,
-            "sample": [
-              "iframe"
-            ]
-          }
-        ],
-        "impactCounts": {
-          "critical": 0,
-          "serious": 5,
-          "moderate": 0,
-          "minor": 0
-        }
-      },
-      "meta": {
-        "lang": "ro",
-        "title": "Ministerul Finanţelor al Republicii Moldova",
-        "hasViewport": false,
-        "hasDescription": false,
-        "h1": 0,
-        "nodes": 674,
-        "links": 105,
-        "badLinkText": 0,
-        "images": 16,
-        "imagesNoAlt": 0,
-        "forms": 1,
-        "requests": 57,
-        "transferBytes": 1568739,
-        "domContentLoaded": 1279,
-        "mobileOverflowPx": 810,
-        "consoleErrors": [],
-        "failedRequests": [
-          "https://chart.apis.google.com/chart?cht=lc&chtt=Rata+medie+ponderat%C4%83+a+dob%C3%AEnzii%2C+%25&chs=330x230&chxt=x,y&ch (net::ERR_BLOCKED_BY_ORB)",
-          "https://chart.apis.google.com/chart?cht=lc&chtt=Rata+medie+ponderat%C4%83+a+dob%C3%AEnzii%2C+%25&chs=330x230&chxt=x,y&ch (net::ERR_BLOCKED_BY_ORB)"
-        ]
-      },
-      "flags": [
-        "no-viewport",
-        "no-h1",
-        "mobile-overflow",
-        "tls-error"
-      ],
-      "scores": {
         "a11y": 39,
         "security": 0,
-        "performance": 100,
+        "performance": 68,
         "mobile": 55,
-        "overall": 38
+        "overall": 35
       },
-      "durationMs": 5467
+      "durationMs": 7796
     },
     {
       "host": "apostila.gov.md",
-      "auditedAt": "2026-11-13T20:37:25.188Z",
+      "auditedAt": "2026-12-01T07:04:42.746Z",
       "url": "https://apostila.gov.md/",
       "finalHost": "apostila.gov.md",
       "status": 200,
@@ -2375,7 +1633,7 @@
         "forms": 0,
         "requests": 18,
         "transferBytes": 215760,
-        "domContentLoaded": 1910,
+        "domContentLoaded": 2121,
         "mobileOverflowPx": 321,
         "consoleErrors": [],
         "failedRequests": []
@@ -2394,11 +1652,224 @@
         "mobile": 55,
         "overall": 39
       },
-      "durationMs": 6853
+      "durationMs": 9589
+    },
+    {
+      "host": "bnm.md",
+      "auditedAt": "2026-12-01T07:05:03.126Z",
+      "url": "https://bnm.md/",
+      "finalHost": "bnm.md",
+      "status": 200,
+      "ok": true,
+      "stub": false,
+      "error": null,
+      "tls": {
+        "ok": true,
+        "error": null,
+        "validTo": "Apr 30 23:59:59 2027 GMT"
+      },
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "strict-transport-security": null,
+        "content-security-policy": "default-src 'self' www.google-analytics.com analytics.google.com www.google.md stats.g.doubleclick.net; script-src 'self' 'unsafe-inline' 'unsafe-eval' *.google.com www.gstatic.com www.google-analytics.com www.googletagmanager.com; style-src 'self' 'unsafe-inline' fonts.googleapis.com; font-src 'self' fonts.gstatic.com cdn.jsdelivr.net; frame-src 'self' www.google.com www.youtube.com www.facebook.com yc.bnm.md",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "referrer-policy": null,
+        "permissions-policy": null
+      },
+      "redirects": 0,
+      "axe": {
+        "version": "4.14.0",
+        "passes": 30,
+        "incomplete": 1,
+        "violations": [
+          {
+            "id": "image-alt",
+            "impact": "critical",
+            "help": "Images must have alternative text",
+            "description": "Ensure <img> elements have alternative text or a role of none or presentation",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright",
+            "nodes": 6,
+            "sample": [
+              ".views-field-title > img",
+              ".social-item:nth-child(1) > a > img",
+              ".social-item:nth-child(2) > a > img"
+            ]
+          },
+          {
+            "id": "label",
+            "impact": "critical",
+            "help": "Form elements must have labels",
+            "description": "Ensure every form element has a label",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label?application=playwright",
+            "nodes": 2,
+            "sample": [
+              "#exchange-form-ajax-input",
+              "#metal-form-ajax-input"
+            ]
+          },
+          {
+            "id": "aria-required-children",
+            "impact": "critical",
+            "help": "Certain ARIA roles must contain particular children",
+            "description": "Ensure elements with an ARIA role that require child roles contain them",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-required-children?application=playwright",
+            "nodes": 1,
+            "sample": [
+              ".calendar-teaser-accordion"
+            ]
+          },
+          {
+            "id": "aria-required-parent",
+            "impact": "critical",
+            "help": "Certain ARIA roles must be contained by particular parents",
+            "description": "Ensure elements with an ARIA role that require parent roles are contained by them",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-required-parent?application=playwright",
+            "nodes": 1,
+            "sample": [
+              "#ui-accordion-1-header-0"
+            ]
+          },
+          {
+            "id": "button-name",
+            "impact": "critical",
+            "help": "Buttons must have discernible text",
+            "description": "Ensure buttons have discernible text",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=playwright",
+            "nodes": 1,
+            "sample": [
+              ".submit-wrapper > .form-submit[name=\"op\"]"
+            ]
+          },
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+            "nodes": 60,
+            "sample": [
+              ".bnm-info-bar__text > p > a",
+              ".text > p > a",
+              ".currency[title=\"Euro\"]"
+            ]
+          },
+          {
+            "id": "link-name",
+            "impact": "serious",
+            "help": "Links must have discernible text",
+            "description": "Ensure links have discernible text",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+            "nodes": 24,
+            "sample": [
+              ".phone-button",
+              ".contact-form-button",
+              ".filter-button"
+            ]
+          },
+          {
+            "id": "html-has-lang",
+            "impact": "serious",
+            "help": "<html> element must have a lang attribute",
+            "description": "Ensure every HTML document has a lang attribute",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=playwright",
+            "nodes": 1,
+            "sample": [
+              "html"
+            ]
+          },
+          {
+            "id": "nested-interactive",
+            "impact": "serious",
+            "help": "Interactive controls must not be nested",
+            "description": "Ensure interactive controls are not nested as they are not always announced by screen readers or can cause focus problems for assistive technologies",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=playwright",
+            "nodes": 1,
+            "sample": [
+              "#ui-accordion-1-header-0"
+            ]
+          },
+          {
+            "id": "target-size",
+            "impact": "serious",
+            "help": "All touch targets must be 24px large, or leave sufficient space",
+            "description": "Ensure touch targets have sufficient size and space",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=playwright",
+            "nodes": 1,
+            "sample": [
+              ".inline"
+            ]
+          },
+          {
+            "id": "meta-viewport",
+            "impact": "moderate",
+            "help": "Zooming and scaling must not be disabled",
+            "description": "Ensure <meta name=\"viewport\"> does not disable text scaling and zooming",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=playwright",
+            "nodes": 1,
+            "sample": [
+              "meta[name=\"viewport\"]"
+            ]
+          }
+        ],
+        "impactCounts": {
+          "critical": 5,
+          "serious": 5,
+          "moderate": 1,
+          "minor": 0
+        }
+      },
+      "meta": {
+        "lang": "",
+        "title": "Banca Națională a Moldovei |",
+        "hasViewport": true,
+        "hasDescription": false,
+        "h1": 1,
+        "nodes": 3813,
+        "links": 755,
+        "badLinkText": 1,
+        "images": 122,
+        "imagesNoAlt": 37,
+        "forms": 6,
+        "requests": 169,
+        "transferBytes": 2837910,
+        "domContentLoaded": 2959,
+        "mobileOverflowPx": 41,
+        "consoleErrors": [
+          "Permissions policy violation: unload is not allowed in this document.",
+          "Failed to load resource: net::ERR_FAILED",
+          "Failed to load resource: net::ERR_FAILED",
+          "Failed to load resource: net::ERR_FAILED",
+          "Failed to load resource: net::ERR_FAILED",
+          "Failed to load resource: net::ERR_FAILED",
+          "Failed to load resource: net::ERR_FAILED",
+          "Failed to load resource: net::ERR_FAILED",
+          "Failed to load resource: net::ERR_FAILED",
+          "Failed to load resource: net::ERR_FAILED"
+        ],
+        "failedRequests": [
+          "https://csp.withgoogle.com/csp/frame-ancestors/38fac9d5b82543fc4729580d18ff2d3d (net::ERR_BLOCKED_BY_ORB)",
+          "https://fonts.googleapis.com/css?family=PT+Sans:400,700&subset=latin,cyrillic-ext,latin-ext,cyrillic (csp)",
+          "https://fonts.googleapis.com/css?family=PT+Serif:400,700&subset=latin,cyrillic-ext (csp)"
+        ]
+      },
+      "flags": [
+        "no-lang",
+        "vague-link-text",
+        "mobile-overflow"
+      ],
+      "scores": {
+        "a11y": 14,
+        "security": 80,
+        "performance": 42,
+        "mobile": 55,
+        "overall": 39
+      },
+      "durationMs": 8478
     },
     {
       "host": "ggs.gov.md",
-      "auditedAt": "2026-11-13T20:38:15.791Z",
+      "auditedAt": "2026-12-01T07:05:07.505Z",
       "url": "https://ggs.gov.md/",
       "finalHost": "ggs.gov.md",
       "status": 200,
@@ -2431,11 +1902,11 @@
             "help": "Elements must only use supported ARIA attributes",
             "description": "Ensure an element's role supports its ARIA attributes",
             "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=playwright",
-            "nodes": 7,
+            "nodes": 8,
             "sample": [
+              "div[aria-label=\"2 / 9\"] > iframe",
               "div[aria-label=\"3 / 9\"] > iframe",
-              "div[aria-label=\"4 / 9\"] > iframe",
-              "div[aria-label=\"5 / 9\"] > iframe"
+              "div[aria-label=\"4 / 9\"] > iframe"
             ]
           },
           {
@@ -2444,11 +1915,11 @@
             "help": "Buttons must have discernible text",
             "description": "Ensure buttons have discernible text",
             "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=playwright",
-            "nodes": 7,
+            "nodes": 8,
             "sample": [
+              "div[aria-label=\"2 / 9\"] > iframe",
               "div[aria-label=\"3 / 9\"] > iframe",
-              "div[aria-label=\"4 / 9\"] > iframe",
-              "div[aria-label=\"5 / 9\"] > iframe"
+              "div[aria-label=\"4 / 9\"] > iframe"
             ]
           },
           {
@@ -2457,11 +1928,11 @@
             "help": "Elements must only use permitted ARIA attributes",
             "description": "Ensure ARIA attributes are not prohibited for an element's role",
             "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=playwright",
-            "nodes": 7,
+            "nodes": 8,
             "sample": [
+              "div[aria-label=\"2 / 9\"] > iframe",
               "div[aria-label=\"3 / 9\"] > iframe",
-              "div[aria-label=\"4 / 9\"] > iframe",
-              "div[aria-label=\"5 / 9\"] > iframe"
+              "div[aria-label=\"4 / 9\"] > iframe"
             ]
           },
           {
@@ -2547,7 +2018,7 @@
         "forms": 0,
         "requests": 57,
         "transferBytes": 20817478,
-        "domContentLoaded": 2022,
+        "domContentLoaded": 1572,
         "mobileOverflowPx": 0,
         "consoleErrors": [
           "Failed to load resource: net::ERR_FAILED",
@@ -2567,17 +2038,17 @@
         "vague-link-text"
       ],
       "scores": {
-        "a11y": 18,
+        "a11y": 17,
         "security": 60,
         "performance": 0,
         "mobile": 100,
         "overall": 39
       },
-      "durationMs": 11015
+      "durationMs": 8680
     },
     {
       "host": "www.apostila.gov.md",
-      "auditedAt": "2026-11-13T20:42:13.055Z",
+      "auditedAt": "2026-12-01T07:09:37.425Z",
       "url": "https://apostila.gov.md/",
       "finalHost": "www.apostila.gov.md",
       "status": 200,
@@ -2688,8 +2159,8 @@
         "imagesNoAlt": 0,
         "forms": 0,
         "requests": 18,
-        "transferBytes": 215760,
-        "domContentLoaded": 2060,
+        "transferBytes": 215761,
+        "domContentLoaded": 2402,
         "mobileOverflowPx": 321,
         "consoleErrors": [],
         "failedRequests": []
@@ -2708,11 +2179,133 @@
         "mobile": 55,
         "overall": 39
       },
-      "durationMs": 6570
+      "durationMs": 6803
+    },
+    {
+      "host": "www.old.mf.gov.md",
+      "auditedAt": "2026-12-01T07:10:09.564Z",
+      "url": "https://www.old.mf.gov.md/",
+      "finalHost": "www.old.mf.gov.md",
+      "status": 200,
+      "ok": true,
+      "stub": false,
+      "error": null,
+      "tls": {
+        "ok": false,
+        "error": "ERR_TLS_CERT_ALTNAME_INVALID"
+      },
+      "headers": {},
+      "redirects": 1,
+      "axe": {
+        "version": "4.14.0",
+        "passes": 31,
+        "incomplete": 1,
+        "violations": [
+          {
+            "id": "target-size",
+            "impact": "serious",
+            "help": "All touch targets must be 24px large, or leave sufficient space",
+            "description": "Ensure touch targets have sufficient size and space",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=playwright",
+            "nodes": 25,
+            "sample": [
+              "#edit-submit",
+              "a[href$=\"write\"]",
+              "a[href$=\"writesp\"]"
+            ]
+          },
+          {
+            "id": "link-name",
+            "impact": "serious",
+            "help": "Links must have discernible text",
+            "description": "Ensure links have discernible text",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+            "nodes": 9,
+            "sample": [
+              "a[href$=\"fisc.md/\"][target=\"_blank\"]",
+              "a[href$=\"customs.gov.md/\"]",
+              "a[href=\"http://tender.gov.md/ro\"]"
+            ]
+          },
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+            "nodes": 6,
+            "sample": [
+              ".tableHeader-processed > tr > th:nth-child(1)",
+              ".tableHeader-processed > tr > th:nth-child(2)",
+              ".tableHeader-processed > tr > th:nth-child(3)"
+            ]
+          },
+          {
+            "id": "frame-title",
+            "impact": "serious",
+            "help": "Frames must have an accessible name",
+            "description": "Ensure <iframe> and <frame> elements have an accessible name",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/frame-title?application=playwright",
+            "nodes": 1,
+            "sample": [
+              "iframe"
+            ]
+          }
+        ],
+        "impactCounts": {
+          "critical": 0,
+          "serious": 4,
+          "moderate": 0,
+          "minor": 0
+        }
+      },
+      "meta": {
+        "lang": "ro",
+        "title": "Ministerul Finanţelor al Republicii Moldova",
+        "hasViewport": false,
+        "hasDescription": false,
+        "h1": 0,
+        "nodes": 674,
+        "links": 105,
+        "badLinkText": 0,
+        "images": 16,
+        "imagesNoAlt": 0,
+        "forms": 1,
+        "requests": 62,
+        "transferBytes": 1568739,
+        "domContentLoaded": 1445,
+        "mobileOverflowPx": 1596,
+        "consoleErrors": [
+          "Permissions policy violation: unload is not allowed in this document.",
+          "Permissions policy violation: unload is not allowed in this document.",
+          "Permissions policy violation: unload is not allowed in this document.",
+          "Permissions policy violation: unload is not allowed in this document.",
+          "Failed to load resource: the server responded with a status of 404 ()",
+          "ErrorUtils caught an error:\n\nAsync request failed with error 404: A apărut o problemă. Lucrăm pentru a o rezolva în cel mai scurt timp. Poţi încerca din nou mai târziu. when requesting /platform/plugi"
+        ],
+        "failedRequests": [
+          "https://chart.apis.google.com/chart?cht=lc&chtt=Rata+medie+ponderat%C4%83+a+dob%C3%AEnzii%2C+%25&chs=330x230&chxt=x,y&ch (net::ERR_BLOCKED_BY_ORB)",
+          "https://chart.apis.google.com/chart?cht=lc&chtt=Rata+medie+ponderat%C4%83+a+dob%C3%AEnzii%2C+%25&chs=330x230&chxt=x,y&ch (net::ERR_BLOCKED_BY_ORB)"
+        ]
+      },
+      "flags": [
+        "no-viewport",
+        "no-h1",
+        "mobile-overflow",
+        "tls-error"
+      ],
+      "scores": {
+        "a11y": 42,
+        "security": 0,
+        "performance": 100,
+        "mobile": 55,
+        "overall": 39
+      },
+      "durationMs": 5858
     },
     {
       "host": "www.if.gov.md",
-      "auditedAt": "2026-11-13T20:42:30.216Z",
+      "auditedAt": "2026-12-01T07:09:55.161Z",
       "url": "https://icfs.gov.md/ro",
       "finalHost": "www.if.gov.md",
       "status": 200,
@@ -2837,15 +2430,15 @@
         "hasViewport": true,
         "hasDescription": false,
         "h1": 0,
-        "nodes": 1025,
+        "nodes": 1015,
         "links": 186,
         "badLinkText": 0,
         "images": 36,
         "imagesNoAlt": 3,
         "forms": 1,
         "requests": 68,
-        "transferBytes": 1979448,
-        "domContentLoaded": 3129,
+        "transferBytes": 1968952,
+        "domContentLoaded": 2693,
         "mobileOverflowPx": 5,
         "consoleErrors": [
           "Failed to load resource: net::ERR_FAILED",
@@ -2874,11 +2467,11 @@
         "mobile": 100,
         "overall": 40
       },
-      "durationMs": 7428
+      "durationMs": 7419
     },
     {
       "host": "e-servicii.agepi.gov.md",
-      "auditedAt": "2026-11-13T20:37:56.492Z",
+      "auditedAt": "2026-12-01T07:05:15.929Z",
       "url": "https://e-servicii.agepi.gov.md/",
       "finalHost": "e-servicii.agepi.gov.md",
       "status": 200,
@@ -2975,8 +2568,8 @@
         "imagesNoAlt": 7,
         "forms": 1,
         "requests": 43,
-        "transferBytes": 510146,
-        "domContentLoaded": 1896,
+        "transferBytes": 510150,
+        "domContentLoaded": 1317,
         "mobileOverflowPx": 850,
         "consoleErrors": [
           "Access to fetch at 'https://va.tawk.to/v1/session/start' from origin 'https://e-servicii.agepi.gov.md' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the reques",
@@ -3000,11 +2593,11 @@
         "mobile": 55,
         "overall": 41
       },
-      "durationMs": 5901
+      "durationMs": 5099
     },
     {
       "host": "www.e-servicii.agepi.gov.md",
-      "auditedAt": "2026-11-13T20:39:56.997Z",
+      "auditedAt": "2026-12-01T07:07:08.293Z",
       "url": "https://www.e-servicii.agepi.gov.md/",
       "finalHost": "www.e-servicii.agepi.gov.md",
       "status": 200,
@@ -3101,8 +2694,8 @@
         "imagesNoAlt": 7,
         "forms": 1,
         "requests": 43,
-        "transferBytes": 510147,
-        "domContentLoaded": 2375,
+        "transferBytes": 510149,
+        "domContentLoaded": 2011,
         "mobileOverflowPx": 850,
         "consoleErrors": [
           "Access to fetch at 'https://va.tawk.to/v1/session/start' from origin 'https://www.e-servicii.agepi.gov.md' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the re",
@@ -3126,151 +2719,11 @@
         "mobile": 55,
         "overall": 41
       },
-      "durationMs": 6147
-    },
-    {
-      "host": "www.mediere.gov.md",
-      "auditedAt": "2026-11-13T20:43:58.237Z",
-      "url": "https://www.mediere.gov.md/",
-      "finalHost": "www.mediere.gov.md",
-      "status": 200,
-      "ok": true,
-      "stub": false,
-      "error": null,
-      "tls": {
-        "ok": false,
-        "error": "ERR_TLS_CERT_ALTNAME_INVALID"
-      },
-      "headers": {},
-      "redirects": 1,
-      "axe": {
-        "version": "4.14.0",
-        "passes": 30,
-        "incomplete": 3,
-        "violations": [
-          {
-            "id": "aria-allowed-attr",
-            "impact": "critical",
-            "help": "Elements must only use supported ARIA attributes",
-            "description": "Ensure an element's role supports its ARIA attributes",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=playwright",
-            "nodes": 1,
-            "sample": [
-              "iframe"
-            ]
-          },
-          {
-            "id": "color-contrast",
-            "impact": "serious",
-            "help": "Elements must meet minimum color contrast ratio thresholds",
-            "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
-            "nodes": 24,
-            "sample": [
-              "a[rel=\"home\"][title=\"Consiliul de Mediere\"][href=\"/ro\"] > .site-slogan",
-              "a[rel=\"home\"][title=\"Consiliul de Mediere\"][href=\"/ro\"] > .site-name",
-              ".year"
-            ]
-          },
-          {
-            "id": "target-size",
-            "impact": "serious",
-            "help": "All touch targets must be 24px large, or leave sufficient space",
-            "description": "Ensure touch targets have sufficient size and space",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=playwright",
-            "nodes": 16,
-            "sample": [
-              "a[href$=\"#slideshow-0\"]",
-              "a[href$=\"#slideshow-1\"]",
-              "a[href$=\"#slideshow-2\"]"
-            ]
-          },
-          {
-            "id": "link-name",
-            "impact": "serious",
-            "help": "Links must have discernible text",
-            "description": "Ensure links have discernible text",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
-            "nodes": 11,
-            "sample": [
-              ".views-slideshow-cycle-main-frame-row-item.views-row-0.views-row-first > .views-field-field-cover-image.views-field > .f",
-              ":root",
-              "a[href=\"http://www.gov.md/ \"]"
-            ]
-          },
-          {
-            "id": "aria-prohibited-attr",
-            "impact": "serious",
-            "help": "Elements must only use permitted ARIA attributes",
-            "description": "Ensure ARIA attributes are not prohibited for an element's role",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=playwright",
-            "nodes": 1,
-            "sample": [
-              "iframe"
-            ]
-          },
-          {
-            "id": "meta-viewport",
-            "impact": "moderate",
-            "help": "Zooming and scaling must not be disabled",
-            "description": "Ensure <meta name=\"viewport\"> does not disable text scaling and zooming",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=playwright",
-            "nodes": 1,
-            "sample": [
-              "meta[name=\"viewport\"]"
-            ]
-          }
-        ],
-        "impactCounts": {
-          "critical": 1,
-          "serious": 4,
-          "moderate": 1,
-          "minor": 0
-        }
-      },
-      "meta": {
-        "lang": "ro",
-        "title": "Consiliul de Mediere | Ministerul Justiţiei al Republicii Moldova",
-        "hasViewport": true,
-        "hasDescription": false,
-        "h1": 1,
-        "nodes": 501,
-        "links": 110,
-        "badLinkText": 4,
-        "images": 19,
-        "imagesNoAlt": 0,
-        "forms": 1,
-        "requests": 121,
-        "transferBytes": 574356,
-        "domContentLoaded": 1828,
-        "mobileOverflowPx": 0,
-        "consoleErrors": [
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED"
-        ],
-        "failedRequests": []
-      },
-      "flags": [
-        "vague-link-text",
-        "tls-error"
-      ],
-      "scores": {
-        "a11y": 33,
-        "security": 0,
-        "performance": 93,
-        "mobile": 100,
-        "overall": 41
-      },
-      "durationMs": 6414
+      "durationMs": 6015
     },
     {
       "host": "mmpsf.gov.md",
-      "auditedAt": "2026-11-13T20:38:08.334Z",
+      "auditedAt": "2026-12-01T07:05:30.225Z",
       "url": "https://ms.gov.md/",
       "finalHost": "ms.gov.md",
       "status": 200,
@@ -3461,8 +2914,8 @@
         "imagesNoAlt": 19,
         "forms": 2,
         "requests": 87,
-        "transferBytes": 1563211,
-        "domContentLoaded": 2002,
+        "transferBytes": 1571247,
+        "domContentLoaded": 1946,
         "mobileOverflowPx": 0,
         "consoleErrors": [
           "Failed to load resource: net::ERR_FAILED",
@@ -3488,11 +2941,11 @@
         "mobile": 100,
         "overall": 42
       },
-      "durationMs": 7641
+      "durationMs": 7083
     },
     {
       "host": "www.mts.gov.md",
-      "auditedAt": "2026-11-13T20:40:51.517Z",
+      "auditedAt": "2026-12-01T07:08:30.083Z",
       "url": "https://www.mts.gov.md/",
       "finalHost": "www.mts.gov.md",
       "status": 200,
@@ -3507,7 +2960,7 @@
       "redirects": 1,
       "axe": {
         "version": "4.14.0",
-        "passes": 18,
+        "passes": 29,
         "incomplete": 2,
         "violations": [
           {
@@ -3527,7 +2980,7 @@
             "help": "Links must have discernible text",
             "description": "Ensure links have discernible text",
             "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
-            "nodes": 39,
+            "nodes": 40,
             "sample": [
               ".selected > .views-field-field-feature-image.views-field > .field-content > a",
               ".next > .views-field-field-feature-image.views-field > .field-content > a",
@@ -3601,18 +3054,19 @@
         "imagesNoAlt": 1,
         "forms": 1,
         "requests": 192,
-        "transferBytes": 3229765,
-        "domContentLoaded": 1526,
+        "transferBytes": 3272417,
+        "domContentLoaded": 1480,
         "mobileOverflowPx": 0,
         "consoleErrors": [
           "Failed to load resource: net::ERR_FAILED",
           "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: the server responded with a status of 400 ()",
-          "Refused to display 'https://www.facebook.com/' in a frame because it set 'X-Frame-Options' to 'deny'."
+          "Permissions policy violation: unload is not allowed in this document.",
+          "Permissions policy violation: unload is not allowed in this document.",
+          "Permissions policy violation: unload is not allowed in this document.",
+          "Failed to load resource: the server responded with a status of 404 ()",
+          "ErrorUtils caught an error:\n\nAsync request failed with error 404: A apărut o problemă. Lucrăm pentru a o rezolva în cel mai scurt timp. Poţi încerca din nou mai târziu. when requesting /platform/plugi"
         ],
-        "failedRequests": [
-          "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fplugins%2Fpage.php%3Fhref%3Dhttps%253A%252F%252Fww (net::ERR_BLOCKED_BY_RESPONSE)"
-        ]
+        "failedRequests": []
       },
       "flags": [
         "no-lang",
@@ -3626,11 +3080,11 @@
         "mobile": 100,
         "overall": 42
       },
-      "durationMs": 6358
+      "durationMs": 6253
     },
     {
       "host": "ctif.gov.md",
-      "auditedAt": "2026-11-13T20:39:25.258Z",
+      "auditedAt": "2026-12-01T07:06:14.460Z",
       "url": "https://ctif.gov.md/",
       "finalHost": "ctif.gov.md",
       "status": 200,
@@ -3645,7 +3099,7 @@
       "redirects": 1,
       "axe": {
         "version": "4.14.0",
-        "passes": 29,
+        "passes": 28,
         "incomplete": 3,
         "violations": [
           {
@@ -3712,15 +3166,15 @@
         "hasViewport": true,
         "hasDescription": false,
         "h1": 2,
-        "nodes": 512,
+        "nodes": 509,
         "links": 46,
         "badLinkText": 0,
         "images": 10,
         "imagesNoAlt": 0,
         "forms": 1,
-        "requests": 108,
-        "transferBytes": 786963,
-        "domContentLoaded": 6000,
+        "requests": 109,
+        "transferBytes": 759143,
+        "domContentLoaded": 5488,
         "mobileOverflowPx": 15,
         "consoleErrors": [
           "Failed to load resource: net::ERR_BLOCKED_BY_RESPONSE.NotSameOrigin",
@@ -3750,20 +3204,20 @@
         "mobile": 55,
         "overall": 44
       },
-      "durationMs": 10393
+      "durationMs": 9288
     },
     {
-      "host": "www.misiuni.mfa.gov.md",
-      "auditedAt": "2026-11-13T20:42:11.133Z",
-      "url": "https://www.misiuni.mfa.gov.md/",
-      "finalHost": "www.misiuni.mfa.gov.md",
+      "host": "misiuni.mfa.gov.md",
+      "auditedAt": "2026-12-01T07:06:14.306Z",
+      "url": "https://misiuni.mfa.gov.md/",
+      "finalHost": "misiuni.mfa.gov.md",
       "status": 200,
       "ok": true,
       "stub": false,
       "error": null,
       "tls": {
         "ok": false,
-        "error": "ERR_TLS_CERT_ALTNAME_INVALID"
+        "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
       },
       "headers": {},
       "redirects": 1,
@@ -3830,8 +3284,112 @@
         "imagesNoAlt": 5,
         "forms": 1,
         "requests": 135,
-        "transferBytes": 524578,
-        "domContentLoaded": 1801,
+        "transferBytes": 524627,
+        "domContentLoaded": 1032,
+        "mobileOverflowPx": 38,
+        "consoleErrors": [
+          "Mixed Content: The page at 'https://misiuni.mfa.gov.md/' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700",
+          "Mixed Content: The page at 'https://misiuni.mfa.gov.md/' was loaded over HTTPS, but requested an insecure XMLHttpRequest endpoint 'http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,"
+        ],
+        "failedRequests": [
+          "http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,800,700,600,300 (mixed-content)",
+          "http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,800,700,600,300 (mixed-content)"
+        ]
+      },
+      "flags": [
+        "vague-link-text",
+        "mobile-overflow",
+        "tls-error"
+      ],
+      "scores": {
+        "a11y": 53,
+        "security": 0,
+        "performance": 91,
+        "mobile": 55,
+        "overall": 44
+      },
+      "durationMs": 5232
+    },
+    {
+      "host": "www.misiuni.mfa.gov.md",
+      "auditedAt": "2026-12-01T07:08:44.496Z",
+      "url": "https://www.misiuni.mfa.gov.md/",
+      "finalHost": "www.misiuni.mfa.gov.md",
+      "status": 200,
+      "ok": true,
+      "stub": false,
+      "error": null,
+      "tls": {
+        "ok": false,
+        "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
+      },
+      "headers": {},
+      "redirects": 1,
+      "axe": {
+        "version": "4.14.0",
+        "passes": 20,
+        "incomplete": 2,
+        "violations": [
+          {
+            "id": "image-alt",
+            "impact": "critical",
+            "help": "Images must have alternative text",
+            "description": "Ensure <img> elements have alternative text or a role of none or presentation",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright",
+            "nodes": 5,
+            "sample": [
+              "img[height=\"302\"]",
+              "img[height=\"129\"]",
+              "img[height=\"336\"]"
+            ]
+          },
+          {
+            "id": "link-name",
+            "impact": "serious",
+            "help": "Links must have discernible text",
+            "description": "Ensure links have discernible text",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+            "nodes": 5,
+            "sample": [
+              ".views-row-1.views-row-first.views-row-odd > .dotted-wrapper.views-field-field-feature-image.views-field > .field-conten",
+              ".views-row-2.views-row-last.views-row-even > .dotted-wrapper.views-field-field-feature-image.views-field > .field-conten",
+              ".views-row-1.views-row-first.views-row-odd > .views-field-field-cover-image.views-field > .field-content > a"
+            ]
+          },
+          {
+            "id": "meta-viewport",
+            "impact": "moderate",
+            "help": "Zooming and scaling must not be disabled",
+            "description": "Ensure <meta name=\"viewport\"> does not disable text scaling and zooming",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=playwright",
+            "nodes": 1,
+            "sample": [
+              "meta[name=\"viewport\"]"
+            ]
+          }
+        ],
+        "impactCounts": {
+          "critical": 1,
+          "serious": 1,
+          "moderate": 1,
+          "minor": 0
+        }
+      },
+      "meta": {
+        "lang": "ro",
+        "title": "Ambasada Republicii Moldova | Ministerul Afacerilor Externe și Integrării Europene al Republicii Moldova",
+        "hasViewport": true,
+        "hasDescription": false,
+        "h1": 1,
+        "nodes": 615,
+        "links": 160,
+        "badLinkText": 3,
+        "images": 21,
+        "imagesNoAlt": 5,
+        "forms": 1,
+        "requests": 135,
+        "transferBytes": 524639,
+        "domContentLoaded": 1574,
         "mobileOverflowPx": 38,
         "consoleErrors": [
           "Mixed Content: The page at 'https://www.misiuni.mfa.gov.md/' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic",
@@ -3854,11 +3412,11 @@
         "mobile": 55,
         "overall": 44
       },
-      "durationMs": 6303
+      "durationMs": 5913
     },
     {
       "host": "antitrafic.gov.md",
-      "auditedAt": "2026-11-13T20:38:08.832Z",
+      "auditedAt": "2026-12-01T07:04:53.910Z",
       "url": "https://antitrafic.gov.md/",
       "finalHost": "antitrafic.gov.md",
       "status": 200,
@@ -3868,7 +3426,7 @@
       "tls": {
         "ok": true,
         "error": null,
-        "validTo": "Dec 16 12:35:45 2026 GMT"
+        "validTo": "Feb 14 12:35:52 2027 GMT"
       },
       "headers": {
         "content-type": "text/html",
@@ -3949,15 +3507,15 @@
         "hasViewport": false,
         "hasDescription": false,
         "h1": 2,
-        "nodes": 1982,
-        "links": 138,
+        "nodes": 1967,
+        "links": 139,
         "badLinkText": 0,
         "images": 238,
         "imagesNoAlt": 231,
         "forms": 2,
         "requests": 148,
-        "transferBytes": 1799010,
-        "domContentLoaded": 4732,
+        "transferBytes": 1799008,
+        "domContentLoaded": 3734,
         "mobileOverflowPx": 904,
         "consoleErrors": [
           "Mixed Content: The page at 'https://antitrafic.gov.md/' was loaded over HTTPS, but requested an insecure script 'http://www.youtube.com/iframe_api'. This request has been blocked; the content must be "
@@ -3980,11 +3538,11 @@
         "mobile": 55,
         "overall": 45
       },
-      "durationMs": 10359
+      "durationMs": 9216
     },
     {
       "host": "cbn.mecc.gov.md",
-      "auditedAt": "2026-11-13T20:37:35.690Z",
+      "auditedAt": "2026-12-01T07:04:59.032Z",
       "url": "https://cbn.mecc.gov.md/",
       "finalHost": "cbn.mecc.gov.md",
       "status": 200,
@@ -4073,8 +3631,8 @@
         "imagesNoAlt": 5,
         "forms": 1,
         "requests": 116,
-        "transferBytes": 1122717,
-        "domContentLoaded": 1504,
+        "transferBytes": 1122711,
+        "domContentLoaded": 1501,
         "mobileOverflowPx": 0,
         "consoleErrors": [
           "Mixed Content: The page at 'https://cbn.mecc.gov.md/' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700ita",
@@ -4096,11 +3654,11 @@
         "mobile": 100,
         "overall": 45
       },
-      "durationMs": 5807
+      "durationMs": 5531
     },
     {
       "host": "statistica.gov.md",
-      "auditedAt": "2026-11-13T20:38:45.526Z",
+      "auditedAt": "2026-12-01T07:05:56.331Z",
       "url": "https://statistica.gov.md/ro",
       "finalHost": "statistica.gov.md",
       "status": 200,
@@ -4159,7 +3717,7 @@
             "help": "Elements must meet minimum color contrast ratio thresholds",
             "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
             "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
-            "nodes": 20,
+            "nodes": 22,
             "sample": [
               ".title_bns",
               "#keyimg_0 > div:nth-child(4)",
@@ -4193,15 +3751,15 @@
         "hasViewport": true,
         "hasDescription": true,
         "h1": 1,
-        "nodes": 2641,
-        "links": 374,
+        "nodes": 2487,
+        "links": 356,
         "badLinkText": 0,
         "images": 98,
         "imagesNoAlt": 90,
         "forms": 1,
         "requests": 151,
-        "transferBytes": 4455271,
-        "domContentLoaded": 5303,
+        "transferBytes": 4279867,
+        "domContentLoaded": 10627,
         "mobileOverflowPx": 14,
         "consoleErrors": [
           "Failed to load resource: net::ERR_FAILED",
@@ -4223,15 +3781,15 @@
       "scores": {
         "a11y": 25,
         "security": 75,
-        "performance": 56,
+        "performance": 59,
         "mobile": 55,
         "overall": 45
       },
-      "durationMs": 12449
+      "durationMs": 18485
     },
     {
       "host": "old.madrm.gov.md",
-      "auditedAt": "2026-11-13T20:39:18.833Z",
+      "auditedAt": "2026-12-01T07:06:39.689Z",
       "url": "https://old.madrm.gov.md/",
       "finalHost": "old.madrm.gov.md",
       "status": 200,
@@ -4367,15 +3925,15 @@
         "hasViewport": true,
         "hasDescription": false,
         "h1": 1,
-        "nodes": 1610,
+        "nodes": 1596,
         "links": 350,
         "badLinkText": 0,
         "images": 99,
         "imagesNoAlt": 6,
         "forms": 2,
         "requests": 197,
-        "transferBytes": 1400883,
-        "domContentLoaded": 1431,
+        "transferBytes": 1400811,
+        "domContentLoaded": 1106,
         "mobileOverflowPx": 10,
         "consoleErrors": [
           "Failed to load resource: net::ERR_FAILED",
@@ -4390,7 +3948,7 @@
           "Failed to load resource: net::ERR_FAILED"
         ],
         "failedRequests": [
-          "https://code.jivosite.com/css/7c17ad9/widget.css (net::ERR_FAILED)"
+          "https://code.jivosite.com/css/2a78eb3/widget.css (net::ERR_FAILED)"
         ]
       },
       "flags": [
@@ -4403,13 +3961,273 @@
         "mobile": 55,
         "overall": 45
       },
-      "durationMs": 6060
+      "durationMs": 6063
     },
     {
-      "host": "www.antitrafic.gov.md",
-      "auditedAt": "2026-11-13T20:42:30.361Z",
-      "url": "https://www.antitrafic.gov.md/",
-      "finalHost": "www.antitrafic.gov.md",
+      "host": "www.cbn.mecc.gov.md",
+      "auditedAt": "2026-12-01T07:09:23.993Z",
+      "url": "https://www.cbn.mecc.gov.md/",
+      "finalHost": "www.cbn.mecc.gov.md",
+      "status": 200,
+      "ok": true,
+      "stub": false,
+      "error": null,
+      "tls": {
+        "ok": false,
+        "error": "CERT_HAS_EXPIRED"
+      },
+      "headers": {},
+      "redirects": 1,
+      "axe": {
+        "version": "4.14.0",
+        "passes": 19,
+        "incomplete": 2,
+        "violations": [
+          {
+            "id": "image-alt",
+            "impact": "critical",
+            "help": "Images must have alternative text",
+            "description": "Ensure <img> elements have alternative text or a role of none or presentation",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright",
+            "nodes": 5,
+            "sample": [
+              "#block-block-1 > .block-inner.clearfix > .content.clearfix > p > img[width=\"60\"][height=\"60\"]",
+              "p > img[width=\"70\"][height=\"70\"]",
+              "img[src$=\"fb.png\"]"
+            ]
+          },
+          {
+            "id": "link-name",
+            "impact": "serious",
+            "help": "Links must have discernible text",
+            "description": "Ensure links have discernible text",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+            "nodes": 10,
+            "sample": [
+              ".selected > .views-field-field-feature-image.views-field > .field-content > a",
+              ".next > .views-field-field-feature-image.views-field > .field-content > a",
+              ".views-row-7 > .views-field-field-feature-image.views-field > .field-content > a"
+            ]
+          },
+          {
+            "id": "target-size",
+            "impact": "serious",
+            "help": "All touch targets must be 24px large, or leave sufficient space",
+            "description": "Ensure touch targets have sufficient size and space",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=playwright",
+            "nodes": 4,
+            "sample": [
+              "a[href=\"http://mc.gov.md/ro\"]",
+              "a[href$=\"ifla.org/\"]",
+              "a[href=\"http://abrm.md/index.html\"]"
+            ]
+          },
+          {
+            "id": "meta-viewport",
+            "impact": "moderate",
+            "help": "Zooming and scaling must not be disabled",
+            "description": "Ensure <meta name=\"viewport\"> does not disable text scaling and zooming",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=playwright",
+            "nodes": 1,
+            "sample": [
+              "meta[name=\"viewport\"]"
+            ]
+          }
+        ],
+        "impactCounts": {
+          "critical": 1,
+          "serious": 2,
+          "moderate": 1,
+          "minor": 0
+        }
+      },
+      "meta": {
+        "lang": "ro",
+        "title": "Consiliul Biblioteconomic Național | Ministerul Educatiei, Culturii si Cercetarii",
+        "hasViewport": true,
+        "hasDescription": false,
+        "h1": 1,
+        "nodes": 480,
+        "links": 95,
+        "badLinkText": 6,
+        "images": 22,
+        "imagesNoAlt": 5,
+        "forms": 1,
+        "requests": 116,
+        "transferBytes": 1122712,
+        "domContentLoaded": 1828,
+        "mobileOverflowPx": 0,
+        "consoleErrors": [
+          "Mixed Content: The page at 'https://www.cbn.mecc.gov.md/' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,70",
+          "Mixed Content: The page at 'https://www.cbn.mecc.gov.md/' was loaded over HTTPS, but requested an insecure XMLHttpRequest endpoint 'http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic"
+        ],
+        "failedRequests": [
+          "http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,800,700,600,300 (mixed-content)",
+          "http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,800,700,600,300 (mixed-content)"
+        ]
+      },
+      "flags": [
+        "vague-link-text",
+        "tls-error"
+      ],
+      "scores": {
+        "a11y": 42,
+        "security": 0,
+        "performance": 94,
+        "mobile": 100,
+        "overall": 45
+      },
+      "durationMs": 6519
+    },
+    {
+      "host": "www.antiviolenta.gov.md",
+      "auditedAt": "2026-12-01T07:09:15.584Z",
+      "url": "https://antiviolenta.gov.md/",
+      "finalHost": "www.antiviolenta.gov.md",
+      "status": 200,
+      "ok": true,
+      "stub": false,
+      "error": null,
+      "tls": {
+        "ok": false,
+        "error": "ERR_TLS_CERT_ALTNAME_INVALID"
+      },
+      "headers": {},
+      "redirects": 1,
+      "axe": {
+        "version": "4.14.0",
+        "passes": 26,
+        "incomplete": 3,
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+            "nodes": 15,
+            "sample": [
+              "#menu-item-1125 > a",
+              "#menu-item-1126 > a",
+              ".header-info > div:nth-child(1) > .header-icon.flex > div:nth-child(2)"
+            ]
+          },
+          {
+            "id": "link-name",
+            "impact": "serious",
+            "help": "Links must have discernible text",
+            "description": "Ensure links have discernible text",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+            "nodes": 9,
+            "sample": [
+              ".header-socials > .socials > .fb[target=\"_blank\"][href=\"#\"]",
+              ".header-socials > .socials > .tw[target=\"_blank\"][href=\"#\"]",
+              ".header-socials > .socials > .yt[target=\"_blank\"][href=\"#\"]"
+            ]
+          },
+          {
+            "id": "aria-prohibited-attr",
+            "impact": "serious",
+            "help": "Elements must only use permitted ARIA attributes",
+            "description": "Ensure ARIA attributes are not prohibited for an element's role",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=playwright",
+            "nodes": 4,
+            "sample": [
+              "iframe",
+              "iframe",
+              "iframe"
+            ]
+          },
+          {
+            "id": "aria-command-name",
+            "impact": "serious",
+            "help": "ARIA commands must have an accessible name",
+            "description": "Ensure every ARIA button, link and menuitem has an accessible name",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-command-name?application=playwright",
+            "nodes": 1,
+            "sample": [
+              "iframe"
+            ]
+          },
+          {
+            "id": "frame-title",
+            "impact": "serious",
+            "help": "Frames must have an accessible name",
+            "description": "Ensure <iframe> and <frame> elements have an accessible name",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/frame-title?application=playwright",
+            "nodes": 1,
+            "sample": [
+              "iframe"
+            ]
+          },
+          {
+            "id": "meta-viewport",
+            "impact": "moderate",
+            "help": "Zooming and scaling must not be disabled",
+            "description": "Ensure <meta name=\"viewport\"> does not disable text scaling and zooming",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=playwright",
+            "nodes": 1,
+            "sample": [
+              "meta[name=\"viewport\"]"
+            ]
+          }
+        ],
+        "impactCounts": {
+          "critical": 0,
+          "serious": 5,
+          "moderate": 1,
+          "minor": 0
+        }
+      },
+      "meta": {
+        "lang": "ro",
+        "title": "Prima - Prevenirea și Сombaterea Violenței față de femei și violenței în familie | Pagina web www.antiviolenta.gov.md este dedicată prevenirii și combaterii violenței împotriva femeilor și a violenței în familie",
+        "hasViewport": true,
+        "hasDescription": false,
+        "h1": 0,
+        "nodes": 732,
+        "links": 140,
+        "badLinkText": 0,
+        "images": 19,
+        "imagesNoAlt": 0,
+        "forms": 2,
+        "requests": 37,
+        "transferBytes": 2105367,
+        "domContentLoaded": 3465,
+        "mobileOverflowPx": 0,
+        "consoleErrors": [
+          "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+          "Failed to load resource: net::ERR_FAILED",
+          "Failed to load resource: net::ERR_FAILED",
+          "Failed to load resource: net::ERR_FAILED",
+          "Failed to load resource: net::ERR_FAILED",
+          "Failed to load resource: net::ERR_FAILED",
+          "Failed to load resource: net::ERR_FAILED"
+        ],
+        "failedRequests": [
+          "https://http///antiviolenta.gov.md/wp-content/uploads/2021/07/logosite.png (net::ERR_NAME_NOT_RESOLVED)",
+          "https://weblucas.info/wp-content/plugins/icomply-cookie-notice/public/images/closer.png (net::ERR_BLOCKED_BY_ORB)",
+          "https://weblucas.info/wp-content/plugins/icomply-cookie-notice/public/images/cookie.png (net::ERR_BLOCKED_BY_ORB)"
+        ]
+      },
+      "flags": [
+        "no-h1",
+        "tls-error"
+      ],
+      "scores": {
+        "a11y": 42,
+        "security": 0,
+        "performance": 100,
+        "mobile": 100,
+        "overall": 46
+      },
+      "durationMs": 8400
+    },
+    {
+      "host": "customs.gov.md",
+      "auditedAt": "2026-12-01T07:05:55.670Z",
+      "url": "https://customs.gov.md/ro",
+      "finalHost": "customs.gov.md",
       "status": 200,
       "ok": true,
       "stub": false,
@@ -4417,10 +4235,10 @@
       "tls": {
         "ok": true,
         "error": null,
-        "validTo": "Dec 16 12:35:45 2026 GMT"
+        "validTo": "Mar  6 06:37:18 2027 GMT"
       },
       "headers": {
-        "content-type": "text/html",
+        "content-type": "text/html; charset=utf-8",
         "strict-transport-security": null,
         "content-security-policy": null,
         "x-content-type-options": null,
@@ -4431,7 +4249,7 @@
       "redirects": 0,
       "axe": {
         "version": "4.14.0",
-        "passes": 26,
+        "passes": 25,
         "incomplete": 2,
         "violations": [
           {
@@ -4440,11 +4258,11 @@
             "help": "Images must have alternative text",
             "description": "Ensure <img> elements have alternative text or a role of none or presentation",
             "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright",
-            "nodes": 195,
+            "nodes": 6,
             "sample": [
-              "img[height=\"30\"]",
-              "img[src$=\"btn_search_ro.png\"]",
-              "img[height=\"89\"]"
+              ".jsx-ab8c7ce28efa94cc[rel=\"noopener\"][target=\"_blank\"]:nth-child(2) > .jsx-ab8c7ce28efa94cc",
+              ".jsx-ab8c7ce28efa94cc[rel=\"noopener\"][target=\"_blank\"]:nth-child(3) > .jsx-ab8c7ce28efa94cc",
+              ".slick-current > div > .jsx-2edb15c65ade5bd8[target=\"_blank\"] > .shortcut.jsx-2edb15c65ade5bd8 > img"
             ]
           },
           {
@@ -4453,11 +4271,11 @@
             "help": "Elements must meet minimum color contrast ratio thresholds",
             "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
             "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
-            "nodes": 43,
+            "nodes": 22,
             "sample": [
-              "a[oldtitle=\"Prima\"]",
-              "a[href=\"sitemap.php?l=ro\"]",
-              "a[href=\"feedbacktxt.php?l=ro&idc=65\"]"
+              "a[href$=\"legis.md/\"]",
+              "a[href$=\"date.gov.md/\"]",
+              "a[href$=\"servicii.gov.md/\"]"
             ]
           },
           {
@@ -4466,75 +4284,90 @@
             "help": "Links must have discernible text",
             "description": "Ensure links have discernible text",
             "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
-            "nodes": 20,
+            "nodes": 7,
             "sample": [
-              ".bg35 > a[onmouseout=\"MM_swapImgRestore()\"][href=\"#\"]",
-              ".logo1_ro > a[href=\"index.php?l=ro\"]",
-              ".logo_ro > a[href=\"index.php?l=ro\"]"
+              ".fb",
+              ".yt",
+              ".rss"
             ]
           },
           {
-            "id": "html-has-lang",
+            "id": "svg-img-alt",
             "impact": "serious",
-            "help": "<html> element must have a lang attribute",
-            "description": "Ensure every HTML document has a lang attribute",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=playwright",
+            "help": "<svg> elements with an img or image role must have alternative text",
+            "description": "Ensure <svg> elements with an img, image, graphics-document or graphics-symbol role have accessible text",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/svg-img-alt?application=playwright",
+            "nodes": 2,
+            "sample": [
+              "svg[aria-labelledby=\":r4:-aria\"]",
+              "svg[aria-labelledby=\":r6:-aria\"]"
+            ]
+          },
+          {
+            "id": "target-size",
+            "impact": "serious",
+            "help": "All touch targets must be 24px large, or leave sufficient space",
+            "description": "Ensure touch targets have sufficient size and space",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=playwright",
             "nodes": 1,
             "sample": [
-              "html"
+              "a[href$=\"articles\"]"
             ]
           }
         ],
         "impactCounts": {
           "critical": 1,
-          "serious": 3,
+          "serious": 4,
           "moderate": 0,
           "minor": 0
         }
       },
       "meta": {
-        "lang": "",
-        "title": "Comitetul Naţional pentru Combaterea Traficului de Fiinţe Umane",
-        "hasViewport": false,
-        "hasDescription": false,
-        "h1": 2,
-        "nodes": 1982,
-        "links": 138,
+        "lang": "ro",
+        "title": "Serviciul Vamal al Republicii Moldova",
+        "hasViewport": true,
+        "hasDescription": true,
+        "h1": 0,
+        "nodes": 536,
+        "links": 76,
         "badLinkText": 0,
-        "images": 238,
-        "imagesNoAlt": 231,
-        "forms": 2,
-        "requests": 148,
-        "transferBytes": 1868994,
-        "domContentLoaded": 4865,
-        "mobileOverflowPx": 904,
+        "images": 16,
+        "imagesNoAlt": 6,
+        "forms": 0,
+        "requests": 56,
+        "transferBytes": 2151135,
+        "domContentLoaded": 1768,
+        "mobileOverflowPx": 126,
         "consoleErrors": [
-          "Mixed Content: The page at 'https://www.antitrafic.gov.md/' was loaded over HTTPS, but requested an insecure script 'http://www.youtube.com/iframe_api'. This request has been blocked; the content must"
+          "Failed to load resource: net::ERR_BLOCKED_BY_RESPONSE.NotSameOrigin",
+          "Failed to load resource: net::ERR_FAILED",
+          "Failed to load resource: net::ERR_FAILED",
+          "Failed to load resource: net::ERR_FAILED",
+          "Failed to load resource: net::ERR_FAILED",
+          "Failed to load resource: net::ERR_FAILED"
         ],
         "failedRequests": [
-          "http://www.youtube.com/iframe_api (mixed-content)"
+          "https://sfs.md/moldova-europeana.min.js (net::ERR_BLOCKED_BY_RESPONSE.NotSameOrigin)"
         ]
       },
       "flags": [
-        "no-lang",
-        "no-viewport",
-        "many-h1",
+        "no-h1",
         "mobile-overflow"
       ],
       "scores": {
-        "a11y": 28,
+        "a11y": 31,
         "security": 60,
-        "performance": 81,
+        "performance": 100,
         "mobile": 55,
-        "overall": 45
+        "overall": 49
       },
-      "durationMs": 10889
+      "durationMs": 5621
     }
   ],
   "best": [
     {
       "host": "servicii.gov.md",
-      "auditedAt": "2026-11-13T20:42:16.987Z",
+      "auditedAt": "2026-12-01T07:09:48.077Z",
       "url": "https://evo.gov.md/acasa?showModal=true",
       "finalHost": "evo.gov.md",
       "status": 200,
@@ -4553,13 +4386,13 @@
         "x-content-type-options": "nosniff",
         "x-frame-options": "SAMEORIGIN",
         "referrer-policy": "strict-origin-when-cross-origin",
-        "permissions-policy": "geolocation=(), microphone=(), camera=(), payment=(), usb=(), magnetometer=(), gyroscope=(), accelerometer=()"
+        "permissions-policy": "geolocation=(self), microphone=(), camera=(), payment=(), usb=(), magnetometer=(), gyroscope=(), accelerometer=()"
       },
       "redirects": 2,
       "axe": {
         "version": "4.14.0",
-        "passes": 27,
-        "incomplete": 1,
+        "passes": 32,
+        "incomplete": 2,
         "violations": [],
         "impactCounts": {
           "critical": 0,
@@ -4574,23 +4407,17 @@
         "hasViewport": true,
         "hasDescription": true,
         "h1": 1,
-        "nodes": 1009,
-        "links": 112,
+        "nodes": 2313,
+        "links": 341,
         "badLinkText": 0,
-        "images": 39,
+        "images": 63,
         "imagesNoAlt": 0,
-        "forms": 0,
-        "requests": 173,
-        "transferBytes": 4786709,
-        "domContentLoaded": 3608,
+        "forms": 3,
+        "requests": 95,
+        "transferBytes": 1112587,
+        "domContentLoaded": 2433,
         "mobileOverflowPx": 0,
         "consoleErrors": [
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
           "Failed to load resource: net::ERR_FAILED",
           "Failed to load resource: net::ERR_FAILED",
           "Failed to load resource: net::ERR_FAILED",
@@ -4602,17 +4429,17 @@
       "scores": {
         "a11y": 100,
         "security": 100,
-        "performance": 69,
+        "performance": 84,
         "mobile": 100,
-        "overall": 97
+        "overall": 98
       },
-      "durationMs": 12870
+      "durationMs": 15059
     },
     {
-      "host": "compensatii.gov.md",
-      "auditedAt": "2026-11-13T20:38:00.744Z",
-      "url": "https://compensatii.gov.md/ro/home",
-      "finalHost": "compensatii.gov.md",
+      "host": "aap.gov.md",
+      "auditedAt": "2026-12-01T07:04:58.935Z",
+      "url": "https://aap.gov.md/",
+      "finalHost": "aap.gov.md",
       "status": 200,
       "ok": true,
       "stub": false,
@@ -4620,22 +4447,22 @@
       "tls": {
         "ok": true,
         "error": null,
-        "validTo": "Dec 20 05:07:49 2026 GMT"
+        "validTo": "Jan 31 11:35:39 2027 GMT"
       },
       "headers": {
-        "content-type": "text/html; charset=UTF-8",
+        "content-type": "text/html",
         "strict-transport-security": null,
-        "content-security-policy": null,
-        "x-content-type-options": null,
+        "content-security-policy": "script-src 'nonce-9ERJVPMWYNZB+mZoeO5MUA=='; style-src 'nonce-9ERJVPMWYNZB+mZoeO5MUA=='; frame-ancestors 'self'",
+        "x-content-type-options": "nosniff",
         "x-frame-options": "SAMEORIGIN",
-        "referrer-policy": "strict-origin",
-        "permissions-policy": "autoplay=(), camera=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), midi=(), payment=(), usb=(), interest-cohort=()"
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "permissions-policy": null
       },
       "redirects": 0,
       "axe": {
         "version": "4.14.0",
-        "passes": 15,
-        "incomplete": 1,
+        "passes": 6,
+        "incomplete": 0,
         "violations": [],
         "impactCounts": {
           "critical": 0,
@@ -4646,41 +4473,316 @@
       },
       "meta": {
         "lang": "en",
-        "title": "Programul “Ajutor la contor” - Guvernul Republicii Moldova.-Acasă",
+        "title": "Un moment, vă rog…",
         "hasViewport": true,
-        "hasDescription": true,
-        "h1": 1,
-        "nodes": 185,
-        "links": 19,
+        "hasDescription": false,
+        "h1": 0,
+        "nodes": 34,
+        "links": 0,
         "badLinkText": 0,
-        "images": 9,
+        "images": 0,
         "imagesNoAlt": 0,
         "forms": 0,
-        "requests": 71,
-        "transferBytes": 1034337,
-        "domContentLoaded": 3644,
+        "requests": 2,
+        "transferBytes": 12873,
+        "domContentLoaded": 624,
         "mobileOverflowPx": 0,
         "consoleErrors": [
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED"
+          "Failed to load resource: the server responded with a status of 404 ()"
         ],
         "failedRequests": []
       },
-      "flags": [],
+      "flags": [
+        "no-h1"
+      ],
       "scores": {
         "a11y": 100,
-        "security": 75,
+        "security": 85,
         "performance": 100,
         "mobile": 100,
-        "overall": 94
+        "overall": 96
       },
-      "durationMs": 7163
+      "durationMs": 5001
+    },
+    {
+      "host": "anre.md",
+      "auditedAt": "2026-12-01T07:05:03.938Z",
+      "url": "https://anre.md/",
+      "finalHost": "anre.md",
+      "status": 200,
+      "ok": true,
+      "stub": false,
+      "error": null,
+      "tls": {
+        "ok": true,
+        "error": null,
+        "validTo": "Jan 23 10:52:51 2027 GMT"
+      },
+      "headers": {
+        "content-type": "text/html",
+        "strict-transport-security": null,
+        "content-security-policy": "script-src 'nonce-wyKPF6630GdNV8wb8nhsxA=='; style-src 'nonce-wyKPF6630GdNV8wb8nhsxA=='; frame-ancestors 'self'",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "permissions-policy": null
+      },
+      "redirects": 0,
+      "axe": {
+        "version": "4.14.0",
+        "passes": 6,
+        "incomplete": 0,
+        "violations": [],
+        "impactCounts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        }
+      },
+      "meta": {
+        "lang": "en",
+        "title": "Un moment, vă rog…",
+        "hasViewport": true,
+        "hasDescription": false,
+        "h1": 0,
+        "nodes": 34,
+        "links": 0,
+        "badLinkText": 0,
+        "images": 0,
+        "imagesNoAlt": 0,
+        "forms": 0,
+        "requests": 2,
+        "transferBytes": 12851,
+        "domContentLoaded": 567,
+        "mobileOverflowPx": 0,
+        "consoleErrors": [
+          "Failed to load resource: the server responded with a status of 404 ()"
+        ],
+        "failedRequests": []
+      },
+      "flags": [
+        "no-h1"
+      ],
+      "scores": {
+        "a11y": 100,
+        "security": 85,
+        "performance": 100,
+        "mobile": 100,
+        "overall": 96
+      },
+      "durationMs": 3885
+    },
+    {
+      "host": "old.mc.gov.md",
+      "auditedAt": "2026-12-01T07:07:48.464Z",
+      "url": "https://old.mc.gov.md/",
+      "finalHost": "old.mc.gov.md",
+      "status": 200,
+      "ok": true,
+      "stub": false,
+      "error": null,
+      "tls": {
+        "ok": true,
+        "error": null,
+        "validTo": "Jan 23 17:52:40 2027 GMT"
+      },
+      "headers": {
+        "content-type": "text/html",
+        "strict-transport-security": null,
+        "content-security-policy": "script-src 'nonce-1o7zcO0+BWZvCTzVirnHKw=='; style-src 'nonce-1o7zcO0+BWZvCTzVirnHKw=='; frame-ancestors 'self'",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "permissions-policy": null
+      },
+      "redirects": 0,
+      "axe": {
+        "version": "4.14.0",
+        "passes": 6,
+        "incomplete": 0,
+        "violations": [],
+        "impactCounts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        }
+      },
+      "meta": {
+        "lang": "en",
+        "title": "Un moment, vă rog…",
+        "hasViewport": true,
+        "hasDescription": false,
+        "h1": 0,
+        "nodes": 34,
+        "links": 0,
+        "badLinkText": 0,
+        "images": 0,
+        "imagesNoAlt": 0,
+        "forms": 0,
+        "requests": 2,
+        "transferBytes": 12946,
+        "domContentLoaded": 544,
+        "mobileOverflowPx": 0,
+        "consoleErrors": [
+          "Failed to load resource: the server responded with a status of 404 ()"
+        ],
+        "failedRequests": []
+      },
+      "flags": [
+        "no-h1"
+      ],
+      "scores": {
+        "a11y": 100,
+        "security": 85,
+        "performance": 100,
+        "mobile": 100,
+        "overall": 96
+      },
+      "durationMs": 3602
+    },
+    {
+      "host": "www.antitrafic.gov.md",
+      "auditedAt": "2026-12-01T07:09:07.880Z",
+      "url": "https://www.antitrafic.gov.md/",
+      "finalHost": "www.antitrafic.gov.md",
+      "status": 200,
+      "ok": true,
+      "stub": false,
+      "error": null,
+      "tls": {
+        "ok": true,
+        "error": null,
+        "validTo": "Feb 14 12:35:52 2027 GMT"
+      },
+      "headers": {
+        "content-type": "text/html",
+        "strict-transport-security": null,
+        "content-security-policy": "script-src 'nonce-Qj89RUHDqBe75A+/F3zuKg=='; style-src 'nonce-Qj89RUHDqBe75A+/F3zuKg=='; frame-ancestors 'self'",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "permissions-policy": null
+      },
+      "redirects": 0,
+      "axe": {
+        "version": "4.14.0",
+        "passes": 6,
+        "incomplete": 0,
+        "violations": [],
+        "impactCounts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        }
+      },
+      "meta": {
+        "lang": "en",
+        "title": "Un moment, vă rog…",
+        "hasViewport": true,
+        "hasDescription": false,
+        "h1": 0,
+        "nodes": 34,
+        "links": 0,
+        "badLinkText": 0,
+        "images": 0,
+        "imagesNoAlt": 0,
+        "forms": 0,
+        "requests": 2,
+        "transferBytes": 12904,
+        "domContentLoaded": 542,
+        "mobileOverflowPx": 0,
+        "consoleErrors": [
+          "Failed to load resource: the server responded with a status of 404 ()"
+        ],
+        "failedRequests": []
+      },
+      "flags": [
+        "no-h1"
+      ],
+      "scores": {
+        "a11y": 100,
+        "security": 85,
+        "performance": 100,
+        "mobile": 100,
+        "overall": 96
+      },
+      "durationMs": 3621
+    },
+    {
+      "host": "www.old.mcloud.gov.md",
+      "auditedAt": "2026-12-01T07:10:35.286Z",
+      "url": "https://www.old.mcloud.gov.md/",
+      "finalHost": "www.old.mcloud.gov.md",
+      "status": 200,
+      "ok": true,
+      "stub": false,
+      "error": null,
+      "tls": {
+        "ok": true,
+        "error": null,
+        "validTo": "Jan 23 09:49:47 2027 GMT"
+      },
+      "headers": {
+        "content-type": "text/html",
+        "strict-transport-security": null,
+        "content-security-policy": "script-src 'nonce-50B8s++kHLFCjkea4jk5Dw=='; style-src 'nonce-50B8s++kHLFCjkea4jk5Dw=='; frame-ancestors 'self'",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "permissions-policy": null
+      },
+      "redirects": 0,
+      "axe": {
+        "version": "4.14.0",
+        "passes": 6,
+        "incomplete": 0,
+        "violations": [],
+        "impactCounts": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        }
+      },
+      "meta": {
+        "lang": "en",
+        "title": "Un moment, vă rog…",
+        "hasViewport": true,
+        "hasDescription": false,
+        "h1": 0,
+        "nodes": 34,
+        "links": 0,
+        "badLinkText": 0,
+        "images": 0,
+        "imagesNoAlt": 0,
+        "forms": 0,
+        "requests": 2,
+        "transferBytes": 12854,
+        "domContentLoaded": 563,
+        "mobileOverflowPx": 0,
+        "consoleErrors": [
+          "Failed to load resource: the server responded with a status of 404 ()"
+        ],
+        "failedRequests": []
+      },
+      "flags": [
+        "no-h1"
+      ],
+      "scores": {
+        "a11y": 100,
+        "security": 85,
+        "performance": 100,
+        "mobile": 100,
+        "overall": 96
+      },
+      "durationMs": 3678
     },
     {
       "host": "intranet.ancd.gov.md",
-      "auditedAt": "2026-11-13T20:40:34.932Z",
+      "auditedAt": "2026-12-01T07:07:30.187Z",
       "url": "https://intranet.ancd.gov.md/",
       "finalHost": "intranet.ancd.gov.md",
       "status": 200,
@@ -4727,8 +4829,8 @@
         "imagesNoAlt": 0,
         "forms": 1,
         "requests": 25,
-        "transferBytes": 254051,
-        "domContentLoaded": 1364,
+        "transferBytes": 252704,
+        "domContentLoaded": 1326,
         "mobileOverflowPx": 0,
         "consoleErrors": [
           "Failed to load resource: net::ERR_FAILED",
@@ -4747,11 +4849,11 @@
         "mobile": 100,
         "overall": 93
       },
-      "durationMs": 4679
+      "durationMs": 4840
     },
     {
       "host": "permits.gov.md",
-      "auditedAt": "2026-11-13T20:38:20.062Z",
+      "auditedAt": "2026-12-01T07:05:41.559Z",
       "url": "https://permits.gov.md/",
       "finalHost": "permits.gov.md",
       "status": 200,
@@ -4810,8 +4912,8 @@
         "imagesNoAlt": 0,
         "forms": 1,
         "requests": 23,
-        "transferBytes": 502187,
-        "domContentLoaded": 1656,
+        "transferBytes": 502186,
+        "domContentLoaded": 1662,
         "mobileOverflowPx": 0,
         "consoleErrors": [
           "Failed to load resource: the server responded with a status of 400 ()"
@@ -4829,13 +4931,13 @@
         "mobile": 100,
         "overall": 93
       },
-      "durationMs": 5077
+      "durationMs": 4785
     },
     {
-      "host": "www.intranet.ancd.gov.md",
-      "auditedAt": "2026-11-13T20:42:06.451Z",
-      "url": "https://www.intranet.ancd.gov.md/",
-      "finalHost": "www.intranet.ancd.gov.md",
+      "host": "seq.cnddcm.gov.md",
+      "auditedAt": "2026-12-01T07:08:52.054Z",
+      "url": "https://seq.cnddcm.gov.md/#/login",
+      "finalHost": "seq.cnddcm.gov.md",
       "status": 200,
       "ok": true,
       "stub": false,
@@ -4843,22 +4945,22 @@
       "tls": {
         "ok": true,
         "error": null,
-        "validTo": "Jan 22 04:49:45 2027 GMT"
+        "validTo": "Jan  2 09:09:16 2027 GMT"
       },
       "headers": {
-        "content-type": "text/html; charset=utf-8",
-        "strict-transport-security": null,
-        "content-security-policy": null,
+        "content-type": "text/html",
+        "strict-transport-security": "max-age=63072000",
+        "content-security-policy": "default-src 'self'; frame-src 'self'; connect-src 'self' ws:; img-src 'self' https: blob:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-eval' 'unsafe-inline'",
         "x-content-type-options": "nosniff",
-        "x-frame-options": "SAMEORIGIN",
-        "referrer-policy": null,
-        "permissions-policy": null
+        "x-frame-options": "DENY, SAMEORIGIN",
+        "referrer-policy": "strict-origin",
+        "permissions-policy": "autoplay=(), camera=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), midi=(), payment=(), usb=(), interest-cohort=()"
       },
       "redirects": 0,
       "axe": {
         "version": "4.14.0",
-        "passes": 19,
-        "incomplete": 2,
+        "passes": 16,
+        "incomplete": 0,
         "violations": [],
         "impactCounts": {
           "critical": 0,
@@ -4868,45 +4970,45 @@
         }
       },
       "meta": {
-        "lang": "ro",
-        "title": "Bun venit la ANCD Intranet | ANCD Intranet",
-        "hasViewport": true,
+        "lang": "en",
+        "title": "Seq",
+        "hasViewport": false,
         "hasDescription": false,
         "h1": 0,
-        "nodes": 86,
-        "links": 6,
+        "nodes": 89,
+        "links": 3,
         "badLinkText": 0,
-        "images": 1,
+        "images": 0,
         "imagesNoAlt": 0,
-        "forms": 1,
-        "requests": 25,
-        "transferBytes": 254050,
-        "domContentLoaded": 1371,
-        "mobileOverflowPx": 0,
+        "forms": 3,
+        "requests": 19,
+        "transferBytes": 1167404,
+        "domContentLoaded": 2172,
+        "mobileOverflowPx": 510,
         "consoleErrors": [
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
           "Failed to load resource: net::ERR_FAILED"
         ],
         "failedRequests": []
       },
       "flags": [
-        "no-h1"
+        "no-viewport",
+        "no-h1",
+        "mobile-overflow"
       ],
       "scores": {
         "a11y": 100,
-        "security": 70,
+        "security": 100,
         "performance": 100,
-        "mobile": 100,
+        "mobile": 55,
         "overall": 93
       },
-      "durationMs": 4680
+      "durationMs": 5514
     },
     {
-      "host": "asp.gov.md",
-      "auditedAt": "2026-11-13T20:37:29.119Z",
-      "url": "https://www.asp.gov.md/ro",
-      "finalHost": "www.asp.gov.md",
+      "host": "social.gov.md",
+      "auditedAt": "2026-12-01T07:05:48.610Z",
+      "url": "https://social.gov.md/",
+      "finalHost": "social.gov.md",
       "status": 200,
       "ok": true,
       "stub": false,
@@ -4914,269 +5016,34 @@
       "tls": {
         "ok": true,
         "error": null,
-        "validTo": "Jan 21 09:36:37 2027 GMT"
+        "validTo": "Jan 23 08:52:40 2027 GMT"
       },
       "headers": {
-        "content-type": "text/html; charset=utf-8",
-        "strict-transport-security": null,
-        "content-security-policy": null,
+        "content-type": "text/html; charset=UTF-8",
+        "strict-transport-security": "max-age=31536000",
+        "content-security-policy": "default-src 'self'; script-src 'self' blob: 'nonce-KGJhaS1xcNr74Y+ZTR0XJGLA' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' blob: data:; connect-src 'self' blob: data:; worker-src 'self' blob:; frame-src 'self' blob: https://www.google.com/maps/embed https://www.google.com/maps; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'",
         "x-content-type-options": "nosniff",
         "x-frame-options": "SAMEORIGIN",
-        "referrer-policy": null,
-        "permissions-policy": null
-      },
-      "redirects": 2,
-      "axe": {
-        "version": "4.14.0",
-        "passes": 32,
-        "incomplete": 2,
-        "violations": [],
-        "impactCounts": {
-          "critical": 0,
-          "serious": 0,
-          "moderate": 0,
-          "minor": 0
-        }
-      },
-      "meta": {
-        "lang": "ro",
-        "title": "Agenția Servicii Publice",
-        "hasViewport": true,
-        "hasDescription": true,
-        "h1": 1,
-        "nodes": 2018,
-        "links": 263,
-        "badLinkText": 0,
-        "images": 22,
-        "imagesNoAlt": 0,
-        "forms": 1,
-        "requests": 40,
-        "transferBytes": 656920,
-        "domContentLoaded": 1149,
-        "mobileOverflowPx": 0,
-        "consoleErrors": [
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED"
-        ],
-        "failedRequests": []
-      },
-      "flags": [],
-      "scores": {
-        "a11y": 100,
-        "security": 70,
-        "performance": 91,
-        "mobile": 100,
-        "overall": 92
-      },
-      "durationMs": 6570
-    },
-    {
-      "host": "mconnect.gov.md",
-      "auditedAt": "2026-11-13T20:40:52.454Z",
-      "url": "https://mconnect.gov.md/ro/catalog",
-      "finalHost": "mconnect.gov.md",
-      "status": 200,
-      "ok": true,
-      "stub": false,
-      "error": null,
-      "tls": {
-        "ok": true,
-        "error": null,
-        "validTo": "Dec 20 05:07:49 2026 GMT"
-      },
-      "headers": {
-        "content-type": "text/html",
-        "strict-transport-security": "max-age=31536000",
-        "content-security-policy": "frame-ancestors mpass.gov.md;",
-        "x-content-type-options": "nosniff",
-        "x-frame-options": null,
-        "referrer-policy": null,
-        "permissions-policy": null
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "permissions-policy": "camera=(), microphone=(), payment=()"
       },
       "redirects": 0,
       "axe": {
         "version": "4.14.0",
-        "passes": 27,
-        "incomplete": 0,
-        "violations": [
-          {
-            "id": "aria-hidden-focus",
-            "impact": "serious",
-            "help": "ARIA hidden element must not be focusable or contain focusable elements",
-            "description": "Ensure aria-hidden elements are not focusable nor contain focusable elements",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=playwright",
-            "nodes": 1,
-            "sample": [
-              "#search-modal"
-            ]
-          },
-          {
-            "id": "link-name",
-            "impact": "serious",
-            "help": "Links must have discernible text",
-            "description": "Ensure links have discernible text",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
-            "nodes": 1,
-            "sample": [
-              ".fod-header__toggle--link"
-            ]
-          }
-        ],
-        "impactCounts": {
-          "critical": 0,
-          "serious": 2,
-          "moderate": 0,
-          "minor": 0
-        }
-      },
-      "meta": {
-        "lang": "ro",
-        "title": "MConnect - platforma guvernamentală de interoperabilitate",
-        "hasViewport": true,
-        "hasDescription": true,
-        "h1": 1,
-        "nodes": 796,
-        "links": 85,
-        "badLinkText": 0,
-        "images": 6,
-        "imagesNoAlt": 0,
-        "forms": 0,
-        "requests": 75,
-        "transferBytes": 1798567,
-        "domContentLoaded": 1759,
-        "mobileOverflowPx": 0,
-        "consoleErrors": [],
-        "failedRequests": []
-      },
-      "flags": [],
-      "scores": {
-        "a11y": 89,
-        "security": 90,
-        "performance": 100,
-        "mobile": 100,
-        "overall": 92
-      },
-      "durationMs": 5496
-    },
-    {
-      "host": "e-pescuit.mediu.gov.md",
-      "auditedAt": "2026-11-13T20:38:37.664Z",
-      "url": "https://e-pescuit.mediu.gov.md/",
-      "finalHost": "e-pescuit.mediu.gov.md",
-      "status": 200,
-      "ok": true,
-      "stub": false,
-      "error": null,
-      "tls": {
-        "ok": true,
-        "error": null,
-        "validTo": "Feb  7 02:53:10 2027 GMT"
-      },
-      "headers": {
-        "content-type": "text/html; charset=UTF-8",
-        "strict-transport-security": null,
-        "content-security-policy": null,
-        "x-content-type-options": null,
-        "x-frame-options": null,
-        "referrer-policy": null,
-        "permissions-policy": null
-      },
-      "redirects": 0,
-      "axe": {
-        "version": "4.14.0",
-        "passes": 25,
-        "incomplete": 1,
-        "violations": [],
-        "impactCounts": {
-          "critical": 0,
-          "serious": 0,
-          "moderate": 0,
-          "minor": 0
-        }
-      },
-      "meta": {
-        "lang": "ro",
-        "title": "ePescuit.md Agenția de mediu",
-        "hasViewport": true,
-        "hasDescription": true,
-        "h1": 1,
-        "nodes": 274,
-        "links": 11,
-        "badLinkText": 0,
-        "images": 9,
-        "imagesNoAlt": 0,
-        "forms": 1,
-        "requests": 49,
-        "transferBytes": 2328984,
-        "domContentLoaded": 2313,
-        "mobileOverflowPx": 0,
-        "consoleErrors": [
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: the server responded with a status of 404 (Not Found)"
-        ],
-        "failedRequests": []
-      },
-      "flags": [],
-      "scores": {
-        "a11y": 100,
-        "security": 60,
-        "performance": 99,
-        "mobile": 100,
-        "overall": 90
-      },
-      "durationMs": 5547
-    },
-    {
-      "host": "geoportalinds.gov.md",
-      "auditedAt": "2026-11-13T20:38:16.809Z",
-      "url": "https://geoportalinds.gov.md/ro/landing-page-ro/",
-      "finalHost": "geoportalinds.gov.md",
-      "status": 200,
-      "ok": true,
-      "stub": false,
-      "error": null,
-      "tls": {
-        "ok": true,
-        "error": null,
-        "validTo": "Jan 30 07:31:33 2027 GMT"
-      },
-      "headers": {
-        "content-type": "text/html; charset=UTF-8",
-        "strict-transport-security": null,
-        "content-security-policy": "upgrade-insecure-requests",
-        "x-content-type-options": null,
-        "x-frame-options": null,
-        "referrer-policy": null,
-        "permissions-policy": null
-      },
-      "redirects": 1,
-      "axe": {
-        "version": "4.14.0",
-        "passes": 21,
+        "passes": 29,
         "incomplete": 1,
         "violations": [
           {
-            "id": "link-name",
+            "id": "label-content-name-mismatch",
             "impact": "serious",
-            "help": "Links must have discernible text",
-            "description": "Ensure links have discernible text",
-            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
-            "nodes": 1,
+            "help": "Elements must have their visible text as part of their accessible name",
+            "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+            "nodes": 3,
             "sample": [
-              ".elementor-icon-wrapper > .elementor-icon"
+              ".utility-tools > .language-list[aria-label=\"Alege limba\"] > li:nth-child(1) > a[lang=\"ro\"][aria-current=\"true\"][aria-lab",
+              ".utility-tools > .language-list[aria-label=\"Alege limba\"] > li:nth-child(2) > a[lang=\"en\"][aria-label=\"English\"][hreflan",
+              ".utility-tools > .language-list[aria-label=\"Alege limba\"] > li:nth-child(3) > a[lang=\"ru\"][aria-label=\"Русский\"][hreflan"
             ]
           }
         ],
@@ -5189,113 +5056,34 @@
       },
       "meta": {
         "lang": "ro-RO",
-        "title": "Pagina de start Geoportal INDS - NSDI Geoportal",
+        "title": "Ministerului Muncii și Protecției Sociale – MMPS",
         "hasViewport": true,
         "hasDescription": false,
         "h1": 1,
-        "nodes": 478,
-        "links": 13,
+        "nodes": 897,
+        "links": 126,
         "badLinkText": 0,
-        "images": 3,
+        "images": 19,
         "imagesNoAlt": 0,
-        "forms": 0,
-        "requests": 99,
-        "transferBytes": 676466,
-        "domContentLoaded": 1626,
+        "forms": 1,
+        "requests": 23,
+        "transferBytes": 1278936,
+        "domContentLoaded": 1636,
         "mobileOverflowPx": 0,
         "consoleErrors": [
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
           "Failed to load resource: net::ERR_FAILED"
         ],
         "failedRequests": []
       },
       "flags": [],
       "scores": {
-        "a11y": 94,
-        "security": 75,
-        "performance": 97,
+        "a11y": 86,
+        "security": 100,
+        "performance": 100,
         "mobile": 100,
-        "overall": 90
+        "overall": 93
       },
-      "durationMs": 6286
-    },
-    {
-      "host": "msign.gov.md",
-      "auditedAt": "2026-11-13T20:40:57.951Z",
-      "url": "https://msign.gov.md/#/",
-      "finalHost": "msign.gov.md",
-      "status": 200,
-      "ok": true,
-      "stub": false,
-      "error": null,
-      "tls": {
-        "ok": true,
-        "error": null,
-        "validTo": "Dec 20 05:07:49 2026 GMT"
-      },
-      "headers": {
-        "content-type": "text/html",
-        "strict-transport-security": null,
-        "content-security-policy": null,
-        "x-content-type-options": null,
-        "x-frame-options": null,
-        "referrer-policy": null,
-        "permissions-policy": null
-      },
-      "redirects": 0,
-      "axe": {
-        "version": "4.14.0",
-        "passes": 25,
-        "incomplete": 1,
-        "violations": [],
-        "impactCounts": {
-          "critical": 0,
-          "serious": 0,
-          "moderate": 0,
-          "minor": 0
-        }
-      },
-      "meta": {
-        "lang": "ro",
-        "title": "MSign - Serviciul guvernamental de semnătură electronică",
-        "hasViewport": true,
-        "hasDescription": false,
-        "h1": 1,
-        "nodes": 274,
-        "links": 21,
-        "badLinkText": 0,
-        "images": 1,
-        "imagesNoAlt": 0,
-        "forms": 0,
-        "requests": 102,
-        "transferBytes": 574308,
-        "domContentLoaded": 2412,
-        "mobileOverflowPx": 0,
-        "consoleErrors": [
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED",
-          "Failed to load resource: net::ERR_FAILED"
-        ],
-        "failedRequests": []
-      },
-      "flags": [],
-      "scores": {
-        "a11y": 100,
-        "security": 60,
-        "performance": 96,
-        "mobile": 100,
-        "overall": 90
-      },
-      "durationMs": 5901
+      "durationMs": 5932
     }
   ],
   "discovered": 430

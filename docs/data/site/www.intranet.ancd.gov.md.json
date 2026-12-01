@@ -1,6 +1,6 @@
 {
   "host": "www.intranet.ancd.gov.md",
-  "auditedAt": "2026-11-13T20:42:06.451Z",
+  "auditedAt": "2026-12-01T07:08:40.040Z",
   "url": "https://www.intranet.ancd.gov.md/",
   "finalHost": "www.intranet.ancd.gov.md",
   "status": 200,
@@ -47,8 +47,8 @@
     "imagesNoAlt": 0,
     "forms": 1,
     "requests": 25,
-    "transferBytes": 254050,
-    "domContentLoaded": 1371,
+    "transferBytes": 252864,
+    "domContentLoaded": 1147,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -67,5 +67,5 @@
     "mobile": 100,
     "overall": 93
   },
-  "durationMs": 4680
+  "durationMs": 4454
 }

@@ -1,6 +1,6 @@
 {
   "host": "silva.gov.md",
-  "auditedAt": "2026-11-13T20:38:35.806Z",
+  "auditedAt": "2026-12-01T07:05:51.381Z",
   "url": "https://kaas-ms.itsec.md/",
   "finalHost": "kaas-ms.itsec.md",
   "status": 403,
@@ -25,5 +25,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 48010
+  "durationMs": 46864
 }

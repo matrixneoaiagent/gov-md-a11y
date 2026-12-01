@@ -1,6 +1,6 @@
 {
   "host": "servicii.gov.md",
-  "auditedAt": "2026-11-13T20:42:16.987Z",
+  "auditedAt": "2026-12-01T07:09:48.077Z",
   "url": "https://evo.gov.md/acasa?showModal=true",
   "finalHost": "evo.gov.md",
   "status": 200,
@@ -19,13 +19,13 @@
     "x-content-type-options": "nosniff",
     "x-frame-options": "SAMEORIGIN",
     "referrer-policy": "strict-origin-when-cross-origin",
-    "permissions-policy": "geolocation=(), microphone=(), camera=(), payment=(), usb=(), magnetometer=(), gyroscope=(), accelerometer=()"
+    "permissions-policy": "geolocation=(self), microphone=(), camera=(), payment=(), usb=(), magnetometer=(), gyroscope=(), accelerometer=()"
   },
   "redirects": 2,
   "axe": {
     "version": "4.14.0",
-    "passes": 27,
-    "incomplete": 1,
+    "passes": 32,
+    "incomplete": 2,
     "violations": [],
     "impactCounts": {
       "critical": 0,
@@ -40,23 +40,17 @@
     "hasViewport": true,
     "hasDescription": true,
     "h1": 1,
-    "nodes": 1009,
-    "links": 112,
+    "nodes": 2313,
+    "links": 341,
     "badLinkText": 0,
-    "images": 39,
+    "images": 63,
     "imagesNoAlt": 0,
-    "forms": 0,
-    "requests": 173,
-    "transferBytes": 4786709,
-    "domContentLoaded": 3608,
+    "forms": 3,
+    "requests": 95,
+    "transferBytes": 1112587,
+    "domContentLoaded": 2433,
     "mobileOverflowPx": 0,
     "consoleErrors": [
-      "Failed to load resource: net::ERR_FAILED",
-      "Failed to load resource: net::ERR_FAILED",
-      "Failed to load resource: net::ERR_FAILED",
-      "Failed to load resource: net::ERR_FAILED",
-      "Failed to load resource: net::ERR_FAILED",
-      "Failed to load resource: net::ERR_FAILED",
       "Failed to load resource: net::ERR_FAILED",
       "Failed to load resource: net::ERR_FAILED",
       "Failed to load resource: net::ERR_FAILED",
@@ -68,9 +62,9 @@
   "scores": {
     "a11y": 100,
     "security": 100,
-    "performance": 69,
+    "performance": 84,
     "mobile": 100,
-    "overall": 97
+    "overall": 98
   },
-  "durationMs": 12870
+  "durationMs": 15059
 }

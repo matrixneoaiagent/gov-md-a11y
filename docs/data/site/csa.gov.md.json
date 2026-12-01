@@ -1,6 +1,6 @@
 {
   "host": "csa.gov.md",
-  "auditedAt": "2026-11-13T20:37:40.048Z",
+  "auditedAt": "2026-12-01T07:05:15.529Z",
   "url": "https://csa.gov.md/",
   "finalHost": "csa.gov.md",
   "status": 200,
@@ -95,10 +95,12 @@
     "imagesNoAlt": 5,
     "forms": 0,
     "requests": 13,
-    "transferBytes": 225699,
-    "domContentLoaded": 1449,
+    "transferBytes": 225698,
+    "domContentLoaded": 2111,
     "mobileOverflowPx": 0,
-    "consoleErrors": [],
+    "consoleErrors": [
+      "Permissions policy violation: unload is not allowed in this document."
+    ],
     "failedRequests": []
   },
   "flags": [
@@ -112,5 +114,5 @@
     "mobile": 100,
     "overall": 59
   },
-  "durationMs": 6000
+  "durationMs": 6862
 }

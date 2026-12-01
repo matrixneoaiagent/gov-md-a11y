@@ -1,6 +1,6 @@
 {
   "host": "reformaasistenteisociale.gov.md",
-  "auditedAt": "2026-11-13T20:42:19.060Z",
+  "auditedAt": "2026-12-01T07:09:29.412Z",
   "url": "https://restart.gov.md/",
   "finalHost": "restart.gov.md",
   "status": 200,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Dec 19 09:52:40 2026 GMT"
+    "validTo": "Feb 17 09:52:41 2027 GMT"
   },
   "headers": {
     "content-type": "text/html; charset=UTF-8",
@@ -55,11 +55,11 @@
         "help": "Elements must meet minimum color contrast ratio thresholds",
         "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
         "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
-        "nodes": 4,
+        "nodes": 5,
         "sample": [
+          ".wpmtst_submit_testimonial",
           ".swiper-slide-active.slider-documents__slide[aria-label=\"1 / 4\"] > .button__pdf.button[download=\"\"]",
-          ".swiper-slide-next.slider-documents__slide[aria-label=\"2 / 4\"] > .button__pdf.button[download=\"\"]",
-          ".slider-documents__slide.swiper-slide[aria-label=\"3 / 4\"] > .button__pdf.button[download=\"\"]"
+          ".swiper-slide-next.slider-documents__slide[aria-label=\"2 / 4\"] > .button__pdf.button[download=\"\"]"
         ]
       },
       {
@@ -110,15 +110,15 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 0,
-    "nodes": 332,
+    "nodes": 327,
     "links": 33,
     "badLinkText": 0,
-    "images": 22,
+    "images": 19,
     "imagesNoAlt": 0,
     "forms": 1,
-    "requests": 45,
-    "transferBytes": 3555242,
-    "domContentLoaded": 2198,
+    "requests": 44,
+    "transferBytes": 3548733,
+    "domContentLoaded": 2517,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -138,11 +138,11 @@
     "no-h1"
   ],
   "scores": {
-    "a11y": 53,
+    "a11y": 52,
     "security": 60,
     "performance": 92,
     "mobile": 100,
-    "overall": 66
+    "overall": 65
   },
-  "durationMs": 6662
+  "durationMs": 6869
 }

@@ -1,6 +1,6 @@
 {
   "host": "doc.social.gov.md",
-  "auditedAt": "2026-11-13T20:38:10.528Z",
+  "auditedAt": "2026-12-01T07:05:03.368Z",
   "url": "https://doc.social.gov.md/",
   "finalHost": "doc.social.gov.md",
   "status": 200,
@@ -73,7 +73,7 @@
     "forms": 0,
     "requests": 4,
     "transferBytes": 12638,
-    "domContentLoaded": 756,
+    "domContentLoaded": 511,
     "mobileOverflowPx": 0,
     "consoleErrors": [],
     "failedRequests": []
@@ -89,5 +89,5 @@
     "mobile": 100,
     "overall": 75
   },
-  "durationMs": 4674
+  "durationMs": 3603
 }

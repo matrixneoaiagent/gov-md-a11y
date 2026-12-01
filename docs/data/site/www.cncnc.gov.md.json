@@ -1,6 +1,6 @@
 {
   "host": "www.cncnc.gov.md",
-  "auditedAt": "2026-11-13T20:42:13.430Z",
+  "auditedAt": "2026-12-01T07:09:24.380Z",
   "url": "https://cncnc.gov.md/",
   "finalHost": "www.cncnc.gov.md",
   "status": 200,
@@ -77,7 +77,7 @@
     "forms": 1,
     "requests": 75,
     "transferBytes": 1218227,
-    "domContentLoaded": 3768,
+    "domContentLoaded": 3181,
     "mobileOverflowPx": 0,
     "consoleErrors": [],
     "failedRequests": []
@@ -93,5 +93,5 @@
     "mobile": 100,
     "overall": 56
   },
-  "durationMs": 8313
+  "durationMs": 7715
 }

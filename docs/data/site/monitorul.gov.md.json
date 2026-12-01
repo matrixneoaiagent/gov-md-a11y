@@ -1,6 +1,6 @@
 {
   "host": "monitorul.gov.md",
-  "auditedAt": "2026-11-13T20:40:51.744Z",
+  "auditedAt": "2026-12-01T07:08:28.165Z",
   "url": "https://monitorul.gov.md/",
   "finalHost": "monitorul.gov.md",
   "status": 200,
@@ -100,15 +100,15 @@
     "hasViewport": true,
     "hasDescription": true,
     "h1": 1,
-    "nodes": 779,
+    "nodes": 770,
     "links": 64,
     "badLinkText": 0,
     "images": 19,
     "imagesNoAlt": 3,
     "forms": 2,
-    "requests": 56,
-    "transferBytes": 1141131,
-    "domContentLoaded": 7365,
+    "requests": 61,
+    "transferBytes": 1141672,
+    "domContentLoaded": 2138,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED"
@@ -123,5 +123,5 @@
     "mobile": 100,
     "overall": 69
   },
-  "durationMs": 11341
+  "durationMs": 5772
 }

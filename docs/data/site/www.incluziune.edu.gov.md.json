@@ -1,6 +1,6 @@
 {
   "host": "www.incluziune.edu.gov.md",
-  "auditedAt": "2026-11-13T20:41:00.064Z",
+  "auditedAt": "2026-12-01T07:09:19.782Z",
   "url": "https://www.incluziune.edu.gov.md/",
   "finalHost": "www.incluziune.edu.gov.md",
   "status": 200,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Dec 30 03:35:45 2026 GMT"
+    "validTo": "Feb 28 03:35:49 2027 GMT"
   },
   "headers": {
     "content-type": "text/html; charset=utf-8",
@@ -72,8 +72,8 @@
     "imagesNoAlt": 0,
     "forms": 1,
     "requests": 129,
-    "transferBytes": 537851,
-    "domContentLoaded": 1474,
+    "transferBytes": 537855,
+    "domContentLoaded": 1806,
     "mobileOverflowPx": 319,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -95,5 +95,5 @@
     "mobile": 55,
     "overall": 72
   },
-  "durationMs": 5890
+  "durationMs": 6705
 }

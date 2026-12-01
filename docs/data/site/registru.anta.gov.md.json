@@ -1,6 +1,6 @@
 {
   "host": "registru.anta.gov.md",
-  "auditedAt": "2026-11-13T20:40:27.498Z",
+  "auditedAt": "2026-12-01T07:07:03.855Z",
   "url": "https://registru.anta.gov.md/",
   "finalHost": "registru.anta.gov.md",
   "status": 200,
@@ -71,7 +71,7 @@
     "forms": 0,
     "requests": 2,
     "transferBytes": 300,
-    "domContentLoaded": 586,
+    "domContentLoaded": 498,
     "mobileOverflowPx": 0,
     "consoleErrors": [],
     "failedRequests": []
@@ -89,5 +89,5 @@
     "mobile": 100,
     "overall": 85
   },
-  "durationMs": 3673
+  "durationMs": 3550
 }

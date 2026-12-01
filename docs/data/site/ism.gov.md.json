@@ -1,6 +1,6 @@
 {
   "host": "ism.gov.md",
-  "auditedAt": "2026-11-13T20:39:36.495Z",
+  "auditedAt": "2026-12-01T07:06:23.733Z",
   "url": "https://ism.gov.md/",
   "finalHost": "ism.gov.md",
   "status": 200,
@@ -111,8 +111,8 @@
     "imagesNoAlt": 0,
     "forms": 1,
     "requests": 170,
-    "transferBytes": 2704294,
-    "domContentLoaded": 2330,
+    "transferBytes": 2704330,
+    "domContentLoaded": 2000,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -138,5 +138,5 @@
     "mobile": 100,
     "overall": 49
   },
-  "durationMs": 6996
+  "durationMs": 7253
 }

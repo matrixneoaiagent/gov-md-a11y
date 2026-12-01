@@ -1,0 +1,21 @@
+{
+  "host": "minio.develop.sipc.gov.md",
+  "auditedAt": "2026-12-01T07:05:29.102Z",
+  "url": "https://minio.develop.sipc.gov.md/",
+  "finalHost": "minio.develop.sipc.gov.md",
+  "status": 502,
+  "ok": false,
+  "stub": false,
+  "error": "http 502",
+  "tls": {
+    "ok": false,
+    "error": "CERT_HAS_EXPIRED"
+  },
+  "headers": {},
+  "redirects": 1,
+  "axe": null,
+  "meta": null,
+  "flags": [],
+  "scores": null,
+  "durationMs": 16975
+}

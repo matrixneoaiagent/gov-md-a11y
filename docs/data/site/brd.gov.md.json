@@ -1,6 +1,6 @@
 {
   "host": "brd.gov.md",
-  "auditedAt": "2026-11-13T20:38:06.164Z",
+  "auditedAt": "2026-12-01T07:04:56.491Z",
   "url": "https://brd.gov.md/",
   "finalHost": "brd.gov.md",
   "status": 200,
@@ -14,17 +14,17 @@
   },
   "headers": {
     "content-type": "text/html; charset=UTF-8",
-    "strict-transport-security": null,
+    "strict-transport-security": "max-age=31536000",
     "content-security-policy": null,
-    "x-content-type-options": null,
-    "x-frame-options": null,
-    "referrer-policy": null,
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "referrer-policy": "strict-origin-when-cross-origin",
     "permissions-policy": "private-state-token-redemption=(self \"https://www.google.com\" \"https://www.gstatic.com\" \"https://recaptcha.net\" \"https://challenges.cloudflare.com\" \"https://hcaptcha.com\"), private-state-token-issuance=(self \"https://www.google.com\" \"https://www.gstatic.com\" \"https://recaptcha.net\" \"https://challenges.cloudflare.com\" \"https://hcaptcha.com\")"
   },
   "redirects": 0,
   "axe": {
     "version": "4.14.0",
-    "passes": 25,
+    "passes": 33,
     "incomplete": 1,
     "violations": [
       {
@@ -33,9 +33,8 @@
         "help": "Buttons must have discernible text",
         "description": "Ensure buttons have discernible text",
         "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=playwright",
-        "nodes": 2,
+        "nodes": 1,
         "sample": [
-          ".header__search-button",
           ".hero-search__submit"
         ]
       },
@@ -47,7 +46,7 @@
         "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label?application=playwright",
         "nodes": 1,
         "sample": [
-          ".header__nav--mobile > .search[action=\"https://brd.gov.md/\"][method=\"get\"] > input[value=\"\"][name=\"s\"][type=\"text\"]"
+          ".header__nav--mobile > .search > input[value=\"\"]"
         ]
       },
       {
@@ -59,8 +58,8 @@
         "nodes": 5,
         "sample": [
           ".header__service-line",
-          ".button__azure.button[target=\"_self\"]",
-          "li:nth-child(1) > time[datetime=\"2026-11-12\"]"
+          ".button",
+          "li:nth-child(1) > time[datetime=\"2026-11-27\"]"
         ]
       },
       {
@@ -73,23 +72,12 @@
         "sample": [
           ".header-nav > .header-nav__list.header-nav__container > .active.nav-list__item > a[href$=\"brd.gov.md/\"]"
         ]
-      },
-      {
-        "id": "meta-viewport",
-        "impact": "moderate",
-        "help": "Zooming and scaling must not be disabled",
-        "description": "Ensure <meta name=\"viewport\"> does not disable text scaling and zooming",
-        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=playwright",
-        "nodes": 1,
-        "sample": [
-          "meta[name=\"viewport\"]"
-        ]
       }
     ],
     "impactCounts": {
       "critical": 2,
       "serious": 2,
-      "moderate": 1,
+      "moderate": 0,
       "minor": 0
     }
   },
@@ -99,15 +87,15 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 1,
-    "nodes": 693,
-    "links": 169,
+    "nodes": 753,
+    "links": 174,
     "badLinkText": 0,
-    "images": 24,
+    "images": 25,
     "imagesNoAlt": 0,
-    "forms": 4,
-    "requests": 65,
-    "transferBytes": 13892584,
-    "domContentLoaded": 6763,
+    "forms": 3,
+    "requests": 69,
+    "transferBytes": 12792957,
+    "domContentLoaded": 3390,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -125,11 +113,11 @@
   },
   "flags": [],
   "scores": {
-    "a11y": 52,
-    "security": 65,
-    "performance": 33,
+    "a11y": 61,
+    "security": 90,
+    "performance": 39,
     "mobile": 100,
-    "overall": 61
+    "overall": 72
   },
-  "durationMs": 10630
+  "durationMs": 7347
 }

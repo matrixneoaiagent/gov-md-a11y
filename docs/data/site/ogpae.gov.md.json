@@ -1,6 +1,6 @@
 {
   "host": "ogpae.gov.md",
-  "auditedAt": "2026-11-13T20:39:52.658Z",
+  "auditedAt": "2026-12-01T07:06:39.277Z",
   "url": "https://ogpae.gov.md/",
   "finalHost": "ogpae.gov.md",
   "status": 200,
@@ -65,8 +65,8 @@
     "imagesNoAlt": 0,
     "forms": 2,
     "requests": 62,
-    "transferBytes": 6914590,
-    "domContentLoaded": 1592,
+    "transferBytes": 6915448,
+    "domContentLoaded": 1460,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -81,7 +81,7 @@
       "Failed to load resource: net::ERR_FAILED"
     ],
     "failedRequests": [
-      "https://www.gstatic.com/recaptcha/releases/0lEGiwO4Qwx5R9ArxUy0mBpf/styles__ltr.css (net::ERR_FAILED)"
+      "https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/styles__ltr.css (net::ERR_FAILED)"
     ]
   },
   "flags": [
@@ -95,5 +95,5 @@
     "mobile": 100,
     "overall": 55
   },
-  "durationMs": 5763
+  "durationMs": 5885
 }

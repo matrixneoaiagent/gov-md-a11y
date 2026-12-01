@@ -1,6 +1,6 @@
 {
   "host": "cnpdc.gov.md",
-  "auditedAt": "2026-11-13T20:37:38.378Z",
+  "auditedAt": "2026-12-01T07:04:58.729Z",
   "url": "https://cnpdc.gov.md/",
   "finalHost": "cnpdc.gov.md",
   "status": 200,
@@ -59,11 +59,11 @@
         "help": "Elements must meet minimum color contrast ratio thresholds",
         "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
         "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
-        "nodes": 9,
+        "nodes": 8,
         "sample": [
-          ".fc-today > div > .fc-day-number",
           ".pane-advpoll-advpoll-block-99 > .pane-content",
-          ".poll-bar:nth-child(1) > .text"
+          ".poll-bar:nth-child(1) > .text",
+          ".poll-bar:nth-child(1) > .percent"
         ]
       },
       {
@@ -111,8 +111,8 @@
     "imagesNoAlt": 3,
     "forms": 2,
     "requests": 159,
-    "transferBytes": 2068686,
-    "domContentLoaded": 1688,
+    "transferBytes": 2068665,
+    "domContentLoaded": 1392,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -125,11 +125,11 @@
   },
   "flags": [],
   "scores": {
-    "a11y": 33,
+    "a11y": 34,
     "security": 65,
     "performance": 87,
     "mobile": 100,
-    "overall": 56
+    "overall": 57
   },
-  "durationMs": 6075
+  "durationMs": 5368
 }

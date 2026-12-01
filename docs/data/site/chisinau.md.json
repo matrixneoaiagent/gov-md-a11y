@@ -1,30 +1,141 @@
 {
   "host": "chisinau.md",
-  "auditedAt": "2026-11-13T20:37:38.497Z",
-  "url": "https://www.chisinau.md/",
+  "auditedAt": "2026-12-01T07:04:58.320Z",
+  "url": "https://www.chisinau.md/ro",
   "finalHost": "www.chisinau.md",
-  "status": 403,
-  "ok": false,
+  "status": 200,
+  "ok": true,
   "stub": false,
-  "error": "not html (application/octet-stream)",
+  "error": null,
   "tls": {
     "ok": true,
     "error": null,
     "validTo": "Feb  8 22:57:41 2027 GMT"
   },
   "headers": {
-    "content-type": "application/octet-stream",
-    "strict-transport-security": null,
-    "content-security-policy": null,
-    "x-content-type-options": null,
-    "x-frame-options": null,
-    "referrer-policy": null,
-    "permissions-policy": null
+    "content-type": "text/html; charset=UTF-8",
+    "strict-transport-security": "max-age=63072000",
+    "content-security-policy": "upgrade-insecure-requests;",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "permissions-policy": "accelerometer=(), autoplay=(), camera=(), cross-origin-isolated=(), display-capture=(self), encrypted-media=(), fullscreen=*, geolocation=(self), gyroscope=(), keyboard-map=(), magnetometer=(), microphone=(), midi=(), payment=*, picture-in-picture=*, publickey-credentials-get=(), screen-wake-lock=(), sync-xhr=*, usb=(), xr-spatial-tracking=(), gamepad=(), serial=()"
   },
-  "redirects": 1,
-  "axe": null,
-  "meta": null,
-  "flags": [],
-  "scores": null,
-  "durationMs": 1550
+  "redirects": 2,
+  "axe": {
+    "version": "4.14.0",
+    "passes": 28,
+    "incomplete": 1,
+    "violations": [
+      {
+        "id": "aria-allowed-attr",
+        "impact": "critical",
+        "help": "Elements must only use supported ARIA attributes",
+        "description": "Ensure an element's role supports its ARIA attributes",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=playwright",
+        "nodes": 4,
+        "sample": [
+          "#tab5-1 > .scroll22.my-3.custom-scroll > .row > .col-lg-12:nth-child(3) > .custom-accordion.border-0 > .article-header >",
+          "#tab5-1 > .scroll22.my-3.custom-scroll > .row > .col-lg-12:nth-child(4) > .custom-accordion.border-0 > .article-header >",
+          "#tab5-1 > .scroll22.my-3.custom-scroll > .row > .col-lg-12:nth-child(5) > .custom-accordion.border-0 > .article-header >"
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+        "nodes": 29,
+        "sample": [
+          ".col-sm-6:nth-child(1) > .small-news > a:nth-child(1) > .short-info > .date[datetime=\"2026-11-30T00:00:00.000000Z\"]",
+          ".top-slider-item.slick-current[data-slick-index=\"0\"] > .container-fluid > .row > .col-sm-6:nth-child(1) > .small-news > ",
+          ".col-sm-6:nth-child(2) > .small-news > a:nth-child(1) > .short-info > .date[datetime=\"2026-11-30T00:00:00.000000Z\"]"
+        ]
+      },
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "help": "Links must have discernible text",
+        "description": "Ensure links have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+        "nodes": 4,
+        "sample": [
+          ".navbar-brand",
+          ".search",
+          ".mob-text-center > a[href=\"https://www.chisinau.md/ro\"]"
+        ]
+      },
+      {
+        "id": "html-has-lang",
+        "impact": "serious",
+        "help": "<html> element must have a lang attribute",
+        "description": "Ensure every HTML document has a lang attribute",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=playwright",
+        "nodes": 1,
+        "sample": [
+          "html"
+        ]
+      },
+      {
+        "id": "meta-viewport",
+        "impact": "moderate",
+        "help": "Zooming and scaling must not be disabled",
+        "description": "Ensure <meta name=\"viewport\"> does not disable text scaling and zooming",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=playwright",
+        "nodes": 1,
+        "sample": [
+          "meta[name=\"viewport\"]"
+        ]
+      }
+    ],
+    "impactCounts": {
+      "critical": 1,
+      "serious": 3,
+      "moderate": 1,
+      "minor": 0
+    }
+  },
+  "meta": {
+    "lang": "",
+    "title": "Pagina oficială a Municipiului Chișinău",
+    "hasViewport": true,
+    "hasDescription": true,
+    "h1": 0,
+    "nodes": 2262,
+    "links": 378,
+    "badLinkText": 0,
+    "images": 209,
+    "imagesNoAlt": 1,
+    "forms": 0,
+    "requests": 205,
+    "transferBytes": 5305371,
+    "domContentLoaded": 8386,
+    "mobileOverflowPx": 0,
+    "consoleErrors": [
+      "Failed to load resource: net::ERR_FAILED",
+      "Failed to load resource: net::ERR_FAILED",
+      "Failed to load resource: net::ERR_FAILED",
+      "Failed to load resource: net::ERR_FAILED",
+      "Failed to load resource: net::ERR_FAILED",
+      "Failed to load resource: net::ERR_FAILED",
+      "Failed to load resource: net::ERR_FAILED",
+      "Failed to load resource: net::ERR_FAILED",
+      "Failed to load resource: net::ERR_FAILED",
+      "Failed to load resource: net::ERR_FAILED"
+    ],
+    "failedRequests": []
+  },
+  "flags": [
+    "no-lang",
+    "no-h1"
+  ],
+  "scores": {
+    "a11y": 37,
+    "security": 100,
+    "performance": 48,
+    "mobile": 100,
+    "overall": 63
+  },
+  "durationMs": 17207
 }

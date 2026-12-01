@@ -1,6 +1,6 @@
 {
   "host": "www.bma.migrare.gov.md",
-  "auditedAt": "2026-11-13T20:41:46.363Z",
+  "auditedAt": "2026-12-01T07:08:33.202Z",
   "url": "http://www.bma.migrare.gov.md/",
   "finalHost": "www.bma.migrare.gov.md",
   "status": 404,
@@ -25,5 +25,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 1095
+  "durationMs": 811
 }

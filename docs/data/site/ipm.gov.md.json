@@ -1,6 +1,6 @@
 {
   "host": "ipm.gov.md",
-  "auditedAt": "2026-11-13T20:39:08.810Z",
+  "auditedAt": "2026-12-01T07:07:23.238Z",
   "url": "https://ipm.gov.md/",
   "finalHost": "ipm.gov.md",
   "status": 200,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Dec 16 04:35:45 2026 GMT"
+    "validTo": "Feb 14 04:35:50 2027 GMT"
   },
   "headers": {
     "content-type": "text/html; charset=UTF-8",
@@ -44,7 +44,7 @@
         "help": "All touch targets must be 24px large, or leave sufficient space",
         "description": "Ensure touch targets have sufficient size and space",
         "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=playwright",
-        "nodes": 5,
+        "nodes": 4,
         "sample": [
           ".swiper-pagination-bullet-active",
           "span[aria-label=\"Go to slide 2\"]",
@@ -76,15 +76,15 @@
     "hasViewport": true,
     "hasDescription": true,
     "h1": 0,
-    "nodes": 1285,
-    "links": 403,
+    "nodes": 988,
+    "links": 256,
     "badLinkText": 0,
-    "images": 40,
+    "images": 39,
     "imagesNoAlt": 0,
     "forms": 1,
-    "requests": 51,
-    "transferBytes": 2609413,
-    "domContentLoaded": 1440,
+    "requests": 50,
+    "transferBytes": 2327335,
+    "domContentLoaded": 1731,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -101,11 +101,11 @@
     "no-h1"
   ],
   "scores": {
-    "a11y": 68,
+    "a11y": 70,
     "security": 60,
-    "performance": 97,
+    "performance": 99,
     "mobile": 100,
-    "overall": 74
+    "overall": 75
   },
-  "durationMs": 5811
+  "durationMs": 5583
 }

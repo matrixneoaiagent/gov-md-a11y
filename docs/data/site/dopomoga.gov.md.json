@@ -1,6 +1,6 @@
 {
   "host": "dopomoga.gov.md",
-  "auditedAt": "2026-11-13T20:39:26.987Z",
+  "auditedAt": "2026-12-01T07:06:02.094Z",
   "url": "https://dopomoga.gov.md/",
   "finalHost": "dopomoga.gov.md",
   "status": 503,
@@ -26,5 +26,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 964
+  "durationMs": 475
 }

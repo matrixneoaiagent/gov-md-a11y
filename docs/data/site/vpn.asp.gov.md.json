@@ -1,6 +1,6 @@
 {
   "host": "vpn.asp.gov.md",
-  "auditedAt": "2026-11-13T20:42:30.889Z",
+  "auditedAt": "2026-12-01T07:10:03.901Z",
   "url": "https://vpn.asp.gov.md/+CSCOE+/logon.html?a0=86&a1=&a2=&a3=1&reason=1#form_title_text",
   "finalHost": "vpn.asp.gov.md",
   "status": 200,
@@ -82,14 +82,14 @@
     "imagesNoAlt": 2,
     "forms": 0,
     "requests": 13,
-    "transferBytes": 31739,
-    "domContentLoaded": 3334,
+    "transferBytes": 31741,
+    "domContentLoaded": 2385,
     "mobileOverflowPx": 114,
     "consoleErrors": [
-      "Loading the script 'https://583383923shutdown.relay.webvpn./nonexistent.js' violates the following Content Security Policy directive: \"default-src 'self' 'unsafe-inline' 'unsafe-eval' data: blob:\". No"
+      "Loading the script 'https://4066828658shutdown.relay.webvpn./nonexistent.js' violates the following Content Security Policy directive: \"default-src 'self' 'unsafe-inline' 'unsafe-eval' data: blob:\". N"
     ],
     "failedRequests": [
-      "https://583383923shutdown.relay.webvpn./nonexistent.js (csp)"
+      "https://4066828658shutdown.relay.webvpn./nonexistent.js (csp)"
     ]
   },
   "flags": [
@@ -104,5 +104,5 @@
     "mobile": 55,
     "overall": 77
   },
-  "durationMs": 8047
+  "durationMs": 6284
 }

@@ -1,6 +1,6 @@
 {
   "host": "anranr.gov.md",
-  "auditedAt": "2026-11-13T20:37:31.443Z",
+  "auditedAt": "2026-12-01T07:04:52.220Z",
   "url": "https://anranr.gov.md/ro",
   "finalHost": "anranr.gov.md",
   "status": 200,
@@ -65,15 +65,15 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 0,
-    "nodes": 1079,
-    "links": 189,
+    "nodes": 1085,
+    "links": 190,
     "badLinkText": 0,
-    "images": 37,
+    "images": 38,
     "imagesNoAlt": 0,
     "forms": 1,
-    "requests": 62,
-    "transferBytes": 1342864,
-    "domContentLoaded": 1823,
+    "requests": 63,
+    "transferBytes": 1445015,
+    "domContentLoaded": 1869,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -98,5 +98,5 @@
     "mobile": 100,
     "overall": 76
   },
-  "durationMs": 6314
+  "durationMs": 6737
 }

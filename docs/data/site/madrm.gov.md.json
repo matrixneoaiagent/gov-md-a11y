@@ -1,6 +1,6 @@
 {
   "host": "madrm.gov.md",
-  "auditedAt": "2026-11-13T20:38:02.257Z",
+  "auditedAt": "2026-12-01T07:05:24.041Z",
   "url": "https://maia.gov.md/",
   "finalHost": "maia.gov.md",
   "status": 200,
@@ -123,15 +123,15 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 1,
-    "nodes": 1252,
+    "nodes": 1238,
     "links": 277,
     "badLinkText": 0,
     "images": 56,
     "imagesNoAlt": 0,
     "forms": 2,
     "requests": 186,
-    "transferBytes": 3402393,
-    "domContentLoaded": 1137,
+    "transferBytes": 1787815,
+    "domContentLoaded": 1073,
     "mobileOverflowPx": 830,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -146,7 +146,7 @@
       "Failed to load resource: net::ERR_FAILED"
     ],
     "failedRequests": [
-      "https://code.jivosite.com/css/7c17ad9/widget.css (net::ERR_FAILED)"
+      "https://code.jivosite.com/css/2a78eb3/widget.css (net::ERR_FAILED)"
     ]
   },
   "flags": [
@@ -155,9 +155,9 @@
   "scores": {
     "a11y": 36,
     "security": 65,
-    "performance": 75,
+    "performance": 82,
     "mobile": 55,
-    "overall": 50
+    "overall": 51
   },
-  "durationMs": 6074
+  "durationMs": 6183
 }

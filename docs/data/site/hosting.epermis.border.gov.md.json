@@ -1,6 +1,6 @@
 {
   "host": "hosting.epermis.border.gov.md",
-  "auditedAt": "2026-11-13T20:37:58.398Z",
+  "auditedAt": "2026-12-01T07:05:20.469Z",
   "url": "https://hosting.epermis.border.gov.md/",
   "finalHost": "hosting.epermis.border.gov.md",
   "status": 200,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Dec 19 20:55:43 2026 GMT"
+    "validTo": "Feb 18 21:55:45 2027 GMT"
   },
   "headers": {
     "content-type": "text/html",
@@ -96,7 +96,7 @@
     "forms": 0,
     "requests": 3,
     "transferBytes": 2253,
-    "domContentLoaded": 411,
+    "domContentLoaded": 419,
     "mobileOverflowPx": 24,
     "consoleErrors": [],
     "failedRequests": []
@@ -113,5 +113,5 @@
     "mobile": 55,
     "overall": 62
   },
-  "durationMs": 3859
+  "durationMs": 3571
 }

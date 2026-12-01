@@ -1,6 +1,6 @@
 {
   "host": "ctif.gov.md",
-  "auditedAt": "2026-11-13T20:39:25.258Z",
+  "auditedAt": "2026-12-01T07:06:14.460Z",
   "url": "https://ctif.gov.md/",
   "finalHost": "ctif.gov.md",
   "status": 200,
@@ -15,7 +15,7 @@
   "redirects": 1,
   "axe": {
     "version": "4.14.0",
-    "passes": 29,
+    "passes": 28,
     "incomplete": 3,
     "violations": [
       {
@@ -82,15 +82,15 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 2,
-    "nodes": 512,
+    "nodes": 509,
     "links": 46,
     "badLinkText": 0,
     "images": 10,
     "imagesNoAlt": 0,
     "forms": 1,
-    "requests": 108,
-    "transferBytes": 786963,
-    "domContentLoaded": 6000,
+    "requests": 109,
+    "transferBytes": 759143,
+    "domContentLoaded": 5488,
     "mobileOverflowPx": 15,
     "consoleErrors": [
       "Failed to load resource: net::ERR_BLOCKED_BY_RESPONSE.NotSameOrigin",
@@ -120,5 +120,5 @@
     "mobile": 55,
     "overall": 44
   },
-  "durationMs": 10393
+  "durationMs": 9288
 }

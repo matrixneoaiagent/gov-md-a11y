@@ -1,6 +1,6 @@
 {
   "host": "mcloud.gov.md",
-  "auditedAt": "2026-11-13T20:39:09.648Z",
+  "auditedAt": "2026-12-01T07:06:30.429Z",
   "url": "http://mcloud.gov.md/",
   "finalHost": "mcloud.gov.md",
   "status": 301,
@@ -18,5 +18,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 2885
+  "durationMs": 2685
 }

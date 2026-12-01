@@ -1,6 +1,6 @@
 {
   "host": "antitrafic.gov.md",
-  "auditedAt": "2026-11-13T20:38:08.832Z",
+  "auditedAt": "2026-12-01T07:04:53.910Z",
   "url": "https://antitrafic.gov.md/",
   "finalHost": "antitrafic.gov.md",
   "status": 200,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Dec 16 12:35:45 2026 GMT"
+    "validTo": "Feb 14 12:35:52 2027 GMT"
   },
   "headers": {
     "content-type": "text/html",
@@ -91,15 +91,15 @@
     "hasViewport": false,
     "hasDescription": false,
     "h1": 2,
-    "nodes": 1982,
-    "links": 138,
+    "nodes": 1967,
+    "links": 139,
     "badLinkText": 0,
     "images": 238,
     "imagesNoAlt": 231,
     "forms": 2,
     "requests": 148,
-    "transferBytes": 1799010,
-    "domContentLoaded": 4732,
+    "transferBytes": 1799008,
+    "domContentLoaded": 3734,
     "mobileOverflowPx": 904,
     "consoleErrors": [
       "Mixed Content: The page at 'https://antitrafic.gov.md/' was loaded over HTTPS, but requested an insecure script 'http://www.youtube.com/iframe_api'. This request has been blocked; the content must be "
@@ -122,5 +122,5 @@
     "mobile": 55,
     "overall": 45
   },
-  "durationMs": 10359
+  "durationMs": 9216
 }

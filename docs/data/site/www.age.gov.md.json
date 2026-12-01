@@ -1,6 +1,6 @@
 {
   "host": "www.age.gov.md",
-  "auditedAt": "2026-11-13T20:39:28.933Z",
+  "auditedAt": "2026-12-01T07:06:42.346Z",
   "url": "https://www.age.gov.md/",
   "finalHost": "www.age.gov.md",
   "status": 400,
@@ -26,5 +26,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 1137
+  "durationMs": 478
 }

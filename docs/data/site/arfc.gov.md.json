@@ -1,6 +1,6 @@
 {
   "host": "arfc.gov.md",
-  "auditedAt": "2026-11-13T20:37:49.675Z",
+  "auditedAt": "2026-12-01T07:04:44.931Z",
   "url": "https://www.agcc.gov.md/",
   "finalHost": "www.agcc.gov.md",
   "status": 200,
@@ -82,9 +82,9 @@
     "images": 25,
     "imagesNoAlt": 0,
     "forms": 1,
-    "requests": 59,
-    "transferBytes": 3396192,
-    "domContentLoaded": 2064,
+    "requests": 60,
+    "transferBytes": 4445624,
+    "domContentLoaded": 1678,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Mixed Content: The page at 'https://www.agcc.gov.md/' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700ita",
@@ -107,9 +107,9 @@
   "scores": {
     "a11y": 69,
     "security": 65,
-    "performance": 93,
+    "performance": 87,
     "mobile": 100,
-    "overall": 75
+    "overall": 74
   },
-  "durationMs": 7662
+  "durationMs": 6367
 }

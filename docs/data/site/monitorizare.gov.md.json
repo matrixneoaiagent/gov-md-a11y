@@ -1,6 +1,6 @@
 {
   "host": "monitorizare.gov.md",
-  "auditedAt": "2026-11-13T20:38:25.928Z",
+  "auditedAt": "2026-12-01T07:05:35.270Z",
   "url": "https://monitorizare.gov.md/",
   "finalHost": "monitorizare.gov.md",
   "status": 403,
@@ -26,5 +26,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 2618
+  "durationMs": 2634
 }

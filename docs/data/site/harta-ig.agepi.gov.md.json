@@ -1,6 +1,6 @@
 {
   "host": "harta-ig.agepi.gov.md",
-  "auditedAt": "2026-11-13T20:39:10.053Z",
+  "auditedAt": "2026-12-01T07:06:04.857Z",
   "url": "https://harta-ig.agepi.gov.md/",
   "finalHost": "harta-ig.agepi.gov.md",
   "status": 200,
@@ -75,7 +75,7 @@
     "forms": 0,
     "requests": 24,
     "transferBytes": 397987,
-    "domContentLoaded": 1394,
+    "domContentLoaded": 968,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: the server responded with a status of 404 ()",
@@ -93,5 +93,5 @@
     "mobile": 100,
     "overall": 66
   },
-  "durationMs": 5083
+  "durationMs": 4276
 }

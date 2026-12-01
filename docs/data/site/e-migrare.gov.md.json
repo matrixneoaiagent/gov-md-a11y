@@ -1,6 +1,6 @@
 {
   "host": "e-migrare.gov.md",
-  "auditedAt": "2026-11-13T20:40:00.536Z",
+  "auditedAt": "2026-12-01T07:07:12.276Z",
   "url": "https://e-migrare.gov.md/",
   "finalHost": "e-migrare.gov.md",
   "status": 301,
@@ -18,5 +18,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 67228
+  "durationMs": 67235
 }

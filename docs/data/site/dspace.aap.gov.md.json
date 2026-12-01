@@ -1,6 +1,6 @@
 {
   "host": "dspace.aap.gov.md",
-  "auditedAt": "2026-11-13T20:39:34.261Z",
+  "auditedAt": "2026-12-01T07:07:10.315Z",
   "url": "https://dspace.aap.gov.md/",
   "finalHost": "dspace.aap.gov.md",
   "status": null,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 66112
+  "durationMs": 66058
 }

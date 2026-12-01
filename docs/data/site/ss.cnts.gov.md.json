@@ -1,6 +1,6 @@
 {
   "host": "ss.cnts.gov.md",
-  "auditedAt": "2026-11-13T20:39:48.170Z",
+  "auditedAt": "2026-12-01T07:07:00.123Z",
   "url": "https://ss.cnts.gov.md/",
   "finalHost": "ss.cnts.gov.md",
   "status": null,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 66072
+  "durationMs": 66108
 }

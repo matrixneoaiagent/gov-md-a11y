@@ -1,6 +1,6 @@
 {
   "host": "www.if.gov.md",
-  "auditedAt": "2026-11-13T20:42:30.216Z",
+  "auditedAt": "2026-12-01T07:09:55.161Z",
   "url": "https://icfs.gov.md/ro",
   "finalHost": "www.if.gov.md",
   "status": 200,
@@ -125,15 +125,15 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 0,
-    "nodes": 1025,
+    "nodes": 1015,
     "links": 186,
     "badLinkText": 0,
     "images": 36,
     "imagesNoAlt": 3,
     "forms": 1,
     "requests": 68,
-    "transferBytes": 1979448,
-    "domContentLoaded": 3129,
+    "transferBytes": 1968952,
+    "domContentLoaded": 2693,
     "mobileOverflowPx": 5,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -162,5 +162,5 @@
     "mobile": 100,
     "overall": 40
   },
-  "durationMs": 7428
+  "durationMs": 7419
 }

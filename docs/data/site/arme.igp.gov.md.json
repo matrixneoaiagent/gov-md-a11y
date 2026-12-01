@@ -1,6 +1,6 @@
 {
   "host": "arme.igp.gov.md",
-  "auditedAt": "2026-11-13T20:37:47.751Z",
+  "auditedAt": "2026-12-01T07:04:45.293Z",
   "url": "https://arme.igp.gov.md/",
   "finalHost": "arme.igp.gov.md",
   "status": null,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 66094
+  "durationMs": 66101
 }

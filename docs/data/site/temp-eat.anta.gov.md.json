@@ -1,6 +1,6 @@
 {
   "host": "temp-eat.anta.gov.md",
-  "auditedAt": "2026-11-13T20:40:33.656Z",
+  "auditedAt": "2026-12-01T07:07:54.403Z",
   "url": "http://temp-eat.anta.gov.md/",
   "finalHost": "temp-eat.anta.gov.md",
   "status": 404,
@@ -25,5 +25,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 965
+  "durationMs": 826
 }

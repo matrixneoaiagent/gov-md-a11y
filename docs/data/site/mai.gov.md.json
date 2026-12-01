@@ -1,6 +1,6 @@
 {
   "host": "mai.gov.md",
-  "auditedAt": "2026-11-13T20:40:39.265Z",
+  "auditedAt": "2026-12-01T07:07:14.179Z",
   "url": "http://mai.gov.md/",
   "finalHost": "mai.gov.md",
   "status": 301,
@@ -18,5 +18,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 2218
+  "durationMs": 1815
 }

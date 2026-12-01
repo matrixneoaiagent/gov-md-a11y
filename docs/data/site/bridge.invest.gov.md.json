@@ -1,6 +1,6 @@
 {
   "host": "bridge.invest.gov.md",
-  "auditedAt": "2026-11-13T20:37:39.068Z",
+  "auditedAt": "2026-12-01T07:04:53.967Z",
   "url": "https://bridge.invest.gov.md/",
   "finalHost": "bridge.invest.gov.md",
   "status": 200,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Dec 29 02:32:50 2026 GMT"
+    "validTo": "Feb 27 02:32:49 2027 GMT"
   },
   "headers": {
     "content-type": "text/html; charset=UTF-8",
@@ -24,8 +24,8 @@
   "redirects": 0,
   "axe": {
     "version": "4.14.0",
-    "passes": 23,
-    "incomplete": 1,
+    "passes": 29,
+    "incomplete": 2,
     "violations": [
       {
         "id": "color-contrast",
@@ -65,15 +65,15 @@
     "hasViewport": true,
     "hasDescription": true,
     "h1": 1,
-    "nodes": 474,
-    "links": 33,
+    "nodes": 670,
+    "links": 34,
     "badLinkText": 0,
-    "images": 40,
+    "images": 41,
     "imagesNoAlt": 0,
     "forms": 1,
-    "requests": 54,
-    "transferBytes": 990187,
-    "domContentLoaded": 1797,
+    "requests": 55,
+    "transferBytes": 1077482,
+    "domContentLoaded": 2024,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -90,5 +90,5 @@
     "mobile": 100,
     "overall": 76
   },
-  "durationMs": 5425
+  "durationMs": 5795
 }

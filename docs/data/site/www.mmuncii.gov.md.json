@@ -1,6 +1,6 @@
 {
   "host": "www.mmuncii.gov.md",
-  "auditedAt": "2026-11-13T20:40:43.926Z",
+  "auditedAt": "2026-12-01T07:07:28.212Z",
   "url": "https://ms.gov.md/",
   "finalHost": "www.mmuncii.gov.md",
   "status": 200,
@@ -175,15 +175,15 @@
     "hasViewport": true,
     "hasDescription": true,
     "h1": 0,
-    "nodes": 1346,
+    "nodes": 1350,
     "links": 320,
     "badLinkText": 0,
     "images": 59,
     "imagesNoAlt": 19,
     "forms": 2,
-    "requests": 85,
-    "transferBytes": 1563211,
-    "domContentLoaded": 3508,
+    "requests": 87,
+    "transferBytes": 1571247,
+    "domContentLoaded": 3043,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -210,5 +210,5 @@
     "mobile": 100,
     "overall": 27
   },
-  "durationMs": 7684
+  "durationMs": 7576
 }

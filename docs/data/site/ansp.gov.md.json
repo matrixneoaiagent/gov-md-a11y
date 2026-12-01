@@ -1,6 +1,6 @@
 {
   "host": "ansp.gov.md",
-  "auditedAt": "2026-11-13T20:37:37.512Z",
+  "auditedAt": "2026-12-01T07:05:00.747Z",
   "url": "https://ansp.gov.md/",
   "finalHost": "ansp.gov.md",
   "status": 403,
@@ -26,5 +26,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 45623
+  "durationMs": 45747
 }

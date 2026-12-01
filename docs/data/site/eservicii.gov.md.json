@@ -1,6 +1,6 @@
 {
   "host": "eservicii.gov.md",
-  "auditedAt": "2026-11-13T20:38:12.135Z",
+  "auditedAt": "2026-12-01T07:05:20.557Z",
   "url": "https://eservicii.gov.md/",
   "finalHost": "eservicii.gov.md",
   "status": 404,
@@ -26,5 +26,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 754
+  "durationMs": 693
 }

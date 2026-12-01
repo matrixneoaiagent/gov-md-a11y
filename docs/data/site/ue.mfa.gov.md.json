@@ -1,6 +1,6 @@
 {
   "host": "ue.mfa.gov.md",
-  "auditedAt": "2026-11-13T20:41:29.993Z",
+  "auditedAt": "2026-12-01T07:08:20.163Z",
   "url": "https://ue.mfa.gov.md/",
   "finalHost": "ue.mfa.gov.md",
   "status": 200,
@@ -8,20 +8,11 @@
   "stub": false,
   "error": null,
   "tls": {
-    "ok": true,
-    "error": null,
-    "validTo": "Jan 20 06:50:32 2027 GMT"
+    "ok": false,
+    "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
   },
-  "headers": {
-    "content-type": "text/html; charset=utf-8",
-    "strict-transport-security": null,
-    "content-security-policy": null,
-    "x-content-type-options": "nosniff",
-    "x-frame-options": "SAMEORIGIN",
-    "referrer-policy": null,
-    "permissions-policy": null
-  },
-  "redirects": 0,
+  "headers": {},
+  "redirects": 1,
   "axe": {
     "version": "4.14.0",
     "passes": 19,
@@ -65,15 +56,15 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 1,
-    "nodes": 562,
+    "nodes": 563,
     "links": 140,
     "badLinkText": 7,
     "images": 17,
     "imagesNoAlt": 0,
     "forms": 1,
     "requests": 131,
-    "transferBytes": 636291,
-    "domContentLoaded": 1471,
+    "transferBytes": 636246,
+    "domContentLoaded": 1073,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Mixed Content: The page at 'https://ue.mfa.gov.md/' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700itali",
@@ -85,14 +76,15 @@
     ]
   },
   "flags": [
-    "vague-link-text"
+    "vague-link-text",
+    "tls-error"
   ],
   "scores": {
     "a11y": 76,
-    "security": 70,
+    "security": 0,
     "performance": 92,
     "mobile": 100,
-    "overall": 80
+    "overall": 62
   },
-  "durationMs": 6049
+  "durationMs": 5210
 }

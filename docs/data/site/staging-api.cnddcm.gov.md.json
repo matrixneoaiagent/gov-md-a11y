@@ -1,6 +1,6 @@
 {
   "host": "staging-api.cnddcm.gov.md",
-  "auditedAt": "2026-11-13T20:40:18.405Z",
+  "auditedAt": "2026-12-01T07:18:20.850Z",
   "url": "https://staging-api.cnddcm.gov.md/",
   "finalHost": "staging-api.cnddcm.gov.md",
   "status": null,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 66098
+  "durationMs": 66062
 }

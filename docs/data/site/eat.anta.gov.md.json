@@ -1,6 +1,6 @@
 {
   "host": "eat.anta.gov.md",
-  "auditedAt": "2026-11-13T20:39:28.331Z",
+  "auditedAt": "2026-12-01T07:06:15.543Z",
   "url": "https://eat.anta.gov.md/",
   "finalHost": "eat.anta.gov.md",
   "status": 200,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Dec 17 03:08:14 2026 GMT"
+    "validTo": "Feb 15 09:01:49 2027 GMT"
   },
   "headers": {
     "content-type": "text/html; charset=utf-8",
@@ -94,7 +94,7 @@
     "forms": 1,
     "requests": 42,
     "transferBytes": 1501140,
-    "domContentLoaded": 1362,
+    "domContentLoaded": 1162,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -119,5 +119,5 @@
     "mobile": 100,
     "overall": 81
   },
-  "durationMs": 4794
+  "durationMs": 5027
 }

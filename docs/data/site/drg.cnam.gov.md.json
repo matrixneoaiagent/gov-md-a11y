@@ -1,6 +1,6 @@
 {
   "host": "drg.cnam.gov.md",
-  "auditedAt": "2026-11-13T20:38:09.247Z",
+  "auditedAt": "2026-12-01T07:05:17.768Z",
   "url": "https://drg.cnam.gov.md/",
   "finalHost": "drg.cnam.gov.md",
   "status": 403,
@@ -26,5 +26,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 2881
+  "durationMs": 2782
 }

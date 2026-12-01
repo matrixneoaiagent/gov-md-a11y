@@ -1,6 +1,6 @@
 {
   "host": "mpass.gov.md",
-  "auditedAt": "2026-11-13T20:42:00.195Z",
+  "auditedAt": "2026-12-01T07:09:34.395Z",
   "url": "https://mpass.gov.md/",
   "finalHost": "mpass.gov.md",
   "status": 200,
@@ -83,8 +83,8 @@
     "imagesNoAlt": 0,
     "forms": 0,
     "requests": 17,
-    "transferBytes": 296140,
-    "domContentLoaded": 1432,
+    "transferBytes": 296119,
+    "domContentLoaded": 986,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -107,5 +107,5 @@
     "mobile": 100,
     "overall": 78
   },
-  "durationMs": 4985
+  "durationMs": 4142
 }

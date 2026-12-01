@@ -1,6 +1,6 @@
 {
   "host": "www.retp.gov.md",
-  "auditedAt": "2026-11-13T20:40:38.345Z",
+  "auditedAt": "2026-12-01T07:07:29.045Z",
   "url": "https://www.retp.gov.md/#/",
   "finalHost": "www.retp.gov.md",
   "status": 200,
@@ -15,7 +15,7 @@
   "redirects": 1,
   "axe": {
     "version": "4.14.0",
-    "passes": 23,
+    "passes": 24,
     "incomplete": 1,
     "violations": [],
     "impactCounts": {
@@ -31,17 +31,18 @@
     "hasViewport": true,
     "hasDescription": true,
     "h1": 0,
-    "nodes": 9060,
+    "nodes": 9063,
     "links": 785,
     "badLinkText": 0,
     "images": 63,
     "imagesNoAlt": 0,
     "forms": 0,
-    "requests": 49,
-    "transferBytes": 1837204,
-    "domContentLoaded": 12810,
+    "requests": 56,
+    "transferBytes": 1843762,
+    "domContentLoaded": 12487,
     "mobileOverflowPx": 729,
     "consoleErrors": [
+      "Permissions policy violation: unload is not allowed in this document.",
       "Failed to load resource: net::ERR_FAILED",
       "Failed to load resource: net::ERR_FAILED",
       "Failed to load resource: net::ERR_FAILED",
@@ -65,5 +66,5 @@
     "mobile": 55,
     "overall": 58
   },
-  "durationMs": 17813
+  "durationMs": 17332
 }

@@ -1,6 +1,6 @@
 {
   "host": "www.373.gov.md",
-  "auditedAt": "2026-11-13T20:42:16.023Z",
+  "auditedAt": "2026-12-01T07:09:14.777Z",
   "url": "http://www.373.gov.md/",
   "finalHost": "www.373.gov.md",
   "status": 418,
@@ -25,5 +25,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 854
+  "durationMs": 807
 }

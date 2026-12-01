@@ -1,6 +1,6 @@
 {
   "host": "migrare.gov.md",
-  "auditedAt": "2026-11-13T20:38:34.575Z",
+  "auditedAt": "2026-12-01T07:05:35.053Z",
   "url": "https://migrare.gov.md/",
   "finalHost": "migrare.gov.md",
   "status": 200,
@@ -83,7 +83,7 @@
     "forms": 1,
     "requests": 16,
     "transferBytes": 86246,
-    "domContentLoaded": 789,
+    "domContentLoaded": 713,
     "mobileOverflowPx": 560,
     "consoleErrors": [],
     "failedRequests": []
@@ -100,5 +100,5 @@
     "mobile": 55,
     "overall": 68
   },
-  "durationMs": 4272
+  "durationMs": 4169
 }

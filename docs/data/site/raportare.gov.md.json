@@ -1,6 +1,6 @@
 {
   "host": "raportare.gov.md",
-  "auditedAt": "2026-11-13T20:40:57.097Z",
+  "auditedAt": "2026-12-01T07:07:54.753Z",
   "url": "https://raportare.gov.md/",
   "finalHost": "raportare.gov.md",
   "status": 200,
@@ -110,15 +110,15 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 3,
-    "nodes": 719,
+    "nodes": 683,
     "links": 63,
     "badLinkText": 0,
     "images": 25,
     "imagesNoAlt": 0,
     "forms": 1,
-    "requests": 51,
-    "transferBytes": 388646,
-    "domContentLoaded": 2052,
+    "requests": 56,
+    "transferBytes": 477676,
+    "domContentLoaded": 2129,
     "mobileOverflowPx": 7,
     "consoleErrors": [
       "Mixed Content: The page at 'https://raportare.gov.md/' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Droid+Sans+Mono'. This request has been block",
@@ -148,5 +148,5 @@
     "mobile": 100,
     "overall": 73
   },
-  "durationMs": 5355
+  "durationMs": 5866
 }

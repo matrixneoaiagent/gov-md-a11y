@@ -1,6 +1,6 @@
 {
   "host": "e-pescuit.mediu.gov.md",
-  "auditedAt": "2026-11-13T20:38:37.664Z",
+  "auditedAt": "2026-12-01T07:05:21.127Z",
   "url": "https://e-pescuit.mediu.gov.md/",
   "finalHost": "e-pescuit.mediu.gov.md",
   "status": 200,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Feb  7 02:53:10 2027 GMT"
+    "validTo": "Feb 28 01:22:49 2027 GMT"
   },
   "headers": {
     "content-type": "text/html; charset=UTF-8",
@@ -48,7 +48,7 @@
     "forms": 1,
     "requests": 49,
     "transferBytes": 2328984,
-    "domContentLoaded": 2313,
+    "domContentLoaded": 1925,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -69,5 +69,5 @@
     "mobile": 100,
     "overall": 90
   },
-  "durationMs": 5547
+  "durationMs": 5085
 }

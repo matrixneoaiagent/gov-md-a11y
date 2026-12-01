@@ -1,6 +1,6 @@
 {
   "host": "app.gov.md",
-  "auditedAt": "2026-11-13T20:37:31.983Z",
+  "auditedAt": "2026-12-01T07:04:45.891Z",
   "url": "https://app.gov.md/",
   "finalHost": "app.gov.md",
   "status": 200,
@@ -24,7 +24,7 @@
   "redirects": 0,
   "axe": {
     "version": "4.14.0",
-    "passes": 25,
+    "passes": 28,
     "incomplete": 1,
     "violations": [
       {
@@ -33,11 +33,11 @@
         "help": "Elements must meet minimum color contrast ratio thresholds",
         "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
         "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
-        "nodes": 26,
+        "nodes": 22,
         "sample": [
           ".label.text-uppercase.list-inline-item",
-          ".col-lg-6:nth-child(1) > .home-communication__items > .home-communication__item-list.d-flex:nth-child(1) > .flex-grow-1.",
-          ".col-lg-6:nth-child(1) > .home-communication__items > .home-communication__item-list.d-flex:nth-child(2) > .flex-grow-1."
+          ".col-lg-6:nth-child(1) > .home-communication__items > .home-communication__item-list.d-flex:nth-child(2) > .flex-grow-1.",
+          ".col-lg-6:nth-child(1) > .home-communication__items > .home-communication__item-list.d-flex:nth-child(4) > .flex-grow-1."
         ]
       },
       {
@@ -46,11 +46,11 @@
         "help": "Links must have discernible text",
         "description": "Ensure links have discernible text",
         "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
-        "nodes": 8,
+        "nodes": 9,
         "sample": [
+          ".cookie-statement[data-relative_url=\"\"][href$=\"app.gov.md/\"]",
           ".navbar__social-menu.mb-md-0.list-inline > .list-inline-item:nth-child(2) > .icon[target=\"_blank\"]",
-          ".navbar__social-menu.mb-md-0.list-inline > .list-inline-item:nth-child(3) > .icon[target=\"_blank\"]",
-          ".phone"
+          ".navbar__social-menu.mb-md-0.list-inline > .list-inline-item:nth-child(3) > .icon[target=\"_blank\"]"
         ]
       },
       {
@@ -79,15 +79,15 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 1,
-    "nodes": 1502,
-    "links": 183,
+    "nodes": 1607,
+    "links": 193,
     "badLinkText": 0,
     "images": 18,
     "imagesNoAlt": 0,
     "forms": 1,
-    "requests": 65,
-    "transferBytes": 2844557,
-    "domContentLoaded": 2751,
+    "requests": 68,
+    "transferBytes": 3379979,
+    "domContentLoaded": 2534,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -101,9 +101,9 @@
   "scores": {
     "a11y": 50,
     "security": 60,
-    "performance": 96,
+    "performance": 91,
     "mobile": 100,
-    "overall": 65
+    "overall": 64
   },
-  "durationMs": 7083
+  "durationMs": 8076
 }

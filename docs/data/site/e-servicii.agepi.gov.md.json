@@ -1,6 +1,6 @@
 {
   "host": "e-servicii.agepi.gov.md",
-  "auditedAt": "2026-11-13T20:37:56.492Z",
+  "auditedAt": "2026-12-01T07:05:15.929Z",
   "url": "https://e-servicii.agepi.gov.md/",
   "finalHost": "e-servicii.agepi.gov.md",
   "status": 200,
@@ -97,8 +97,8 @@
     "imagesNoAlt": 7,
     "forms": 1,
     "requests": 43,
-    "transferBytes": 510146,
-    "domContentLoaded": 1896,
+    "transferBytes": 510150,
+    "domContentLoaded": 1317,
     "mobileOverflowPx": 850,
     "consoleErrors": [
       "Access to fetch at 'https://va.tawk.to/v1/session/start' from origin 'https://e-servicii.agepi.gov.md' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the reques",
@@ -122,5 +122,5 @@
     "mobile": 55,
     "overall": 41
   },
-  "durationMs": 5901
+  "durationMs": 5099
 }

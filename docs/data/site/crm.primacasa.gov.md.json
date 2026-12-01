@@ -1,6 +1,6 @@
 {
   "host": "crm.primacasa.gov.md",
-  "auditedAt": "2026-11-13T20:38:02.589Z",
+  "auditedAt": "2026-12-01T07:05:10.733Z",
   "url": "https://crm.primacasa.gov.md/login",
   "finalHost": "crm.primacasa.gov.md",
   "status": 200,
@@ -68,15 +68,15 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 0,
-    "nodes": 313,
+    "nodes": 249,
     "links": 11,
     "badLinkText": 0,
     "images": 4,
     "imagesNoAlt": 0,
     "forms": 2,
     "requests": 16,
-    "transferBytes": 641008,
-    "domContentLoaded": 2424,
+    "transferBytes": 640491,
+    "domContentLoaded": 2968,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -96,5 +96,5 @@
     "mobile": 100,
     "overall": 59
   },
-  "durationMs": 6657
+  "durationMs": 7035
 }

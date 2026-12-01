@@ -1,6 +1,6 @@
 {
   "host": "cert.gov.md",
-  "auditedAt": "2026-11-13T20:37:57.846Z",
+  "auditedAt": "2026-12-01T07:05:05.812Z",
   "url": "https://cert.gov.md/",
   "finalHost": "cert.gov.md",
   "status": 200,
@@ -51,7 +51,7 @@
     "forms": 0,
     "requests": 2,
     "transferBytes": 443,
-    "domContentLoaded": 573,
+    "domContentLoaded": 780,
     "mobileOverflowPx": 0,
     "consoleErrors": [],
     "failedRequests": []
@@ -68,5 +68,5 @@
     "mobile": 100,
     "overall": 72
   },
-  "durationMs": 4742
+  "durationMs": 4921
 }

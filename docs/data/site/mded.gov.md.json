@@ -1,6 +1,6 @@
 {
   "host": "mded.gov.md",
-  "auditedAt": "2026-11-13T20:40:39.611Z",
+  "auditedAt": "2026-12-01T07:07:35.028Z",
   "url": "https://mded.gov.md/",
   "finalHost": "mded.gov.md",
   "status": 200,
@@ -69,9 +69,9 @@
     "images": 39,
     "imagesNoAlt": 0,
     "forms": 2,
-    "requests": 73,
-    "transferBytes": 35816030,
-    "domContentLoaded": 1934,
+    "requests": 74,
+    "transferBytes": 19745422,
+    "domContentLoaded": 1902,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -98,5 +98,5 @@
     "mobile": 100,
     "overall": 76
   },
-  "durationMs": 5569
+  "durationMs": 5820
 }

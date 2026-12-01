@@ -1,6 +1,6 @@
 {
   "host": "www.elearning.agepi.gov.md",
-  "auditedAt": "2026-11-13T20:40:45.124Z",
+  "auditedAt": "2026-12-01T07:08:24.847Z",
   "url": "https://www.elearning.agepi.gov.md/",
   "finalHost": "www.elearning.agepi.gov.md",
   "status": null,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 1232
+  "durationMs": 605
 }

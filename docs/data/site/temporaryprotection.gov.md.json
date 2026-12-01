@@ -1,6 +1,6 @@
 {
   "host": "temporaryprotection.gov.md",
-  "auditedAt": "2026-11-13T20:41:19.523Z",
+  "auditedAt": "2026-12-01T07:07:57.758Z",
   "url": "https://temporaryprotection.gov.md/",
   "finalHost": "temporaryprotection.gov.md",
   "status": null,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 66092
+  "durationMs": 66107
 }

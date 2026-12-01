@@ -1,6 +1,6 @@
 {
   "host": "www.misiuni.mfa.gov.md",
-  "auditedAt": "2026-11-13T20:42:11.133Z",
+  "auditedAt": "2026-12-01T07:08:44.496Z",
   "url": "https://www.misiuni.mfa.gov.md/",
   "finalHost": "www.misiuni.mfa.gov.md",
   "status": 200,
@@ -9,7 +9,7 @@
   "error": null,
   "tls": {
     "ok": false,
-    "error": "ERR_TLS_CERT_ALTNAME_INVALID"
+    "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
   },
   "headers": {},
   "redirects": 1,
@@ -76,8 +76,8 @@
     "imagesNoAlt": 5,
     "forms": 1,
     "requests": 135,
-    "transferBytes": 524578,
-    "domContentLoaded": 1801,
+    "transferBytes": 524639,
+    "domContentLoaded": 1574,
     "mobileOverflowPx": 38,
     "consoleErrors": [
       "Mixed Content: The page at 'https://www.misiuni.mfa.gov.md/' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic",
@@ -100,5 +100,5 @@
     "mobile": 55,
     "overall": 44
   },
-  "durationMs": 6303
+  "durationMs": 5913
 }

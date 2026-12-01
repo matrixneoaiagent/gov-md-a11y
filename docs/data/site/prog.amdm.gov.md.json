@@ -1,6 +1,6 @@
 {
   "host": "prog.amdm.gov.md",
-  "auditedAt": "2026-11-13T20:41:16.535Z",
+  "auditedAt": "2026-12-01T07:08:45.290Z",
   "url": "https://prog.amdm.gov.md/login",
   "finalHost": "prog.amdm.gov.md",
   "status": 200,
@@ -99,7 +99,7 @@
     "forms": 1,
     "requests": 17,
     "transferBytes": 1227701,
-    "domContentLoaded": 1735,
+    "domContentLoaded": 2209,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -121,5 +121,5 @@
     "mobile": 100,
     "overall": 67
   },
-  "durationMs": 6702
+  "durationMs": 6762
 }

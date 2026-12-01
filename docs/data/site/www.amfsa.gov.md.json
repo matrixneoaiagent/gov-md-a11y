@@ -1,6 +1,6 @@
 {
   "host": "www.amfsa.gov.md",
-  "auditedAt": "2026-11-13T20:40:10.809Z",
+  "auditedAt": "2026-12-01T07:07:03.050Z",
   "url": "http://www.amfsa.gov.md/",
   "finalHost": "www.amfsa.gov.md",
   "status": 404,
@@ -25,5 +25,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 1035
+  "durationMs": 1303
 }

@@ -1,6 +1,6 @@
 {
   "host": "estudii.igc.gov.md",
-  "auditedAt": "2026-11-13T20:39:44.277Z",
+  "auditedAt": "2026-12-01T07:07:07.424Z",
   "url": "https://estudii.igc.gov.md/",
   "finalHost": "estudii.igc.gov.md",
   "status": null,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 66112
+  "durationMs": 66138
 }

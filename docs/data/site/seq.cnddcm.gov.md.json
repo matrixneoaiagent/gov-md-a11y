@@ -1,12 +1,12 @@
 {
   "host": "seq.cnddcm.gov.md",
-  "auditedAt": "2026-11-13T20:41:23.238Z",
-  "url": "https://seq.cnddcm.gov.md/",
+  "auditedAt": "2026-12-01T07:08:52.054Z",
+  "url": "https://seq.cnddcm.gov.md/#/login",
   "finalHost": "seq.cnddcm.gov.md",
-  "status": 403,
-  "ok": false,
+  "status": 200,
+  "ok": true,
   "stub": false,
-  "error": "http 403",
+  "error": null,
   "tls": {
     "ok": true,
     "error": null,
@@ -14,17 +14,58 @@
   },
   "headers": {
     "content-type": "text/html",
-    "strict-transport-security": null,
-    "content-security-policy": null,
-    "x-content-type-options": null,
-    "x-frame-options": null,
-    "referrer-policy": null,
-    "permissions-policy": null
+    "strict-transport-security": "max-age=63072000",
+    "content-security-policy": "default-src 'self'; frame-src 'self'; connect-src 'self' ws:; img-src 'self' https: blob:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-eval' 'unsafe-inline'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY, SAMEORIGIN",
+    "referrer-policy": "strict-origin",
+    "permissions-policy": "autoplay=(), camera=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), midi=(), payment=(), usb=(), interest-cohort=()"
   },
   "redirects": 0,
-  "axe": null,
-  "meta": null,
-  "flags": [],
-  "scores": null,
-  "durationMs": 2518
+  "axe": {
+    "version": "4.14.0",
+    "passes": 16,
+    "incomplete": 0,
+    "violations": [],
+    "impactCounts": {
+      "critical": 0,
+      "serious": 0,
+      "moderate": 0,
+      "minor": 0
+    }
+  },
+  "meta": {
+    "lang": "en",
+    "title": "Seq",
+    "hasViewport": false,
+    "hasDescription": false,
+    "h1": 0,
+    "nodes": 89,
+    "links": 3,
+    "badLinkText": 0,
+    "images": 0,
+    "imagesNoAlt": 0,
+    "forms": 3,
+    "requests": 19,
+    "transferBytes": 1167404,
+    "domContentLoaded": 2172,
+    "mobileOverflowPx": 510,
+    "consoleErrors": [
+      "Failed to load resource: net::ERR_FAILED"
+    ],
+    "failedRequests": []
+  },
+  "flags": [
+    "no-viewport",
+    "no-h1",
+    "mobile-overflow"
+  ],
+  "scores": {
+    "a11y": 100,
+    "security": 100,
+    "performance": 100,
+    "mobile": 55,
+    "overall": 93
+  },
+  "durationMs": 5514
 }

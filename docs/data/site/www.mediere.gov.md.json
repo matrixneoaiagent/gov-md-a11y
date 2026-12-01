@@ -1,6 +1,6 @@
 {
   "host": "www.mediere.gov.md",
-  "auditedAt": "2026-11-13T20:43:58.237Z",
+  "auditedAt": "2026-12-01T07:10:31.311Z",
   "url": "https://www.mediere.gov.md/",
   "finalHost": "www.mediere.gov.md",
   "status": 200,
@@ -11,130 +11,59 @@
     "ok": false,
     "error": "ERR_TLS_CERT_ALTNAME_INVALID"
   },
-  "headers": {},
-  "redirects": 1,
+  "headers": {
+    "content-type": "text/html",
+    "strict-transport-security": null,
+    "content-security-policy": "script-src 'nonce-AJCdyJYfAe3CoNlRn4fuAg=='; style-src 'nonce-AJCdyJYfAe3CoNlRn4fuAg=='; frame-ancestors 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "permissions-policy": null
+  },
+  "redirects": 0,
   "axe": {
     "version": "4.14.0",
-    "passes": 30,
-    "incomplete": 3,
-    "violations": [
-      {
-        "id": "aria-allowed-attr",
-        "impact": "critical",
-        "help": "Elements must only use supported ARIA attributes",
-        "description": "Ensure an element's role supports its ARIA attributes",
-        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=playwright",
-        "nodes": 1,
-        "sample": [
-          "iframe"
-        ]
-      },
-      {
-        "id": "color-contrast",
-        "impact": "serious",
-        "help": "Elements must meet minimum color contrast ratio thresholds",
-        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
-        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
-        "nodes": 24,
-        "sample": [
-          "a[rel=\"home\"][title=\"Consiliul de Mediere\"][href=\"/ro\"] > .site-slogan",
-          "a[rel=\"home\"][title=\"Consiliul de Mediere\"][href=\"/ro\"] > .site-name",
-          ".year"
-        ]
-      },
-      {
-        "id": "target-size",
-        "impact": "serious",
-        "help": "All touch targets must be 24px large, or leave sufficient space",
-        "description": "Ensure touch targets have sufficient size and space",
-        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=playwright",
-        "nodes": 16,
-        "sample": [
-          "a[href$=\"#slideshow-0\"]",
-          "a[href$=\"#slideshow-1\"]",
-          "a[href$=\"#slideshow-2\"]"
-        ]
-      },
-      {
-        "id": "link-name",
-        "impact": "serious",
-        "help": "Links must have discernible text",
-        "description": "Ensure links have discernible text",
-        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
-        "nodes": 11,
-        "sample": [
-          ".views-slideshow-cycle-main-frame-row-item.views-row-0.views-row-first > .views-field-field-cover-image.views-field > .f",
-          ":root",
-          "a[href=\"http://www.gov.md/ \"]"
-        ]
-      },
-      {
-        "id": "aria-prohibited-attr",
-        "impact": "serious",
-        "help": "Elements must only use permitted ARIA attributes",
-        "description": "Ensure ARIA attributes are not prohibited for an element's role",
-        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=playwright",
-        "nodes": 1,
-        "sample": [
-          "iframe"
-        ]
-      },
-      {
-        "id": "meta-viewport",
-        "impact": "moderate",
-        "help": "Zooming and scaling must not be disabled",
-        "description": "Ensure <meta name=\"viewport\"> does not disable text scaling and zooming",
-        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=playwright",
-        "nodes": 1,
-        "sample": [
-          "meta[name=\"viewport\"]"
-        ]
-      }
-    ],
+    "passes": 6,
+    "incomplete": 0,
+    "violations": [],
     "impactCounts": {
-      "critical": 1,
-      "serious": 4,
-      "moderate": 1,
+      "critical": 0,
+      "serious": 0,
+      "moderate": 0,
       "minor": 0
     }
   },
   "meta": {
-    "lang": "ro",
-    "title": "Consiliul de Mediere | Ministerul Justiţiei al Republicii Moldova",
+    "lang": "en",
+    "title": "Un moment, vă rog…",
     "hasViewport": true,
     "hasDescription": false,
-    "h1": 1,
-    "nodes": 501,
-    "links": 110,
-    "badLinkText": 4,
-    "images": 19,
+    "h1": 0,
+    "nodes": 34,
+    "links": 0,
+    "badLinkText": 0,
+    "images": 0,
     "imagesNoAlt": 0,
-    "forms": 1,
-    "requests": 121,
-    "transferBytes": 574356,
-    "domContentLoaded": 1828,
+    "forms": 0,
+    "requests": 2,
+    "transferBytes": 12942,
+    "domContentLoaded": 833,
     "mobileOverflowPx": 0,
     "consoleErrors": [
-      "Failed to load resource: net::ERR_FAILED",
-      "Failed to load resource: net::ERR_FAILED",
-      "Failed to load resource: net::ERR_FAILED",
-      "Failed to load resource: net::ERR_FAILED",
-      "Failed to load resource: net::ERR_FAILED",
-      "Failed to load resource: net::ERR_FAILED",
-      "Failed to load resource: net::ERR_FAILED"
+      "Failed to load resource: the server responded with a status of 404 ()"
     ],
     "failedRequests": []
   },
   "flags": [
-    "vague-link-text",
+    "no-h1",
     "tls-error"
   ],
   "scores": {
-    "a11y": 33,
-    "security": 0,
-    "performance": 93,
+    "a11y": 100,
+    "security": 15,
+    "performance": 100,
     "mobile": 100,
-    "overall": 41
+    "overall": 79
   },
-  "durationMs": 6414
+  "durationMs": 3974
 }

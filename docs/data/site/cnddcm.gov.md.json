@@ -1,6 +1,6 @@
 {
   "host": "cnddcm.gov.md",
-  "auditedAt": "2026-11-13T20:38:28.140Z",
+  "auditedAt": "2026-12-01T07:05:11.606Z",
   "url": "https://dizabilitate.gov.md/",
   "finalHost": "dizabilitate.gov.md",
   "status": 200,
@@ -59,8 +59,8 @@
     "imagesNoAlt": 0,
     "forms": 0,
     "requests": 13,
-    "transferBytes": 3361566,
-    "domContentLoaded": 809,
+    "transferBytes": 3361641,
+    "domContentLoaded": 686,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -78,5 +78,5 @@
     "mobile": 100,
     "overall": 86
   },
-  "durationMs": 4752
+  "durationMs": 4618
 }

@@ -1,6 +1,6 @@
 {
   "host": "mediu.gov.md",
-  "auditedAt": "2026-11-13T20:39:43.494Z",
+  "auditedAt": "2026-12-01T07:06:30.996Z",
   "url": "https://mediu.gov.md/",
   "finalHost": "mediu.gov.md",
   "status": 200,
@@ -33,10 +33,10 @@
         "help": "Elements must meet minimum color contrast ratio thresholds",
         "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
         "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
-        "nodes": 24,
+        "nodes": 25,
         "sample": [
           ".nav-link-search",
-          "time[datetime=\"2026-11-04T17:04:51+02:00\"]",
+          ".pb-2.pt-2.post-meta > .post-date:nth-child(1) > span > time[datetime=\"2026-11-30T11:15:06+02:00\"]",
           "div[aria-label=\"1 / 5\"] > .swiper-slide-inner > .swiper-slide-body-content > .card-footer > .pb-2.pt-2.post-meta > .post"
         ]
       },
@@ -46,7 +46,7 @@
         "help": "Links must have discernible text",
         "description": "Ensure links have discernible text",
         "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
-        "nodes": 8,
+        "nodes": 9,
         "sample": [
           "div[aria-label=\"1 / 5\"] > .swiper-slide-inner > .swiper-slide-image.base-slider-block-1 > a",
           "div[aria-label=\"2 / 5\"] > .swiper-slide-inner > .swiper-slide-image.base-slider-block-1 > a",
@@ -78,15 +78,15 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 0,
-    "nodes": 1036,
-    "links": 206,
+    "nodes": 1045,
+    "links": 209,
     "badLinkText": 0,
-    "images": 35,
+    "images": 36,
     "imagesNoAlt": 0,
     "forms": 1,
-    "requests": 58,
-    "transferBytes": 10910410,
-    "domContentLoaded": 3250,
+    "requests": 59,
+    "transferBytes": 11315163,
+    "domContentLoaded": 2860,
     "mobileOverflowPx": 15,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -106,11 +106,11 @@
     "mobile-overflow"
   ],
   "scores": {
-    "a11y": 53,
+    "a11y": 52,
     "security": 70,
-    "performance": 50,
+    "performance": 47,
     "mobile": 55,
-    "overall": 57
+    "overall": 56
   },
-  "durationMs": 9161
+  "durationMs": 8278
 }

@@ -1,6 +1,6 @@
 {
   "host": "www.bma.gov.md",
-  "auditedAt": "2026-11-13T20:39:32.620Z",
+  "auditedAt": "2026-12-01T07:07:12.869Z",
   "url": "https://www.bma.gov.md/",
   "finalHost": "www.bma.gov.md",
   "status": null,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 66084
+  "durationMs": 66141
 }

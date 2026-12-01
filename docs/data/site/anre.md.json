@@ -1,6 +1,6 @@
 {
   "host": "anre.md",
-  "auditedAt": "2026-11-13T20:38:09.796Z",
+  "auditedAt": "2026-12-01T07:05:03.938Z",
   "url": "https://anre.md/",
   "finalHost": "anre.md",
   "status": 200,
@@ -13,79 +13,45 @@
     "validTo": "Jan 23 10:52:51 2027 GMT"
   },
   "headers": {
-    "content-type": "text/html; charset=UTF-8",
+    "content-type": "text/html",
     "strict-transport-security": null,
-    "content-security-policy": null,
-    "x-content-type-options": null,
-    "x-frame-options": null,
-    "referrer-policy": null,
+    "content-security-policy": "script-src 'nonce-wyKPF6630GdNV8wb8nhsxA=='; style-src 'nonce-wyKPF6630GdNV8wb8nhsxA=='; frame-ancestors 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "referrer-policy": "strict-origin-when-cross-origin",
     "permissions-policy": null
   },
   "redirects": 0,
   "axe": {
     "version": "4.14.0",
-    "passes": 32,
-    "incomplete": 2,
-    "violations": [
-      {
-        "id": "color-contrast",
-        "impact": "serious",
-        "help": "Elements must meet minimum color contrast ratio thresholds",
-        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
-        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
-        "nodes": 19,
-        "sample": [
-          ".a-infoline__num",
-          ".a-promo__item--featured > .a-promo__body > .a-promo__desc",
-          ".table__row:nth-child(2) > .table__body-cell:nth-child(3) > .a-delta.a-delta--down"
-        ]
-      },
-      {
-        "id": "nested-interactive",
-        "impact": "serious",
-        "help": "Interactive controls must not be nested",
-        "description": "Ensure interactive controls are not nested as they are not always announced by screen readers or can cause focus problems for assistive technologies",
-        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=playwright",
-        "nodes": 1,
-        "sample": [
-          ".a-sector.has-photo[type=\"button\"]:nth-child(1)"
-        ]
-      }
-    ],
+    "passes": 6,
+    "incomplete": 0,
+    "violations": [],
     "impactCounts": {
       "critical": 0,
-      "serious": 2,
+      "serious": 0,
       "moderate": 0,
       "minor": 0
     }
   },
   "meta": {
-    "lang": "ro",
-    "title": "Agenţia Naţională pentru Reglementare în Energetică a Republicii Moldova",
+    "lang": "en",
+    "title": "Un moment, vă rog…",
     "hasViewport": true,
     "hasDescription": false,
     "h1": 0,
-    "nodes": 884,
-    "links": 115,
+    "nodes": 34,
+    "links": 0,
     "badLinkText": 0,
-    "images": 4,
+    "images": 0,
     "imagesNoAlt": 0,
-    "forms": 2,
-    "requests": 39,
-    "transferBytes": 2741513,
-    "domContentLoaded": 2314,
+    "forms": 0,
+    "requests": 2,
+    "transferBytes": 12851,
+    "domContentLoaded": 567,
     "mobileOverflowPx": 0,
     "consoleErrors": [
-      "Failed to load resource: net::ERR_FAILED",
-      "Failed to load resource: net::ERR_FAILED",
-      "Failed to load resource: net::ERR_FAILED",
-      "Failed to load resource: net::ERR_FAILED",
-      "Failed to load resource: net::ERR_FAILED",
-      "Failed to load resource: net::ERR_FAILED",
-      "Failed to load resource: net::ERR_FAILED",
-      "Failed to load resource: net::ERR_FAILED",
-      "Failed to load resource: net::ERR_FAILED",
-      "Failed to load resource: net::ERR_FAILED"
+      "Failed to load resource: the server responded with a status of 404 ()"
     ],
     "failedRequests": []
   },
@@ -93,11 +59,11 @@
     "no-h1"
   ],
   "scores": {
-    "a11y": 69,
-    "security": 60,
-    "performance": 96,
+    "a11y": 100,
+    "security": 85,
+    "performance": 100,
     "mobile": 100,
-    "overall": 74
+    "overall": 96
   },
-  "durationMs": 8324
+  "durationMs": 3885
 }

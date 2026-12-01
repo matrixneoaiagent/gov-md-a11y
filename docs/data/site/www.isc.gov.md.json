@@ -1,6 +1,6 @@
 {
   "host": "www.isc.gov.md",
-  "auditedAt": "2026-11-13T20:43:27.852Z",
+  "auditedAt": "2026-12-01T07:10:38.213Z",
   "url": "https://ast.gov.md/index.php?l=ro",
   "finalHost": "www.isc.gov.md",
   "status": 200,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Dec 30 11:35:46 2026 GMT"
+    "validTo": "Feb 28 11:35:50 2027 GMT"
   },
   "headers": {
     "content-type": "text/html",
@@ -63,20 +63,23 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 0,
-    "nodes": 40,
+    "nodes": 60,
     "links": 0,
     "badLinkText": 0,
     "images": 0,
     "imagesNoAlt": 0,
     "forms": 0,
-    "requests": 9,
-    "transferBytes": 72254,
+    "requests": 42,
+    "transferBytes": 231523,
     "domContentLoaded": 0,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: the server responded with a status of 403 ()",
       "Failed to load resource: the server responded with a status of 403 ()",
-      "Failed to load resource: the server responded with a status of 403 ()"
+      "Failed to load resource: the server responded with a status of 403 ()",
+      "Failed to load resource: the server responded with a status of 403 ()",
+      "Failed to load resource: net::ERR_FAILED",
+      "Failed to load resource: net::ERR_FAILED"
     ],
     "failedRequests": []
   },
@@ -91,5 +94,5 @@
     "mobile": 100,
     "overall": 86
   },
-  "durationMs": 3795
+  "durationMs": 3735
 }

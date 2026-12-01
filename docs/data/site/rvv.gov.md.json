@@ -1,6 +1,6 @@
 {
   "host": "rvv.gov.md",
-  "auditedAt": "2026-11-13T20:38:11.477Z",
+  "auditedAt": "2026-12-01T07:05:51.970Z",
   "url": "https://rvv.gov.md/homepage.jsf",
   "finalHost": "rvv.gov.md",
   "status": 200,
@@ -94,10 +94,11 @@
     "imagesNoAlt": 1,
     "forms": 2,
     "requests": 22,
-    "transferBytes": 1051181,
-    "domContentLoaded": 1116,
+    "transferBytes": 1051175,
+    "domContentLoaded": 1086,
     "mobileOverflowPx": 855,
     "consoleErrors": [
+      "Permissions policy violation: unload is not allowed in this document.",
       "Failed to load resource: net::ERR_FAILED",
       "Failed to load resource: net::ERR_FAILED",
       "Failed to load resource: net::ERR_FAILED",
@@ -118,5 +119,5 @@
     "mobile": 55,
     "overall": 74
   },
-  "durationMs": 3865
+  "durationMs": 3664
 }

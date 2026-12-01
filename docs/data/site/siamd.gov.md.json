@@ -1,6 +1,6 @@
 {
   "host": "siamd.gov.md",
-  "auditedAt": "2026-11-13T20:41:18.874Z",
+  "auditedAt": "2026-12-01T07:08:43.048Z",
   "url": "https://siamd.gov.md/",
   "finalHost": "siamd.gov.md",
   "status": 200,
@@ -83,7 +83,7 @@
     "forms": 1,
     "requests": 16,
     "transferBytes": 79144,
-    "domContentLoaded": 571,
+    "domContentLoaded": 649,
     "mobileOverflowPx": 560,
     "consoleErrors": [],
     "failedRequests": []
@@ -100,5 +100,5 @@
     "mobile": 55,
     "overall": 71
   },
-  "durationMs": 3785
+  "durationMs": 3949
 }

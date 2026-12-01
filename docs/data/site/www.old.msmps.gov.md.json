@@ -1,6 +1,6 @@
 {
   "host": "www.old.msmps.gov.md",
-  "auditedAt": "2026-11-13T20:44:36.756Z",
+  "auditedAt": "2026-12-01T07:11:43.946Z",
   "url": "https://www.old.msmps.gov.md/",
   "finalHost": "www.old.msmps.gov.md",
   "status": 200,
@@ -24,7 +24,7 @@
   "redirects": 0,
   "axe": {
     "version": "4.14.0",
-    "passes": 20,
+    "passes": 19,
     "incomplete": 1,
     "violations": [
       {
@@ -72,10 +72,9 @@
         "help": "Elements must meet minimum color contrast ratio thresholds",
         "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
         "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
-        "nodes": 2,
+        "nodes": 1,
         "sample": [
-          "a > .more-link",
-          "a[href=\"/\"][title=\"Home\"][rel=\"home\"] > span"
+          "a > .more-link"
         ]
       },
       {
@@ -84,10 +83,9 @@
         "help": "Zooming and scaling must not be disabled",
         "description": "Ensure <meta name=\"viewport\"> does not disable text scaling and zooming",
         "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=playwright",
-        "nodes": 2,
+        "nodes": 1,
         "sample": [
-          "head > meta[name=\"viewport\"]",
-          "body > meta[name=\"viewport\"]"
+          "meta[name=\"viewport\"]"
         ]
       }
     ],
@@ -103,19 +101,18 @@
     "title": "Ministerul Sănătății, Muncii și Protecţiei Sociale | Guvernul Republicii Moldova",
     "hasViewport": true,
     "hasDescription": false,
-    "h1": 3,
-    "nodes": 1076,
-    "links": 190,
+    "h1": 1,
+    "nodes": 870,
+    "links": 186,
     "badLinkText": 0,
-    "images": 59,
-    "imagesNoAlt": 5,
+    "images": 57,
+    "imagesNoAlt": 4,
     "forms": 1,
     "requests": 92,
-    "transferBytes": 2079971,
-    "domContentLoaded": 2667,
-    "mobileOverflowPx": 659,
+    "transferBytes": 2077772,
+    "domContentLoaded": 1044,
+    "mobileOverflowPx": 426,
     "consoleErrors": [
-      "Failed to load resource: net::ERR_FAILED",
       "Failed to load resource: net::ERR_FAILED",
       "Failed to load resource: net::ERR_FAILED",
       "Failed to load resource: net::ERR_FAILED",
@@ -125,15 +122,14 @@
     "failedRequests": []
   },
   "flags": [
-    "many-h1",
     "mobile-overflow"
   ],
   "scores": {
-    "a11y": 31,
+    "a11y": 34,
     "security": 70,
     "performance": 98,
     "mobile": 55,
-    "overall": 51
+    "overall": 53
   },
-  "durationMs": 8904
+  "durationMs": 4905
 }

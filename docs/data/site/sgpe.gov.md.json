@@ -1,6 +1,6 @@
 {
   "host": "sgpe.gov.md",
-  "auditedAt": "2026-11-13T20:39:27.540Z",
+  "auditedAt": "2026-12-01T07:06:48.281Z",
   "url": "https://sgpe.gov.md/",
   "finalHost": "sgpe.gov.md",
   "status": null,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 66115
+  "durationMs": 66121
 }

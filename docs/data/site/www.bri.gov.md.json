@@ -1,6 +1,6 @@
 {
   "host": "www.bri.gov.md",
-  "auditedAt": "2026-11-13T20:40:10.308Z",
+  "auditedAt": "2026-12-01T07:07:27.859Z",
   "url": "https://www.bri.gov.md/",
   "finalHost": "www.bri.gov.md",
   "status": 200,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Dec 30 19:32:49 2026 GMT"
+    "validTo": "Feb 28 19:32:50 2027 GMT"
   },
   "headers": {
     "content-type": "text/html; charset=utf-8",
@@ -72,8 +72,8 @@
     "imagesNoAlt": 0,
     "forms": 1,
     "requests": 109,
-    "transferBytes": 347833,
-    "domContentLoaded": 1156,
+    "transferBytes": 296222,
+    "domContentLoaded": 1438,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Mixed Content: The page at 'https://www.bri.gov.md/' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700ital",
@@ -94,5 +94,5 @@
     "mobile": 100,
     "overall": 83
   },
-  "durationMs": 5198
+  "durationMs": 5570
 }

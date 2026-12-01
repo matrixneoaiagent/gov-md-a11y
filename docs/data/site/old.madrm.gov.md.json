@@ -1,6 +1,6 @@
 {
   "host": "old.madrm.gov.md",
-  "auditedAt": "2026-11-13T20:39:18.833Z",
+  "auditedAt": "2026-12-01T07:06:39.689Z",
   "url": "https://old.madrm.gov.md/",
   "finalHost": "old.madrm.gov.md",
   "status": 200,
@@ -136,15 +136,15 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 1,
-    "nodes": 1610,
+    "nodes": 1596,
     "links": 350,
     "badLinkText": 0,
     "images": 99,
     "imagesNoAlt": 6,
     "forms": 2,
     "requests": 197,
-    "transferBytes": 1400883,
-    "domContentLoaded": 1431,
+    "transferBytes": 1400811,
+    "domContentLoaded": 1106,
     "mobileOverflowPx": 10,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -159,7 +159,7 @@
       "Failed to load resource: net::ERR_FAILED"
     ],
     "failedRequests": [
-      "https://code.jivosite.com/css/7c17ad9/widget.css (net::ERR_FAILED)"
+      "https://code.jivosite.com/css/2a78eb3/widget.css (net::ERR_FAILED)"
     ]
   },
   "flags": [
@@ -172,5 +172,5 @@
     "mobile": 55,
     "overall": 45
   },
-  "durationMs": 6060
+  "durationMs": 6063
 }

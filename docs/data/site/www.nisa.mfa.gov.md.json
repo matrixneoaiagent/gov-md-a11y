@@ -1,6 +1,6 @@
 {
   "host": "www.nisa.mfa.gov.md",
-  "auditedAt": "2026-11-13T20:42:06.204Z",
+  "auditedAt": "2026-12-01T07:08:49.310Z",
   "url": "https://www.nisa.mfa.gov.md/",
   "finalHost": "www.nisa.mfa.gov.md",
   "status": 200,
@@ -9,7 +9,7 @@
   "error": null,
   "tls": {
     "ok": false,
-    "error": "ERR_TLS_CERT_ALTNAME_INVALID"
+    "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
   },
   "headers": {},
   "redirects": 1,
@@ -56,15 +56,15 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 1,
-    "nodes": 605,
+    "nodes": 608,
     "links": 164,
     "badLinkText": 7,
     "images": 17,
     "imagesNoAlt": 0,
     "forms": 1,
     "requests": 128,
-    "transferBytes": 552776,
-    "domContentLoaded": 1867,
+    "transferBytes": 547629,
+    "domContentLoaded": 1333,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Mixed Content: The page at 'https://www.nisa.mfa.gov.md/' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,70",
@@ -86,5 +86,5 @@
     "mobile": 100,
     "overall": 62
   },
-  "durationMs": 6672
+  "durationMs": 5716
 }

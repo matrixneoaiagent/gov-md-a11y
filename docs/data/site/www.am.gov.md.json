@@ -1,6 +1,6 @@
 {
   "host": "www.am.gov.md",
-  "auditedAt": "2026-11-13T20:42:00.354Z",
+  "auditedAt": "2026-12-01T07:09:12.337Z",
   "url": "https://www.am.gov.md/ro",
   "finalHost": "www.am.gov.md",
   "status": 200,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Dec 20 10:35:47 2026 GMT"
+    "validTo": "Feb 18 10:35:50 2027 GMT"
   },
   "headers": {
     "content-type": "text/html; charset=UTF-8",
@@ -33,11 +33,11 @@
         "help": "Elements must meet minimum color contrast ratio thresholds",
         "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
         "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
-        "nodes": 23,
+        "nodes": 25,
         "sample": [
           ".nav-link-search",
           ".pb-2.pt-2.post-meta > .post-date:nth-child(1) > span > time[datetime=\"2026-11-13T13:18:07+02:00\"]",
-          ".card > .card-footer > .post-meta.mb-0.d-flex > .post-date:nth-child(1) > span > time[datetime=\"2026-11-13T13:18:07+02:0"
+          "div[aria-label=\"1 / 5\"] > .swiper-slide-inner > .swiper-slide-body-content > .card-footer > .pb-2.pt-2.post-meta > .post"
         ]
       },
       {
@@ -72,8 +72,8 @@
     "imagesNoAlt": 0,
     "forms": 1,
     "requests": 61,
-    "transferBytes": 2314054,
-    "domContentLoaded": 2889,
+    "transferBytes": 2272778,
+    "domContentLoaded": 2636,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -92,11 +92,11 @@
     "no-h1"
   ],
   "scores": {
-    "a11y": 68,
+    "a11y": 67,
     "security": 70,
     "performance": 99,
     "mobile": 100,
     "overall": 76
   },
-  "durationMs": 8998
+  "durationMs": 8333
 }

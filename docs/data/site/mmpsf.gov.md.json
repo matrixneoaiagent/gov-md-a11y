@@ -1,6 +1,6 @@
 {
   "host": "mmpsf.gov.md",
-  "auditedAt": "2026-11-13T20:38:08.334Z",
+  "auditedAt": "2026-12-01T07:05:30.225Z",
   "url": "https://ms.gov.md/",
   "finalHost": "ms.gov.md",
   "status": 200,
@@ -191,8 +191,8 @@
     "imagesNoAlt": 19,
     "forms": 2,
     "requests": 87,
-    "transferBytes": 1563211,
-    "domContentLoaded": 2002,
+    "transferBytes": 1571247,
+    "domContentLoaded": 1946,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -218,5 +218,5 @@
     "mobile": 100,
     "overall": 42
   },
-  "durationMs": 7641
+  "durationMs": 7083
 }

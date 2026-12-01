@@ -1,6 +1,6 @@
 {
   "host": "amdm.gov.md",
-  "auditedAt": "2026-11-13T20:37:36.861Z",
+  "auditedAt": "2026-12-01T07:04:38.555Z",
   "url": "https://amdm.gov.md/ro",
   "finalHost": "amdm.gov.md",
   "status": 200,
@@ -24,7 +24,7 @@
   "redirects": 1,
   "axe": {
     "version": "4.14.0",
-    "passes": 29,
+    "passes": 23,
     "incomplete": 1,
     "violations": [
       {
@@ -33,10 +33,10 @@
         "help": "Buttons must have discernible text",
         "description": "Ensure buttons have discernible text",
         "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=playwright",
-        "nodes": 10,
+        "nodes": 7,
         "sample": [
           "#mobile-nav > .sidr-class-mobile-searchform > form > .sidr-class-searchform-submit[type=\"submit\"]",
-          ".active.owl-dot[role=\"button\"]",
+          ".owl-dot.active[role=\"button\"]",
           ".owl-dot[role=\"button\"]:nth-child(2)"
         ]
       },
@@ -70,7 +70,7 @@
         "help": "Links must have discernible text",
         "description": "Ensure links have discernible text",
         "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
-        "nodes": 4,
+        "nodes": 5,
         "sample": [
           ".language-item:nth-child(1) > a[target=\"_blank\"]",
           ".language-item:nth-child(2) > a[target=\"_blank\"]",
@@ -126,15 +126,15 @@
     "hasViewport": true,
     "hasDescription": true,
     "h1": 0,
-    "nodes": 1249,
-    "links": 273,
+    "nodes": 1166,
+    "links": 266,
     "badLinkText": 0,
     "images": 23,
     "imagesNoAlt": 1,
     "forms": 2,
-    "requests": 106,
-    "transferBytes": 6502831,
-    "domContentLoaded": 2370,
+    "requests": 104,
+    "transferBytes": 4505159,
+    "domContentLoaded": 1646,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -156,9 +156,9 @@
   "scores": {
     "a11y": 25,
     "security": 60,
-    "performance": 70,
+    "performance": 82,
     "mobile": 100,
-    "overall": 50
+    "overall": 51
   },
-  "durationMs": 10888
+  "durationMs": 6737
 }

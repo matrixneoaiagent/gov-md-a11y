@@ -1,6 +1,6 @@
 {
   "host": "e-arme.igp.gov.md",
-  "auditedAt": "2026-11-13T20:38:22.736Z",
+  "auditedAt": "2026-12-01T07:05:17.927Z",
   "url": "https://e-arme.igp.gov.md/",
   "finalHost": "e-arme.igp.gov.md",
   "status": null,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 66088
+  "durationMs": 66135
 }

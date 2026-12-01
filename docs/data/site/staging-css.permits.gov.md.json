@@ -1,6 +1,6 @@
 {
   "host": "staging-css.permits.gov.md",
-  "auditedAt": "2026-11-13T20:38:57.708Z",
+  "auditedAt": "2026-12-01T07:05:49.928Z",
   "url": "https://staging-css.permits.gov.md/",
   "finalHost": "staging-css.permits.gov.md",
   "status": null,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 66145
+  "durationMs": 66107
 }

@@ -1,6 +1,6 @@
 {
   "host": "ccp.anta.gov.md",
-  "auditedAt": "2026-11-13T20:38:15.929Z",
+  "auditedAt": "2026-12-01T07:04:51.437Z",
   "url": "https://ccp.anta.gov.md/",
   "finalHost": "ccp.anta.gov.md",
   "status": 200,
@@ -60,7 +60,7 @@
     "forms": 1,
     "requests": 26,
     "transferBytes": 213659,
-    "domContentLoaded": 1380,
+    "domContentLoaded": 1075,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -79,5 +79,5 @@
     "mobile": 100,
     "overall": 87
   },
-  "durationMs": 4928
+  "durationMs": 4549
 }

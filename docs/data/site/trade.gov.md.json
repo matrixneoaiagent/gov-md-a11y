@@ -1,6 +1,6 @@
 {
   "host": "trade.gov.md",
-  "auditedAt": "2026-11-13T20:40:03.854Z",
+  "auditedAt": "2026-12-01T07:06:56.037Z",
   "url": "https://trade.gov.md/ro",
   "finalHost": "trade.gov.md",
   "status": 200,
@@ -61,8 +61,8 @@
     "imagesNoAlt": 0,
     "forms": 1,
     "requests": 46,
-    "transferBytes": 647981,
-    "domContentLoaded": 2307,
+    "transferBytes": 649819,
+    "domContentLoaded": 2076,
     "mobileOverflowPx": 14,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -80,5 +80,5 @@
     "mobile": 55,
     "overall": 65
   },
-  "durationMs": 6955
+  "durationMs": 7007
 }

@@ -1,6 +1,6 @@
 {
   "host": "careers.gov.md",
-  "auditedAt": "2026-11-13T20:37:38.422Z",
+  "auditedAt": "2026-12-01T07:05:03.608Z",
   "url": "https://cariere.gov.md/ro",
   "finalHost": "cariere.gov.md",
   "status": 200,
@@ -24,7 +24,7 @@
   "redirects": 2,
   "axe": {
     "version": "4.14.0",
-    "passes": 18,
+    "passes": 27,
     "incomplete": 1,
     "violations": [
       {
@@ -33,7 +33,7 @@
         "help": "Elements must meet minimum color contrast ratio thresholds",
         "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
         "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
-        "nodes": 14,
+        "nodes": 15,
         "sample": [
           ".job-listing[target=\"_blank\"]:nth-child(1) > .job-listing-details > .job-listing-description > .job-listing-footer > ul ",
           ".job-listing[target=\"_blank\"]:nth-child(1) > .job-listing-details > .job-listing-description > .job-listing-footer > ul ",
@@ -67,15 +67,15 @@
     "hasViewport": true,
     "hasDescription": true,
     "h1": 0,
-    "nodes": 487,
-    "links": 67,
+    "nodes": 572,
+    "links": 69,
     "badLinkText": 0,
     "images": 6,
     "imagesNoAlt": 0,
     "forms": 0,
-    "requests": 59,
-    "transferBytes": 946373,
-    "domContentLoaded": 2116,
+    "requests": 62,
+    "transferBytes": 952188,
+    "domContentLoaded": 2144,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -101,5 +101,5 @@
     "mobile": 100,
     "overall": 70
   },
-  "durationMs": 7238
+  "durationMs": 7166
 }

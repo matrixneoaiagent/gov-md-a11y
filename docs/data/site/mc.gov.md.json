@@ -1,6 +1,6 @@
 {
   "host": "mc.gov.md",
-  "auditedAt": "2026-11-13T20:41:52.895Z",
+  "auditedAt": "2026-12-01T07:09:27.719Z",
   "url": "https://mc.gov.md/",
   "finalHost": "mc.gov.md",
   "status": 200,
@@ -59,11 +59,11 @@
         "help": "Elements must meet minimum color contrast ratio thresholds",
         "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
         "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
-        "nodes": 21,
+        "nodes": 22,
         "sample": [
-          "#calendar-2026-11-10 > .month.mini-day-off",
-          "#calendar-2026-11-11 > .month.mini-day-off",
-          "#calendar-2026-11-12 > .month.mini-day-off"
+          "#calendar-2026-12-10 > .month.mini-day-off",
+          "#calendar-2026-12-11 > .month.mini-day-off",
+          "#calendar-2026-12-12 > .month.mini-day-off"
         ]
       },
       {
@@ -104,15 +104,15 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 1,
-    "nodes": 1279,
+    "nodes": 1265,
     "links": 258,
     "badLinkText": 0,
     "images": 75,
     "imagesNoAlt": 8,
     "forms": 1,
     "requests": 231,
-    "transferBytes": 3010292,
-    "domContentLoaded": 2303,
+    "transferBytes": 3042087,
+    "domContentLoaded": 2194,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -125,9 +125,9 @@
   "scores": {
     "a11y": 25,
     "security": 70,
-    "performance": 70,
+    "performance": 69,
     "mobile": 100,
     "overall": 52
   },
-  "durationMs": 7299
+  "durationMs": 6676
 }

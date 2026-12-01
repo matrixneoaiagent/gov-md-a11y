@@ -1,6 +1,6 @@
 {
   "host": "www.ega.gov.md",
-  "auditedAt": "2026-11-13T20:40:20.595Z",
+  "auditedAt": "2026-12-01T07:07:12.616Z",
   "url": "https://www.ega.gov.md/",
   "finalHost": "www.ega.gov.md",
   "status": 400,
@@ -26,5 +26,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 600
+  "durationMs": 914
 }

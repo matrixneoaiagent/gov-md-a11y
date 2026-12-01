@@ -1,6 +1,6 @@
 {
   "host": "documente.anp.gov.md",
-  "auditedAt": "2026-11-13T20:39:01.846Z",
+  "auditedAt": "2026-12-01T07:05:58.195Z",
   "url": "https://documente.anp.gov.md/",
   "finalHost": "documente.anp.gov.md",
   "status": 403,
@@ -26,5 +26,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 2988
+  "durationMs": 2431
 }

@@ -1,6 +1,6 @@
 {
   "host": "id.mfa.gov.md",
-  "auditedAt": "2026-11-13T20:40:33.566Z",
+  "auditedAt": "2026-12-01T07:07:08.214Z",
   "url": "https://id.mfa.gov.md/",
   "finalHost": "id.mfa.gov.md",
   "status": 200,
@@ -8,20 +8,11 @@
   "stub": false,
   "error": null,
   "tls": {
-    "ok": true,
-    "error": null,
-    "validTo": "Jan 20 06:50:32 2027 GMT"
+    "ok": false,
+    "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
   },
-  "headers": {
-    "content-type": "text/html; charset=utf-8",
-    "strict-transport-security": null,
-    "content-security-policy": null,
-    "x-content-type-options": "nosniff",
-    "x-frame-options": "SAMEORIGIN",
-    "referrer-policy": null,
-    "permissions-policy": null
-  },
-  "redirects": 0,
+  "headers": {},
+  "redirects": 1,
   "axe": {
     "version": "4.14.0",
     "passes": 18,
@@ -52,15 +43,15 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 2,
-    "nodes": 277,
+    "nodes": 278,
     "links": 40,
     "badLinkText": 0,
     "images": 8,
     "imagesNoAlt": 0,
     "forms": 1,
     "requests": 130,
-    "transferBytes": 420621,
-    "domContentLoaded": 1438,
+    "transferBytes": 420558,
+    "domContentLoaded": 1483,
     "mobileOverflowPx": 547,
     "consoleErrors": [
       "Mixed Content: The page at 'https://id.mfa.gov.md/' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700itali",
@@ -73,14 +64,15 @@
   },
   "flags": [
     "many-h1",
-    "mobile-overflow"
+    "mobile-overflow",
+    "tls-error"
   ],
   "scores": {
     "a11y": 97,
-    "security": 70,
+    "security": 0,
     "performance": 92,
     "mobile": 55,
-    "overall": 83
+    "overall": 66
   },
-  "durationMs": 5698
+  "durationMs": 5965
 }

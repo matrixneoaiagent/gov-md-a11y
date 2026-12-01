@@ -1,6 +1,6 @@
 {
   "host": "test.asp.gov.md",
-  "auditedAt": "2026-11-13T20:41:22.659Z",
+  "auditedAt": "2026-12-01T07:08:46.997Z",
   "url": "https://test.asp.gov.md/",
   "finalHost": "test.asp.gov.md",
   "status": 200,
@@ -47,7 +47,7 @@
     "forms": 0,
     "requests": 11,
     "transferBytes": 968,
-    "domContentLoaded": 732,
+    "domContentLoaded": 902,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -66,5 +66,5 @@
     "mobile": 100,
     "overall": 75
   },
-  "durationMs": 4198
+  "durationMs": 4335
 }

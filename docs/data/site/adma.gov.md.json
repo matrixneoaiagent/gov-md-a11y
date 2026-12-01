@@ -1,6 +1,6 @@
 {
   "host": "adma.gov.md",
-  "auditedAt": "2026-11-13T20:37:25.514Z",
+  "auditedAt": "2026-12-01T07:04:39.325Z",
   "url": "https://adma.gov.md/",
   "finalHost": "adma.gov.md",
   "status": 200,
@@ -98,8 +98,8 @@
     "imagesNoAlt": 0,
     "forms": 3,
     "requests": 113,
-    "transferBytes": 6095359,
-    "domContentLoaded": 3361,
+    "transferBytes": 6096204,
+    "domContentLoaded": 2671,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -123,5 +123,5 @@
     "mobile": 100,
     "overall": 59
   },
-  "durationMs": 8009
+  "durationMs": 6908
 }

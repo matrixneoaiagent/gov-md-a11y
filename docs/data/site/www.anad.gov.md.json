@@ -1,6 +1,6 @@
 {
   "host": "www.anad.gov.md",
-  "auditedAt": "2026-11-13T20:39:26.550Z",
+  "auditedAt": "2026-12-01T07:07:06.688Z",
   "url": "https://www.anad.gov.md/",
   "finalHost": "www.anad.gov.md",
   "status": 200,
@@ -111,8 +111,8 @@
     "imagesNoAlt": 3,
     "forms": 1,
     "requests": 128,
-    "transferBytes": 1328550,
-    "domContentLoaded": 1744,
+    "transferBytes": 1328604,
+    "domContentLoaded": 1704,
     "mobileOverflowPx": 25,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -132,5 +132,5 @@
     "mobile": 55,
     "overall": 54
   },
-  "durationMs": 6069
+  "durationMs": 6180
 }

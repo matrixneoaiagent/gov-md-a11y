@@ -1,6 +1,6 @@
 {
   "host": "www.old.cnpdc.gov.md",
-  "auditedAt": "2026-11-13T20:43:50.714Z",
+  "auditedAt": "2026-12-01T07:11:16.744Z",
   "url": "https://www.old.cnpdc.gov.md/",
   "finalHost": "www.old.cnpdc.gov.md",
   "status": 200,
@@ -91,15 +91,15 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 1,
-    "nodes": 835,
+    "nodes": 820,
     "links": 98,
     "badLinkText": 0,
     "images": 25,
     "imagesNoAlt": 15,
     "forms": 1,
     "requests": 148,
-    "transferBytes": 1713614,
-    "domContentLoaded": 1648,
+    "transferBytes": 1713612,
+    "domContentLoaded": 1264,
     "mobileOverflowPx": 171,
     "consoleErrors": [
       "Mixed Content: The page at 'https://www.old.cnpdc.gov.md/' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,7",
@@ -122,5 +122,5 @@
     "mobile": 55,
     "overall": 50
   },
-  "durationMs": 7051
+  "durationMs": 5431
 }

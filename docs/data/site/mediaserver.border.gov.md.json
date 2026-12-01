@@ -1,6 +1,6 @@
 {
   "host": "mediaserver.border.gov.md",
-  "auditedAt": "2026-11-13T20:38:56.503Z",
+  "auditedAt": "2026-12-01T07:05:37.846Z",
   "url": "https://mediaserver.border.gov.md/",
   "finalHost": "mediaserver.border.gov.md",
   "status": null,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 66086
+  "durationMs": 66061
 }

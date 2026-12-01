@@ -1,6 +1,6 @@
 {
   "host": "www.old.mcloud.gov.md",
-  "auditedAt": "2026-11-13T20:44:04.661Z",
+  "auditedAt": "2026-12-01T07:10:35.286Z",
   "url": "https://www.old.mcloud.gov.md/",
   "finalHost": "www.old.mcloud.gov.md",
   "status": 200,
@@ -13,101 +13,57 @@
     "validTo": "Jan 23 09:49:47 2027 GMT"
   },
   "headers": {
-    "content-type": "text/html; charset=utf-8",
+    "content-type": "text/html",
     "strict-transport-security": null,
-    "content-security-policy": null,
+    "content-security-policy": "script-src 'nonce-50B8s++kHLFCjkea4jk5Dw=='; style-src 'nonce-50B8s++kHLFCjkea4jk5Dw=='; frame-ancestors 'self'",
     "x-content-type-options": "nosniff",
     "x-frame-options": "SAMEORIGIN",
-    "referrer-policy": null,
+    "referrer-policy": "strict-origin-when-cross-origin",
     "permissions-policy": null
   },
   "redirects": 0,
   "axe": {
     "version": "4.14.0",
-    "passes": 19,
-    "incomplete": 1,
-    "violations": [
-      {
-        "id": "image-alt",
-        "impact": "critical",
-        "help": "Images must have alternative text",
-        "description": "Ensure <img> elements have alternative text or a role of none or presentation",
-        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright",
-        "nodes": 7,
-        "sample": [
-          ".views-row-0.views-slideshow-cycle-main-frame-row-item.views-row-first > .views-field-field-feature-image.views-field > ",
-          ".views-row-1.views-row-first.views-row-odd > .views-field-field-page-icon.views-field > .field-content > img[width=\"24\"]",
-          ".views-row-2.views-row-even.views-row > .views-field-field-page-icon.views-field > .field-content > img[width=\"24\"][heig"
-        ]
-      },
-      {
-        "id": "link-name",
-        "impact": "serious",
-        "help": "Links must have discernible text",
-        "description": "Ensure links have discernible text",
-        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
-        "nodes": 8,
-        "sample": [
-          ".views-row-0.views-slideshow-cycle-main-frame-row-item.views-row-first > .views-field-field-feature-image.views-field > ",
-          ".views-row-1.views-slideshow-cycle-main-frame-row-item.views-row-first > .views-field-field-cover-image.views-field > a[",
-          "#views_slideshow_cycle_div_press_releases-panel_pane_5_1_0 > a[href$=\"ro/\"][target=\"_blank\"]"
-        ]
-      },
-      {
-        "id": "meta-viewport",
-        "impact": "moderate",
-        "help": "Zooming and scaling must not be disabled",
-        "description": "Ensure <meta name=\"viewport\"> does not disable text scaling and zooming",
-        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=playwright",
-        "nodes": 1,
-        "sample": [
-          "meta[name=\"viewport\"]"
-        ]
-      }
-    ],
+    "passes": 6,
+    "incomplete": 0,
+    "violations": [],
     "impactCounts": {
-      "critical": 1,
-      "serious": 1,
-      "moderate": 1,
+      "critical": 0,
+      "serious": 0,
+      "moderate": 0,
       "minor": 0
     }
   },
   "meta": {
-    "lang": "ro",
-    "title": "Platforma Tehnologică Guvernamentală Comună | Guvernul Republicii Moldova",
+    "lang": "en",
+    "title": "Un moment, vă rog…",
     "hasViewport": true,
     "hasDescription": false,
-    "h1": 1,
-    "nodes": 436,
-    "links": 78,
+    "h1": 0,
+    "nodes": 34,
+    "links": 0,
     "badLinkText": 0,
-    "images": 16,
-    "imagesNoAlt": 9,
-    "forms": 1,
-    "requests": 48,
-    "transferBytes": 500159,
-    "domContentLoaded": 1178,
-    "mobileOverflowPx": 976,
+    "images": 0,
+    "imagesNoAlt": 0,
+    "forms": 0,
+    "requests": 2,
+    "transferBytes": 12854,
+    "domContentLoaded": 563,
+    "mobileOverflowPx": 0,
     "consoleErrors": [
-      "Mixed Content: The page at 'https://www.old.mcloud.gov.md/' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,",
-      "Failed to load resource: net::ERR_CONNECTION_RESET",
-      "Mixed Content: The page at 'https://www.old.mcloud.gov.md/' was loaded over HTTPS, but requested an insecure XMLHttpRequest endpoint 'http://fonts.googleapis.com/css?family=Open+Sans:300italic,400ital"
+      "Failed to load resource: the server responded with a status of 404 ()"
     ],
-    "failedRequests": [
-      "http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,800,700,600,300 (mixed-content)",
-      "https://stisc.gov.md/ (net::ERR_CONNECTION_RESET)",
-      "http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,800,700,600,300 (mixed-content)"
-    ]
+    "failedRequests": []
   },
   "flags": [
-    "mobile-overflow"
+    "no-h1"
   ],
   "scores": {
-    "a11y": 48,
-    "security": 70,
+    "a11y": 100,
+    "security": 85,
     "performance": 100,
-    "mobile": 55,
-    "overall": 60
+    "mobile": 100,
+    "overall": 96
   },
-  "durationMs": 4643
+  "durationMs": 3678
 }

@@ -1,6 +1,6 @@
 {
   "host": "registru.ansa.gov.md",
-  "auditedAt": "2026-11-13T20:39:29.779Z",
+  "auditedAt": "2026-12-01T07:07:45.282Z",
   "url": "https://registru.ansa.gov.md/",
   "finalHost": "registru.ansa.gov.md",
   "status": 200,
@@ -45,9 +45,9 @@
     "images": 2,
     "imagesNoAlt": 0,
     "forms": 0,
-    "requests": 10,
+    "requests": 11,
     "transferBytes": 968,
-    "domContentLoaded": 792,
+    "domContentLoaded": 1016,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -66,5 +66,5 @@
     "mobile": 100,
     "overall": 75
   },
-  "durationMs": 4179
+  "durationMs": 4457
 }

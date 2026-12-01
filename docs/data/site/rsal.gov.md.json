@@ -1,6 +1,6 @@
 {
   "host": "rsal.gov.md",
-  "auditedAt": "2026-11-13T20:38:54.934Z",
+  "auditedAt": "2026-12-01T07:05:47.319Z",
   "url": "https://rsal.gov.md/",
   "finalHost": "rsal.gov.md",
   "status": 403,
@@ -26,5 +26,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 2765
+  "durationMs": 2604
 }

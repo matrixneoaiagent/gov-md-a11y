@@ -1,6 +1,6 @@
 {
   "host": "old.asp.gov.md",
-  "auditedAt": "2026-11-13T20:39:27.726Z",
+  "auditedAt": "2026-12-01T07:06:19.539Z",
   "url": "https://old.asp.gov.md/",
   "finalHost": "old.asp.gov.md",
   "status": 403,
@@ -26,5 +26,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 45757
+  "durationMs": 45536
 }

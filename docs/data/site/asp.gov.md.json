@@ -1,6 +1,6 @@
 {
   "host": "asp.gov.md",
-  "auditedAt": "2026-11-13T20:37:29.119Z",
+  "auditedAt": "2026-12-01T07:04:52.714Z",
   "url": "https://www.asp.gov.md/ro",
   "finalHost": "www.asp.gov.md",
   "status": 200,
@@ -40,15 +40,15 @@
     "hasViewport": true,
     "hasDescription": true,
     "h1": 1,
-    "nodes": 2018,
+    "nodes": 1542,
     "links": 263,
     "badLinkText": 0,
     "images": 22,
     "imagesNoAlt": 0,
     "forms": 1,
-    "requests": 40,
-    "transferBytes": 656920,
-    "domContentLoaded": 1149,
+    "requests": 34,
+    "transferBytes": 328410,
+    "domContentLoaded": 1050,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -68,9 +68,9 @@
   "scores": {
     "a11y": 100,
     "security": 70,
-    "performance": 91,
+    "performance": 99,
     "mobile": 100,
     "overall": 92
   },
-  "durationMs": 6570
+  "durationMs": 6317
 }

@@ -1,6 +1,6 @@
 {
   "host": "www.old.cancelaria.gov.md",
-  "auditedAt": "2026-11-13T20:42:09.929Z",
+  "auditedAt": "2026-12-01T07:09:33.856Z",
   "url": "https://www.old.cancelaria.gov.md/login_up.php",
   "finalHost": "www.old.cancelaria.gov.md",
   "status": 200,
@@ -70,8 +70,8 @@
     "imagesNoAlt": 0,
     "forms": 1,
     "requests": 21,
-    "transferBytes": 2311538,
-    "domContentLoaded": 2287,
+    "transferBytes": 2311526,
+    "domContentLoaded": 3150,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -93,5 +93,5 @@
     "mobile": 100,
     "overall": 68
   },
-  "durationMs": 5964
+  "durationMs": 6673
 }

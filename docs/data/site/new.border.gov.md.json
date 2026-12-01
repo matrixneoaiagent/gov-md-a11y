@@ -1,6 +1,6 @@
 {
   "host": "new.border.gov.md",
-  "auditedAt": "2026-11-13T20:39:20.041Z",
+  "auditedAt": "2026-12-01T07:07:34.635Z",
   "url": "https://new.border.gov.md/",
   "finalHost": "new.border.gov.md",
   "status": 200,
@@ -39,7 +39,7 @@
     "forms": 0,
     "requests": 12,
     "transferBytes": 957,
-    "domContentLoaded": 825,
+    "domContentLoaded": 1035,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -58,5 +58,5 @@
     "mobile": 100,
     "overall": 75
   },
-  "durationMs": 4560
+  "durationMs": 5083
 }

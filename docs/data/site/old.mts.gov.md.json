@@ -1,6 +1,6 @@
 {
   "host": "old.mts.gov.md",
-  "auditedAt": "2026-11-13T20:38:24.606Z",
+  "auditedAt": "2026-12-01T07:05:40.888Z",
   "url": "https://old.mts.gov.md/",
   "finalHost": "old.mts.gov.md",
   "status": 200,
@@ -99,7 +99,7 @@
     "forms": 1,
     "requests": 66,
     "transferBytes": 1176666,
-    "domContentLoaded": 1509,
+    "domContentLoaded": 1237,
     "mobileOverflowPx": 154,
     "consoleErrors": [
       "Mixed Content: The page at 'https://old.mts.gov.md/' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Open+Sans'. This request has been blocked; the ",
@@ -128,5 +128,5 @@
     "mobile": 55,
     "overall": 53
   },
-  "durationMs": 7048
+  "durationMs": 6765
 }

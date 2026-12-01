@@ -1,6 +1,6 @@
 {
   "host": "ast.gov.md",
-  "auditedAt": "2026-11-13T20:37:49.997Z",
+  "auditedAt": "2026-12-01T07:04:57.654Z",
   "url": "https://inst.gov.md/",
   "finalHost": "inst.gov.md",
   "status": 200,
@@ -24,7 +24,7 @@
   "redirects": 1,
   "axe": {
     "version": "4.14.0",
-    "passes": 25,
+    "passes": 15,
     "incomplete": 1,
     "violations": [
       {
@@ -109,8 +109,8 @@
     "imagesNoAlt": 37,
     "forms": 1,
     "requests": 132,
-    "transferBytes": 4333623,
-    "domContentLoaded": 2116,
+    "transferBytes": 4357240,
+    "domContentLoaded": 2426,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: the server responded with a status of 403 ()",
@@ -131,9 +131,9 @@
   "scores": {
     "a11y": 31,
     "security": 70,
-    "performance": 79,
+    "performance": 78,
     "mobile": 100,
     "overall": 56
   },
-  "durationMs": 7849
+  "durationMs": 8157
 }

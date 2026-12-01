@@ -1,6 +1,6 @@
 {
   "host": "aspm.mc.gov.md",
-  "auditedAt": "2026-11-13T20:38:11.251Z",
+  "auditedAt": "2026-12-01T07:04:46.719Z",
   "url": "https://aspm.mc.gov.md/",
   "finalHost": "aspm.mc.gov.md",
   "status": 200,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Dec 14 09:32:45 2026 GMT"
+    "validTo": "Feb 12 09:32:48 2027 GMT"
   },
   "headers": {
     "content-type": "text/html; charset=utf-8",
@@ -84,9 +84,9 @@
     "images": 17,
     "imagesNoAlt": 0,
     "forms": 2,
-    "requests": 50,
-    "transferBytes": 805517,
-    "domContentLoaded": 1214,
+    "requests": 49,
+    "transferBytes": 805760,
+    "domContentLoaded": 972,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -106,5 +106,5 @@
     "mobile": 100,
     "overall": 71
   },
-  "durationMs": 4677
+  "durationMs": 4717
 }

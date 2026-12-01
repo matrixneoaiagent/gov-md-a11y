@@ -1,6 +1,6 @@
 {
   "host": "www.bac.gov.md",
-  "auditedAt": "2026-11-13T20:40:11.845Z",
+  "auditedAt": "2026-12-01T07:07:04.354Z",
   "url": "https://bac.gov.md/",
   "finalHost": "www.bac.gov.md",
   "status": 404,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 4114
+  "durationMs": 3865
 }

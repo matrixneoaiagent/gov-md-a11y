@@ -1,6 +1,6 @@
 {
   "host": "siddcm.cnddcm.gov.md",
-  "auditedAt": "2026-11-13T20:42:25.723Z",
+  "auditedAt": "2026-12-01T07:09:36.282Z",
   "url": "https://siddcm.cnddcm.gov.md/",
   "finalHost": "siddcm.cnddcm.gov.md",
   "status": 200,
@@ -14,28 +14,41 @@
   },
   "headers": {
     "content-type": "text/html;charset=utf-8",
-    "strict-transport-security": null,
+    "strict-transport-security": "max-age=63072000",
     "content-security-policy": null,
     "x-content-type-options": null,
-    "x-frame-options": null,
-    "referrer-policy": null,
-    "permissions-policy": null
+    "x-frame-options": "SAMEORIGIN",
+    "referrer-policy": "strict-origin",
+    "permissions-policy": "autoplay=(), camera=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), midi=(), payment=(), usb=(), interest-cohort=()"
   },
   "redirects": 0,
   "axe": {
     "version": "4.14.0",
-    "passes": 2,
-    "incomplete": 0,
+    "passes": 16,
+    "incomplete": 2,
     "violations": [
       {
-        "id": "document-title",
+        "id": "image-alt",
+        "impact": "critical",
+        "help": "Images must have alternative text",
+        "description": "Ensure <img> elements have alternative text or a role of none or presentation",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright",
+        "nodes": 5,
+        "sample": [
+          ".d-flex.align-center.v-container > .v-responsive.v-img.v-img--booting > .fade-transition-enter-from.fade-transition-ente",
+          ".d-flex.align-center.v-container > .v-responsive.v-img.v-img--booting > .fade-transition-leave-from.fade-transition-leav",
+          ".router-link-active > .v-responsive.v-img.v-img--booting > .fade-transition-enter-from.fade-transition-enter-active.fade"
+        ]
+      },
+      {
+        "id": "color-contrast",
         "impact": "serious",
-        "help": "Documents must have <title> element to aid in navigation",
-        "description": "Ensure each HTML document contains a non-empty <title> element",
-        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/document-title?application=playwright",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
         "nodes": 1,
         "sample": [
-          "html"
+          "h1"
         ]
       },
       {
@@ -48,30 +61,41 @@
         "sample": [
           "html"
         ]
+      },
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "help": "Links must have discernible text",
+        "description": "Ensure links have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+        "nodes": 1,
+        "sample": [
+          ".router-link-active"
+        ]
       }
     ],
     "impactCounts": {
-      "critical": 0,
-      "serious": 2,
+      "critical": 1,
+      "serious": 3,
       "moderate": 0,
       "minor": 0
     }
   },
   "meta": {
     "lang": "",
-    "title": "",
+    "title": "Consiliul Național pentru Determinarea Dizabilității și Capacității de Muncă",
     "hasViewport": true,
     "hasDescription": false,
-    "h1": 0,
-    "nodes": 133,
-    "links": 0,
+    "h1": 1,
+    "nodes": 208,
+    "links": 4,
     "badLinkText": 0,
-    "images": 0,
-    "imagesNoAlt": 0,
+    "images": 4,
+    "imagesNoAlt": 4,
     "forms": 0,
-    "requests": 140,
-    "transferBytes": 3652029,
-    "domContentLoaded": 3051,
+    "requests": 154,
+    "transferBytes": 1093127,
+    "domContentLoaded": 1421,
     "mobileOverflowPx": 12,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -79,22 +103,23 @@
       "Failed to load resource: net::ERR_FAILED",
       "Failed to load resource: net::ERR_FAILED",
       "Failed to load resource: net::ERR_FAILED",
-      "Failed to load resource: net::ERR_FAILED"
+      "Failed to load resource: net::ERR_FAILED",
+      "Failed to load resource: net::ERR_BLOCKED_BY_RESPONSE.NotSameOriginAfterDefaultedToSameOriginByCoep"
     ],
-    "failedRequests": []
+    "failedRequests": [
+      "https://www.hyperlaw.co.uk/app/uploads/2017/06/hyperlaw_hero_4_TCs-1440-x-400.png (net::ERR_BLOCKED_BY_RESPONSE.NotSameOriginAfterDefaultedToSameOriginByCoep)"
+    ]
   },
   "flags": [
     "no-lang",
-    "no-title",
-    "no-h1",
     "mobile-overflow"
   ],
   "scores": {
-    "a11y": 89,
-    "security": 60,
-    "performance": 81,
+    "a11y": 56,
+    "security": 85,
+    "performance": 88,
     "mobile": 55,
-    "overall": 76
+    "overall": 66
   },
-  "durationMs": 6251
+  "durationMs": 4902
 }

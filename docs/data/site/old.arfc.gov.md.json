@@ -1,6 +1,6 @@
 {
   "host": "old.arfc.gov.md",
-  "auditedAt": "2026-11-13T20:38:07.519Z",
+  "auditedAt": "2026-12-01T07:05:46.084Z",
   "url": "https://old.arfc.gov.md/",
   "finalHost": "old.arfc.gov.md",
   "status": 401,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Dec 30 12:49:39 2026 GMT"
+    "validTo": "Feb 28 12:49:45 2027 GMT"
   },
   "headers": {
     "content-type": "text/html",
@@ -26,5 +26,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 502
+  "durationMs": 460
 }

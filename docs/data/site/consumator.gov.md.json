@@ -1,6 +1,6 @@
 {
   "host": "consumator.gov.md",
-  "auditedAt": "2026-11-13T20:37:45.661Z",
+  "auditedAt": "2026-12-01T07:05:10.774Z",
   "url": "https://consumator.gov.md/ro",
   "finalHost": "consumator.gov.md",
   "status": 200,
@@ -33,11 +33,11 @@
         "help": "Elements must meet minimum color contrast ratio thresholds",
         "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
         "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
-        "nodes": 21,
+        "nodes": 23,
         "sample": [
           ".nav-link-search",
-          ".pb-2.pt-2.post-meta > .post-date:nth-child(1) > span > time[datetime=\"2026-11-12T16:11:17+02:00\"]",
-          ".card > .card-footer > .post-meta.mb-0.d-flex > .post-date:nth-child(1) > span > time[datetime=\"2026-11-06T13:45:39+02:0"
+          ".pb-2.pt-2.post-meta > .post-date:nth-child(1) > span > time[datetime=\"2026-11-30T08:26:11+02:00\"]",
+          ".swiper-slide-active.swiper-slide[aria-label=\"1 / 5\"] > .swiper-slide-inner > .swiper-slide-body-content > .card-footer "
         ]
       },
       {
@@ -71,9 +71,9 @@
     "images": 29,
     "imagesNoAlt": 0,
     "forms": 1,
-    "requests": 63,
-    "transferBytes": 2639135,
-    "domContentLoaded": 1784,
+    "requests": 64,
+    "transferBytes": 3593124,
+    "domContentLoaded": 1642,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -97,9 +97,9 @@
   "scores": {
     "a11y": 68,
     "security": 70,
-    "performance": 97,
+    "performance": 91,
     "mobile": 100,
     "overall": 76
   },
-  "durationMs": 6212
+  "durationMs": 5889
 }

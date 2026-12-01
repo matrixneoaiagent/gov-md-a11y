@@ -1,6 +1,6 @@
 {
   "host": "old.stisc.gov.md",
-  "auditedAt": "2026-11-13T20:39:58.422Z",
+  "auditedAt": "2026-12-01T07:06:45.163Z",
   "url": "https://old.stisc.gov.md/",
   "finalHost": "old.stisc.gov.md",
   "status": 503,
@@ -26,5 +26,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 597
+  "durationMs": 481
 }

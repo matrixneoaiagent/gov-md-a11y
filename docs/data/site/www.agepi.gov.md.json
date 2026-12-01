@@ -1,6 +1,6 @@
 {
   "host": "www.agepi.gov.md",
-  "auditedAt": "2026-11-13T20:40:11.956Z",
+  "auditedAt": "2026-12-01T07:06:57.741Z",
   "url": "https://www.agepi.gov.md/",
   "finalHost": "www.agepi.gov.md",
   "status": 200,
@@ -96,8 +96,8 @@
     "imagesNoAlt": 3,
     "forms": 1,
     "requests": 69,
-    "transferBytes": 1618564,
-    "domContentLoaded": 1737,
+    "transferBytes": 1583908,
+    "domContentLoaded": 1486,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Mixed Content: The page at 'https://www.agepi.gov.md/' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700it",
@@ -119,5 +119,5 @@
     "mobile": 100,
     "overall": 69
   },
-  "durationMs": 5277
+  "durationMs": 5426
 }

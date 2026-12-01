@@ -1,6 +1,6 @@
 {
   "host": "bnm.md",
-  "auditedAt": "2026-11-13T20:38:19.191Z",
+  "auditedAt": "2026-12-01T07:05:03.126Z",
   "url": "https://bnm.md/",
   "finalHost": "bnm.md",
   "status": 200,
@@ -24,7 +24,7 @@
   "redirects": 0,
   "axe": {
     "version": "4.14.0",
-    "passes": 31,
+    "passes": 30,
     "incomplete": 1,
     "violations": [
       {
@@ -33,11 +33,11 @@
         "help": "Images must have alternative text",
         "description": "Ensure <img> elements have alternative text or a role of none or presentation",
         "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright",
-        "nodes": 5,
+        "nodes": 6,
         "sample": [
+          ".views-field-title > img",
           ".social-item:nth-child(1) > a > img",
-          ".social-item:nth-child(2) > a > img",
-          ".social-item:nth-child(3) > a > img"
+          ".social-item:nth-child(2) > a > img"
         ]
       },
       {
@@ -91,11 +91,11 @@
         "help": "Elements must meet minimum color contrast ratio thresholds",
         "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
         "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
-        "nodes": 62,
+        "nodes": 60,
         "sample": [
+          ".bnm-info-bar__text > p > a",
           ".text > p > a",
-          ".currency[title=\"Euro\"]",
-          ".currency[title=\"Dolar S.U.A.\"]"
+          ".currency[title=\"Euro\"]"
         ]
       },
       {
@@ -109,19 +109,6 @@
           ".phone-button",
           ".contact-form-button",
           ".filter-button"
-        ]
-      },
-      {
-        "id": "target-size",
-        "impact": "serious",
-        "help": "All touch targets must be 24px large, or leave sufficient space",
-        "description": "Ensure touch targets have sufficient size and space",
-        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=playwright",
-        "nodes": 11,
-        "sample": [
-          "a[swift=\"CMTB_MD_2X\"]",
-          "a[swift=\"ENEG_MD_22\"]",
-          "a[swift=\"ECBMMD2X\"]"
         ]
       },
       {
@@ -144,6 +131,17 @@
         "nodes": 1,
         "sample": [
           "#ui-accordion-1-header-0"
+        ]
+      },
+      {
+        "id": "target-size",
+        "impact": "serious",
+        "help": "All touch targets must be 24px large, or leave sufficient space",
+        "description": "Ensure touch targets have sufficient size and space",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=playwright",
+        "nodes": 1,
+        "sample": [
+          ".inline"
         ]
       },
       {
@@ -171,18 +169,18 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 1,
-    "nodes": 3643,
-    "links": 680,
-    "badLinkText": 0,
-    "images": 92,
-    "imagesNoAlt": 45,
+    "nodes": 3813,
+    "links": 755,
+    "badLinkText": 1,
+    "images": 122,
+    "imagesNoAlt": 37,
     "forms": 6,
-    "requests": 180,
-    "transferBytes": 3052931,
-    "domContentLoaded": 3076,
+    "requests": 169,
+    "transferBytes": 2837910,
+    "domContentLoaded": 2959,
     "mobileOverflowPx": 41,
     "consoleErrors": [
-      "Failed to load resource: net::ERR_FAILED",
+      "Permissions policy violation: unload is not allowed in this document.",
       "Failed to load resource: net::ERR_FAILED",
       "Failed to load resource: net::ERR_FAILED",
       "Failed to load resource: net::ERR_FAILED",
@@ -194,20 +192,22 @@
       "Failed to load resource: net::ERR_FAILED"
     ],
     "failedRequests": [
+      "https://csp.withgoogle.com/csp/frame-ancestors/38fac9d5b82543fc4729580d18ff2d3d (net::ERR_BLOCKED_BY_ORB)",
       "https://fonts.googleapis.com/css?family=PT+Sans:400,700&subset=latin,cyrillic-ext,latin-ext,cyrillic (csp)",
       "https://fonts.googleapis.com/css?family=PT+Serif:400,700&subset=latin,cyrillic-ext (csp)"
     ]
   },
   "flags": [
     "no-lang",
+    "vague-link-text",
     "mobile-overflow"
   ],
   "scores": {
-    "a11y": 11,
+    "a11y": 14,
     "security": 80,
     "performance": 42,
     "mobile": 55,
-    "overall": 38
+    "overall": 39
   },
-  "durationMs": 8948
+  "durationMs": 8478
 }

@@ -1,6 +1,6 @@
 {
   "host": "cncnc.gov.md",
-  "auditedAt": "2026-11-13T20:37:37.440Z",
+  "auditedAt": "2026-12-01T07:05:58.549Z",
   "url": "https://cncnc.gov.md/",
   "finalHost": "cncnc.gov.md",
   "status": 200,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Dec 18 04:35:40 2026 GMT"
+    "validTo": "Feb 16 04:35:41 2027 GMT"
   },
   "headers": {
     "content-type": "text/html; charset=UTF-8",
@@ -50,7 +50,7 @@
         "sample": [
           ".ct-trending-block-item:nth-child(2) > .ct-trending-block-item-content > .entry-meta > .meta-categories[data-type=\"simpl",
           ".ct-trending-block-item:nth-child(3) > .ct-trending-block-item-content > .entry-meta > .meta-categories[data-type=\"simpl",
-          ".ct-trending-block-item:nth-child(4) > .ct-trending-block-item-content > .entry-meta > .meta-categories[data-type=\"simpl"
+          ".ct-trending-block-item:nth-child(5) > .ct-trending-block-item-content > .entry-meta > .meta-categories[data-type=\"simpl"
         ]
       },
       {
@@ -78,15 +78,15 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 0,
-    "nodes": 785,
-    "links": 129,
+    "nodes": 783,
+    "links": 128,
     "badLinkText": 0,
-    "images": 25,
+    "images": 24,
     "imagesNoAlt": 0,
     "forms": 1,
     "requests": 75,
-    "transferBytes": 1218227,
-    "domContentLoaded": 1969,
+    "transferBytes": 1218214,
+    "domContentLoaded": 2317,
     "mobileOverflowPx": 0,
     "consoleErrors": [],
     "failedRequests": []
@@ -101,5 +101,5 @@
     "mobile": 100,
     "overall": 72
   },
-  "durationMs": 6165
+  "durationMs": 7019
 }

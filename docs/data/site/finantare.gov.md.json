@@ -1,6 +1,6 @@
 {
   "host": "finantare.gov.md",
-  "auditedAt": "2026-11-13T20:39:33.126Z",
+  "auditedAt": "2026-12-01T07:06:20.572Z",
   "url": "https://consecon.gov.md/",
   "finalHost": "consecon.gov.md",
   "status": 403,
@@ -26,5 +26,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 3363
+  "durationMs": 3155
 }

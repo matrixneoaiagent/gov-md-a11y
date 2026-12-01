@@ -1,6 +1,6 @@
 {
   "host": "anta.gov.md",
-  "auditedAt": "2026-11-13T20:37:33.525Z",
+  "auditedAt": "2026-12-01T07:04:46.235Z",
   "url": "https://anta.gov.md/",
   "finalHost": "anta.gov.md",
   "status": 200,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Dec 21 04:52:02 2026 GMT"
+    "validTo": "Feb 19 04:49:50 2027 GMT"
   },
   "headers": {
     "content-type": "text/html; charset=utf-8",
@@ -90,15 +90,15 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 1,
-    "nodes": 774,
-    "links": 234,
+    "nodes": 775,
+    "links": 235,
     "badLinkText": 0,
     "images": 30,
     "imagesNoAlt": 2,
     "forms": 1,
     "requests": 109,
-    "transferBytes": 889187,
-    "domContentLoaded": 1111,
+    "transferBytes": 882372,
+    "domContentLoaded": 873,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -115,5 +115,5 @@
     "mobile": 100,
     "overall": 63
   },
-  "durationMs": 5441
+  "durationMs": 5218
 }

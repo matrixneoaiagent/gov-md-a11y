@@ -1,6 +1,6 @@
 {
   "host": "verifica.anta.gov.md",
-  "auditedAt": "2026-11-13T20:42:14.521Z",
+  "auditedAt": "2026-12-01T07:08:47.287Z",
   "url": "https://verifica.anta.gov.md/",
   "finalHost": "verifica.anta.gov.md",
   "status": 200,
@@ -71,7 +71,7 @@
     "forms": 0,
     "requests": 2,
     "transferBytes": 300,
-    "domContentLoaded": 571,
+    "domContentLoaded": 450,
     "mobileOverflowPx": 0,
     "consoleErrors": [],
     "failedRequests": []
@@ -89,5 +89,5 @@
     "mobile": 100,
     "overall": 85
   },
-  "durationMs": 3753
+  "durationMs": 3605
 }

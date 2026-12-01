@@ -1,6 +1,6 @@
 {
   "host": "amfsa.gov.md",
-  "auditedAt": "2026-11-13T20:37:22.802Z",
+  "auditedAt": "2026-12-01T07:04:43.885Z",
   "url": "https://amfsa.gov.md/AMFSA/signin.jsp",
   "finalHost": "amfsa.gov.md",
   "status": 200,
@@ -83,9 +83,12 @@
     "forms": 1,
     "requests": 21,
     "transferBytes": 574660,
-    "domContentLoaded": 1091,
+    "domContentLoaded": 1275,
     "mobileOverflowPx": 70,
-    "consoleErrors": [],
+    "consoleErrors": [
+      "Permissions policy violation: unload is not allowed in this document.",
+      "Permissions policy violation: unload is not allowed in this document."
+    ],
     "failedRequests": []
   },
   "flags": [
@@ -101,5 +104,5 @@
     "mobile": 55,
     "overall": 82
   },
-  "durationMs": 6314
+  "durationMs": 8828
 }

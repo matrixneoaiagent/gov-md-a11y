@@ -1,6 +1,6 @@
 {
   "host": "www.cis.gov.md",
-  "auditedAt": "2026-11-13T20:40:55.976Z",
+  "auditedAt": "2026-12-01T07:07:29.748Z",
   "url": "https://www.cis.gov.md/",
   "finalHost": "www.cis.gov.md",
   "status": 200,
@@ -47,7 +47,7 @@
     "forms": 0,
     "requests": 11,
     "transferBytes": 968,
-    "domContentLoaded": 1012,
+    "domContentLoaded": 934,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -66,5 +66,5 @@
     "mobile": 100,
     "overall": 75
   },
-  "durationMs": 4391
+  "durationMs": 4199
 }

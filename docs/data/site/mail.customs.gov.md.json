@@ -1,6 +1,6 @@
 {
   "host": "mail.customs.gov.md",
-  "auditedAt": "2026-11-13T20:39:45.614Z",
+  "auditedAt": "2026-12-01T07:07:22.049Z",
   "url": "https://mail.customs.gov.md/",
   "finalHost": "mail.customs.gov.md",
   "status": null,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 66128
+  "durationMs": 66114
 }

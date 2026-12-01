@@ -1,6 +1,6 @@
 {
   "host": "www.antiviolenta.gov.md",
-  "auditedAt": "2026-11-13T20:42:16.877Z",
+  "auditedAt": "2026-12-01T07:09:15.584Z",
   "url": "https://antiviolenta.gov.md/",
   "finalHost": "www.antiviolenta.gov.md",
   "status": 200,
@@ -111,8 +111,8 @@
     "imagesNoAlt": 0,
     "forms": 2,
     "requests": 37,
-    "transferBytes": 2112380,
-    "domContentLoaded": 3554,
+    "transferBytes": 2105367,
+    "domContentLoaded": 3465,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
@@ -125,8 +125,8 @@
     ],
     "failedRequests": [
       "https://http///antiviolenta.gov.md/wp-content/uploads/2021/07/logosite.png (net::ERR_NAME_NOT_RESOLVED)",
-      "https://weblucas.info/wp-content/plugins/icomply-cookie-notice/public/images/cookie.png (net::ERR_BLOCKED_BY_ORB)",
-      "https://weblucas.info/wp-content/plugins/icomply-cookie-notice/public/images/closer.png (net::ERR_BLOCKED_BY_ORB)"
+      "https://weblucas.info/wp-content/plugins/icomply-cookie-notice/public/images/closer.png (net::ERR_BLOCKED_BY_ORB)",
+      "https://weblucas.info/wp-content/plugins/icomply-cookie-notice/public/images/cookie.png (net::ERR_BLOCKED_BY_ORB)"
     ]
   },
   "flags": [
@@ -140,5 +140,5 @@
     "mobile": 100,
     "overall": 46
   },
-  "durationMs": 7753
+  "durationMs": 8400
 }

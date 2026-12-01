@@ -1,6 +1,6 @@
 {
   "host": "is.msmps.gov.md",
-  "auditedAt": "2026-11-13T20:38:49.310Z",
+  "auditedAt": "2026-12-01T07:05:31.051Z",
   "url": "https://iss.gov.md/",
   "finalHost": "iss.gov.md",
   "status": 200,
@@ -10,10 +10,10 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Dec 30 12:50:14 2026 GMT"
+    "validTo": "Feb 28 12:50:13 2027 GMT"
   },
   "headers": {
-    "content-type": "text/html; charset=UTF-8",
+    "content-type": "text/html; charset=utf-8",
     "strict-transport-security": null,
     "content-security-policy": null,
     "x-content-type-options": null,
@@ -24,7 +24,7 @@
   "redirects": 2,
   "axe": {
     "version": "4.14.0",
-    "passes": 21,
+    "passes": 20,
     "incomplete": 1,
     "violations": [
       {
@@ -59,9 +59,9 @@
         "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
         "nodes": 5,
         "sample": [
-          ".slick-current.slick-active[data-slick-index=\"0\"] > .vs-blog.blog-style1 > .blog-img > .blog-content > .blog-meta > a[hr",
-          ".slick-current.slick-active[data-slick-index=\"0\"] > .vs-blog.blog-style1 > .blog-img > .blog-content > .link-btn[href=\"h",
-          ".slick-active[data-slick-index=\"1\"][aria-hidden=\"false\"] > .vs-blog.blog-style1 > .blog-img > .blog-content > .blog-meta"
+          ".slick-current.col-xl-4[data-slick-index=\"0\"] > .vs-blog.blog-style1 > .blog-img > .blog-content > .blog-meta > a[href=\"",
+          ".link-btn[href=\"https://iss.gov.md/news/224\"]",
+          ".col-xl-4.slick-slide[data-slick-index=\"1\"] > .vs-blog.blog-style1 > .blog-img > .blog-content > .blog-meta > a[href=\"\"]"
         ]
       }
     ],
@@ -78,15 +78,15 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 1,
-    "nodes": 891,
-    "links": 211,
+    "nodes": 579,
+    "links": 139,
     "badLinkText": 0,
-    "images": 32,
+    "images": 8,
     "imagesNoAlt": 1,
     "forms": 0,
-    "requests": 71,
-    "transferBytes": 1287626,
-    "domContentLoaded": 2356,
+    "requests": 62,
+    "transferBytes": 997875,
+    "domContentLoaded": 1895,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
@@ -112,5 +112,5 @@
     "mobile": 100,
     "overall": 70
   },
-  "durationMs": 7192
+  "durationMs": 6794
 }

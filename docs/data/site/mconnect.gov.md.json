@@ -1,6 +1,6 @@
 {
   "host": "mconnect.gov.md",
-  "auditedAt": "2026-11-13T20:40:52.454Z",
+  "auditedAt": "2026-12-01T07:07:38.513Z",
   "url": "https://mconnect.gov.md/ro/catalog",
   "finalHost": "mconnect.gov.md",
   "status": 200,
@@ -63,15 +63,15 @@
     "hasViewport": true,
     "hasDescription": true,
     "h1": 1,
-    "nodes": 796,
+    "nodes": 797,
     "links": 85,
     "badLinkText": 0,
     "images": 6,
     "imagesNoAlt": 0,
     "forms": 0,
-    "requests": 75,
-    "transferBytes": 1798567,
-    "domContentLoaded": 1759,
+    "requests": 76,
+    "transferBytes": 1798454,
+    "domContentLoaded": 1523,
     "mobileOverflowPx": 0,
     "consoleErrors": [],
     "failedRequests": []
@@ -84,5 +84,5 @@
     "mobile": 100,
     "overall": 92
   },
-  "durationMs": 5496
+  "durationMs": 4956
 }

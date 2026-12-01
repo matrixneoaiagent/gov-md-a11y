@@ -1,6 +1,6 @@
 {
   "host": "onipm.gov.md",
-  "auditedAt": "2026-11-13T20:39:26.006Z",
+  "auditedAt": "2026-12-01T07:06:38.853Z",
   "url": "https://onipm.gov.md/",
   "finalHost": "onipm.gov.md",
   "status": 200,
@@ -72,8 +72,8 @@
     "imagesNoAlt": 0,
     "forms": 1,
     "requests": 126,
-    "transferBytes": 817308,
-    "domContentLoaded": 2016,
+    "transferBytes": 817317,
+    "domContentLoaded": 1612,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -98,5 +98,5 @@
     "mobile": 100,
     "overall": 76
   },
-  "durationMs": 5741
+  "durationMs": 5099
 }

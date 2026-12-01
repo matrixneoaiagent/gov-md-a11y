@@ -1,6 +1,6 @@
 {
   "host": "test.ast.gov.md",
-  "auditedAt": "2026-11-13T20:42:31.975Z",
+  "auditedAt": "2026-12-01T07:09:41.187Z",
   "url": "https://test.ast.gov.md/",
   "finalHost": "test.ast.gov.md",
   "status": 403,
@@ -26,5 +26,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 45681
+  "durationMs": 45565
 }

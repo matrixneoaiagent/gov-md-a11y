@@ -1,6 +1,6 @@
 {
   "host": "mfa.gov.md",
-  "auditedAt": "2026-11-13T20:39:13.902Z",
+  "auditedAt": "2026-12-01T07:06:28.546Z",
   "url": "https://mfa.gov.md/",
   "finalHost": "mfa.gov.md",
   "status": 200,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Nov 26 12:57:56 2026 GMT"
+    "validTo": "Feb 21 10:37:10 2027 GMT"
   },
   "headers": {
     "content-type": "text/html; charset=utf-8",
@@ -100,21 +100,26 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 1,
-    "nodes": 1044,
-    "links": 351,
+    "nodes": 1047,
+    "links": 350,
     "badLinkText": 0,
     "images": 25,
     "imagesNoAlt": 9,
     "forms": 1,
-    "requests": 65,
-    "transferBytes": 23834975,
-    "domContentLoaded": 2903,
+    "requests": 67,
+    "transferBytes": 23264006,
+    "domContentLoaded": 2287,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
       "Failed to load resource: net::ERR_FAILED",
       "Failed to load resource: net::ERR_FAILED",
-      "Failed to load resource: the server responded with a status of 429 ()"
+      "Failed to load resource: the server responded with a status of 429 ()",
+      "Permissions policy violation: unload is not allowed in this document.",
+      "Permissions policy violation: unload is not allowed in this document.",
+      "Permissions policy violation: unload is not allowed in this document.",
+      "Failed to load resource: the server responded with a status of 404 ()",
+      "ErrorUtils caught an error:\n\nAsync request failed with error 404: Something went wrong. We're working on getting this fixed as soon as we can. You may be able to try again. when requesting /platform/p"
     ],
     "failedRequests": []
   },
@@ -128,5 +133,5 @@
     "mobile": 100,
     "overall": 55
   },
-  "durationMs": 7180
+  "durationMs": 6063
 }
