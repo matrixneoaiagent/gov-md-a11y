@@ -1,6 +1,6 @@
 {
   "host": "ecancelaria.cnas.gov.md",
-  "auditedAt": "2026-12-01T07:05:08.520Z",
+  "auditedAt": "2027-01-01T05:49:38.975Z",
   "url": "https://ecancelaria.cnas.gov.md/",
   "finalHost": "ecancelaria.cnas.gov.md",
   "status": 403,
@@ -26,5 +26,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 2653
+  "durationMs": 2743
 }

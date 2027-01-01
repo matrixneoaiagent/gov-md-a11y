@@ -1,21 +1,21 @@
 {
   "host": "www.harta-ig.agepi.gov.md",
-  "auditedAt": "2026-12-01T07:10:36.627Z",
+  "auditedAt": "2027-01-01T05:57:12.839Z",
   "url": "https://www.harta-ig.agepi.gov.md/",
   "finalHost": "www.harta-ig.agepi.gov.md",
-  "status": 404,
+  "status": null,
   "ok": false,
   "stub": false,
-  "error": "http 404",
+  "error": "probe: UND_ERR_CONNECT_TIMEOUT",
   "tls": {
     "ok": false,
-    "error": "ERR_TLS_CERT_ALTNAME_INVALID"
+    "error": "timeout"
   },
   "headers": {},
-  "redirects": 1,
+  "redirects": 0,
   "axe": null,
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 4263
+  "durationMs": 66080
 }

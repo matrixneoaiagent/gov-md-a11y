@@ -1,6 +1,6 @@
 {
   "host": "fism.gov.md",
-  "auditedAt": "2026-12-01T07:05:11.178Z",
+  "auditedAt": "2027-01-01T05:49:41.724Z",
   "url": "https://fism.gov.md/",
   "finalHost": "fism.gov.md",
   "status": 200,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Jan 21 09:35:50 2027 GMT"
+    "validTo": "Mar 22 09:35:50 2027 GMT"
   },
   "headers": {
     "content-type": "text/html; charset=utf-8",
@@ -98,8 +98,8 @@
     "imagesNoAlt": 0,
     "forms": 1,
     "requests": 77,
-    "transferBytes": 1313063,
-    "domContentLoaded": 923,
+    "transferBytes": 1313116,
+    "domContentLoaded": 1036,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -117,5 +117,5 @@
     "mobile": 100,
     "overall": 67
   },
-  "durationMs": 4901
+  "durationMs": 5127
 }

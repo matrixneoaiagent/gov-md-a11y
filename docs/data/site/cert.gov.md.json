@@ -1,6 +1,6 @@
 {
   "host": "cert.gov.md",
-  "auditedAt": "2026-12-01T07:05:05.812Z",
+  "auditedAt": "2027-01-01T05:48:22.979Z",
   "url": "https://cert.gov.md/",
   "finalHost": "cert.gov.md",
   "status": 200,
@@ -8,11 +8,20 @@
   "stub": false,
   "error": null,
   "tls": {
-    "ok": false,
-    "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
+    "ok": true,
+    "error": null,
+    "validTo": "Apr  9 08:50:04 2027 GMT"
   },
-  "headers": {},
-  "redirects": 1,
+  "headers": {
+    "content-type": "text/html; charset=utf-8",
+    "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+    "content-security-policy": null,
+    "x-content-type-options": null,
+    "x-frame-options": null,
+    "referrer-policy": null,
+    "permissions-policy": null
+  },
+  "redirects": 0,
   "axe": {
     "version": "4.14.0",
     "passes": 3,
@@ -51,22 +60,21 @@
     "forms": 0,
     "requests": 2,
     "transferBytes": 443,
-    "domContentLoaded": 780,
+    "domContentLoaded": 746,
     "mobileOverflowPx": 0,
     "consoleErrors": [],
     "failedRequests": []
   },
   "flags": [
     "no-lang",
-    "no-viewport",
-    "tls-error"
+    "no-viewport"
   ],
   "scores": {
     "a11y": 94,
-    "security": 0,
+    "security": 70,
     "performance": 100,
     "mobile": 100,
-    "overall": 72
+    "overall": 90
   },
-  "durationMs": 4921
+  "durationMs": 4279
 }

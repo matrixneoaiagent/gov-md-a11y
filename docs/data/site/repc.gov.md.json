@@ -1,6 +1,6 @@
 {
   "host": "repc.gov.md",
-  "auditedAt": "2026-12-01T07:05:47.654Z",
+  "auditedAt": "2027-01-01T05:50:11.128Z",
   "url": "https://repc.gov.md/",
   "finalHost": "repc.gov.md",
   "status": 200,
@@ -83,7 +83,7 @@
     "forms": 1,
     "requests": 16,
     "transferBytes": 81058,
-    "domContentLoaded": 565,
+    "domContentLoaded": 560,
     "mobileOverflowPx": 560,
     "consoleErrors": [],
     "failedRequests": []
@@ -100,5 +100,5 @@
     "mobile": 55,
     "overall": 75
   },
-  "durationMs": 3726
+  "durationMs": 3795
 }

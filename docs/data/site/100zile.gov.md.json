@@ -1,6 +1,6 @@
 {
   "host": "100zile.gov.md",
-  "auditedAt": "2026-12-01T07:05:04.839Z",
+  "auditedAt": "2027-01-01T05:47:06.385Z",
   "url": "http://100zile.gov.md/",
   "finalHost": "100zile.gov.md",
   "status": 301,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 47625
+  "durationMs": 47082
 }

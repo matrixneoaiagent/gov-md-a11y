@@ -1,30 +1,21 @@
 {
   "host": "www.ega.gov.md",
-  "auditedAt": "2026-12-01T07:07:12.616Z",
+  "auditedAt": "2027-01-01T05:53:17.833Z",
   "url": "https://www.ega.gov.md/",
   "finalHost": "www.ega.gov.md",
-  "status": 400,
+  "status": null,
   "ok": false,
   "stub": false,
-  "error": "not html (text/plain; charset=utf-8)",
+  "error": "probe: UND_ERR_CONNECT_TIMEOUT",
   "tls": {
-    "ok": true,
-    "error": null,
-    "validTo": "Jan 18 18:33:52 2027 GMT"
+    "ok": false,
+    "error": "timeout"
   },
-  "headers": {
-    "content-type": "text/plain; charset=utf-8",
-    "strict-transport-security": null,
-    "content-security-policy": null,
-    "x-content-type-options": "nosniff",
-    "x-frame-options": null,
-    "referrer-policy": null,
-    "permissions-policy": null
-  },
+  "headers": {},
   "redirects": 0,
   "axe": null,
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 914
+  "durationMs": 66065
 }

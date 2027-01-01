@@ -1,0 +1,69 @@
+{
+  "host": "www.old.gov.md",
+  "auditedAt": "2027-01-01T05:53:00.072Z",
+  "url": "https://old.gov.md/ro",
+  "finalHost": "old.gov.md",
+  "status": 200,
+  "ok": true,
+  "stub": false,
+  "error": null,
+  "tls": {
+    "ok": false,
+    "error": "ERR_TLS_CERT_ALTNAME_INVALID"
+  },
+  "headers": {
+    "content-type": "text/html; charset=utf-8",
+    "strict-transport-security": "max-age=31536000; includeSubDomains; preload;",
+    "content-security-policy": "default-src 'none'; script-src 'nonce-tKkaOncwRCPzSKquaxEHTg=='; style-src 'nonce-tKkaOncwRCPzSKquaxEHTg=='; img-src data:; connect-src 'self'; base-uri 'none'; frame-ancestors 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "permissions-policy": null
+  },
+  "redirects": 2,
+  "axe": {
+    "version": "4.14.0",
+    "passes": 6,
+    "incomplete": 0,
+    "violations": [],
+    "impactCounts": {
+      "critical": 0,
+      "serious": 0,
+      "moderate": 0,
+      "minor": 0
+    }
+  },
+  "meta": {
+    "lang": "en",
+    "title": "One moment, please...",
+    "hasViewport": true,
+    "hasDescription": false,
+    "h1": 0,
+    "nodes": 34,
+    "links": 0,
+    "badLinkText": 0,
+    "images": 0,
+    "imagesNoAlt": 0,
+    "forms": 0,
+    "requests": 2,
+    "transferBytes": 14543,
+    "domContentLoaded": 539,
+    "mobileOverflowPx": 0,
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "failedRequests": []
+  },
+  "flags": [
+    "no-h1",
+    "tls-error"
+  ],
+  "scores": {
+    "a11y": 100,
+    "security": 65,
+    "performance": 100,
+    "mobile": 100,
+    "overall": 91
+  },
+  "durationMs": 4518
+}

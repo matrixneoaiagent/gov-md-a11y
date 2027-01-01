@@ -1,6 +1,6 @@
 {
   "host": "ctif.gov.md",
-  "auditedAt": "2026-12-01T07:06:14.460Z",
+  "auditedAt": "2027-01-01T05:49:29.078Z",
   "url": "https://ctif.gov.md/",
   "finalHost": "ctif.gov.md",
   "status": 200,
@@ -8,14 +8,23 @@
   "stub": false,
   "error": null,
   "tls": {
-    "ok": false,
-    "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
+    "ok": true,
+    "error": null,
+    "validTo": "Mar 31 06:51:36 2027 GMT"
   },
-  "headers": {},
-  "redirects": 1,
+  "headers": {
+    "content-type": "text/html; charset=UTF-8",
+    "strict-transport-security": "max-age=63072000",
+    "content-security-policy": "frame-ancestors 'self';",
+    "x-content-type-options": "nosniff, nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "referrer-policy": "no-referrer-when-downgrade",
+    "permissions-policy": "microphone=(), camera=(), fullscreen=(self)"
+  },
+  "redirects": 0,
   "axe": {
     "version": "4.14.0",
-    "passes": 28,
+    "passes": 29,
     "incomplete": 3,
     "violations": [
       {
@@ -82,15 +91,15 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 2,
-    "nodes": 509,
+    "nodes": 513,
     "links": 46,
     "badLinkText": 0,
     "images": 10,
     "imagesNoAlt": 0,
     "forms": 1,
-    "requests": 109,
-    "transferBytes": 759143,
-    "domContentLoaded": 5488,
+    "requests": 108,
+    "transferBytes": 555747,
+    "domContentLoaded": 6146,
     "mobileOverflowPx": 15,
     "consoleErrors": [
       "Failed to load resource: net::ERR_BLOCKED_BY_RESPONSE.NotSameOrigin",
@@ -110,15 +119,14 @@
   },
   "flags": [
     "many-h1",
-    "mobile-overflow",
-    "tls-error"
+    "mobile-overflow"
   ],
   "scores": {
     "a11y": 52,
-    "security": 0,
+    "security": 100,
     "performance": 95,
     "mobile": 55,
-    "overall": 44
+    "overall": 69
   },
-  "durationMs": 9288
+  "durationMs": 9451
 }

@@ -1,6 +1,6 @@
 {
   "host": "admin.compensatii.gov.md",
-  "auditedAt": "2026-12-01T07:04:43.134Z",
+  "auditedAt": "2027-01-01T05:47:04.120Z",
   "url": "https://admin.compensatii.gov.md/",
   "finalHost": "admin.compensatii.gov.md",
   "status": null,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 66494
+  "durationMs": 66213
 }

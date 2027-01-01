@@ -1,6 +1,6 @@
 {
-  "host": "www.aipa.gov.md",
-  "auditedAt": "2026-12-01T07:06:41.028Z",
+  "host": "aipa.gov.md",
+  "auditedAt": "2027-01-01T05:47:09.151Z",
   "url": "https://aipa.gov.md/",
   "finalHost": "aipa.gov.md",
   "status": 200,
@@ -21,7 +21,7 @@
     "referrer-policy": "strict-origin-when-cross-origin",
     "permissions-policy": "geolocation=(), microphone=(), camera=()"
   },
-  "redirects": 1,
+  "redirects": 0,
   "axe": {
     "version": "4.14.0",
     "passes": 30,
@@ -33,10 +33,10 @@
         "help": "Elements must meet minimum color contrast ratio thresholds",
         "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
         "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
-        "nodes": 23,
+        "nodes": 24,
         "sample": [
           "#menu-item-6276 > a[href$=\"aipa.gov.md/\"]",
-          ".elementor-repeater-item-b0e99ee > .penci-custom-slide > .penci-ctslide-inner.btn-twoline > .penci-ctslider-content.penc",
+          "#menu-item-3370 > a[href$=\"aipa.gov.md/\"] > .pll-switcher-label",
           ".elementor-repeater-item-b0e99ee > .penci-custom-slide > .penci-ctslide-inner.btn-twoline > .penci-ctslider-content.penc"
         ]
       },
@@ -48,9 +48,9 @@
         "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
         "nodes": 18,
         "sample": [
-          "#penci_info_box_22933 > .penci-ibox-inner > .penci-iboxwrap-overlay",
-          "#penci_info_box_22933 > .penci-ibox-inner > .penci-ibox-icon.penci-ibox-icon--icon.penci-icon > .penci-ibox-icon-fa-fix",
-          "#penci_info_box_22933 > .penci-ibox-inner > .penci-ibox-icon.penci-ibox-icon--icon.penci-icon > .penci-ibox-icon-fa"
+          "#penci_info_box_54702 > .penci-ibox-inner > .penci-iboxwrap-overlay",
+          "#penci_info_box_54702 > .penci-ibox-inner > .penci-ibox-icon.penci-ibox-icon--icon.penci-icon > .penci-ibox-icon-fa-fix",
+          "#penci_info_box_54702 > .penci-ibox-inner > .penci-ibox-icon.penci-ibox-icon--icon.penci-icon > .penci-ibox-icon-fa"
         ]
       },
       {
@@ -91,15 +91,15 @@
     "hasViewport": true,
     "hasDescription": true,
     "h1": 0,
-    "nodes": 2068,
+    "nodes": 2083,
     "links": 428,
     "badLinkText": 0,
     "images": 24,
     "imagesNoAlt": 0,
     "forms": 3,
-    "requests": 126,
-    "transferBytes": 3091193,
-    "domContentLoaded": 3596,
+    "requests": 128,
+    "transferBytes": 3099225,
+    "domContentLoaded": 4566,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -114,7 +114,7 @@
       "Failed to load resource: net::ERR_FAILED"
     ],
     "failedRequests": [
-      "https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/styles__ltr.css (net::ERR_FAILED)"
+      "https://www.gstatic.com/recaptcha/releases/HzvUlBBhftrPtgXS-eyBM8Au/styles__ltr.css (net::ERR_FAILED)"
     ]
   },
   "flags": [
@@ -127,5 +127,5 @@
     "mobile": 100,
     "overall": 65
   },
-  "durationMs": 11424
+  "durationMs": 12448
 }

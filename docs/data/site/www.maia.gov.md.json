@@ -1,6 +1,6 @@
 {
   "host": "www.maia.gov.md",
-  "auditedAt": "2026-12-01T07:09:56.947Z",
+  "auditedAt": "2027-01-01T06:01:37.002Z",
   "url": "https://www.maia.gov.md/",
   "finalHost": "www.maia.gov.md",
   "status": 200,
@@ -123,15 +123,15 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 1,
-    "nodes": 1238,
+    "nodes": 1262,
     "links": 277,
     "badLinkText": 0,
     "images": 56,
     "imagesNoAlt": 0,
     "forms": 2,
-    "requests": 187,
-    "transferBytes": 1553880,
-    "domContentLoaded": 1176,
+    "requests": 189,
+    "transferBytes": 3509553,
+    "domContentLoaded": 1889,
     "mobileOverflowPx": 830,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -147,7 +147,7 @@
     ],
     "failedRequests": [
       "https://maia.gov.md/sites/default/files/media_entry_images/MLIS_APEL.III_.png (net::ERR_BLOCKED_BY_ORB)",
-      "https://code.jivosite.com/css/2a78eb3/widget.css (net::ERR_FAILED)"
+      "https://code.jivosite.com/css/bcda5e6/widget.css (net::ERR_FAILED)"
     ]
   },
   "flags": [
@@ -156,9 +156,9 @@
   "scores": {
     "a11y": 36,
     "security": 65,
-    "performance": 82,
+    "performance": 74,
     "mobile": 55,
-    "overall": 51
+    "overall": 50
   },
-  "durationMs": 5709
+  "durationMs": 6927
 }

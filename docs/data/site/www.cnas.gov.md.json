@@ -1,0 +1,21 @@
+{
+  "host": "www.cnas.gov.md",
+  "auditedAt": "2027-01-01T05:53:31.993Z",
+  "url": "https://www.cnas.gov.md/",
+  "finalHost": "www.cnas.gov.md",
+  "status": null,
+  "ok": false,
+  "stub": false,
+  "error": "probe: UND_ERR_CONNECT_TIMEOUT",
+  "tls": {
+    "ok": false,
+    "error": "timeout"
+  },
+  "headers": {},
+  "redirects": 0,
+  "axe": null,
+  "meta": null,
+  "flags": [],
+  "scores": null,
+  "durationMs": 66108
+}

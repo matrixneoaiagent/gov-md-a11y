@@ -1,6 +1,6 @@
 {
   "host": "cnpdc.gov.md",
-  "auditedAt": "2026-12-01T07:04:58.729Z",
+  "auditedAt": "2027-01-01T05:49:27.333Z",
   "url": "https://cnpdc.gov.md/",
   "finalHost": "cnpdc.gov.md",
   "status": 200,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Jan 20 10:35:48 2027 GMT"
+    "validTo": "Mar 21 10:35:49 2027 GMT"
   },
   "headers": {
     "content-type": "text/html; charset=utf-8",
@@ -110,9 +110,9 @@
     "images": 28,
     "imagesNoAlt": 3,
     "forms": 2,
-    "requests": 159,
-    "transferBytes": 2068665,
-    "domContentLoaded": 1392,
+    "requests": 158,
+    "transferBytes": 2068676,
+    "domContentLoaded": 2451,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -131,5 +131,5 @@
     "mobile": 100,
     "overall": 57
   },
-  "durationMs": 5368
+  "durationMs": 6799
 }

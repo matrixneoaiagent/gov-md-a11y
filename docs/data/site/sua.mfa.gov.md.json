@@ -1,6 +1,6 @@
 {
   "host": "sua.mfa.gov.md",
-  "auditedAt": "2026-12-01T07:08:57.568Z",
+  "auditedAt": "2027-01-01T05:52:25.599Z",
   "url": "https://sua.mfa.gov.md/",
   "finalHost": "sua.mfa.gov.md",
   "status": 200,
@@ -78,15 +78,15 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 2,
-    "nodes": 655,
+    "nodes": 653,
     "links": 188,
     "badLinkText": 4,
     "images": 16,
     "imagesNoAlt": 1,
     "forms": 1,
     "requests": 129,
-    "transferBytes": 816428,
-    "domContentLoaded": 1454,
+    "transferBytes": 819498,
+    "domContentLoaded": 1140,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Mixed Content: The page at 'https://sua.mfa.gov.md/' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700ital",
@@ -109,5 +109,5 @@
     "mobile": 100,
     "overall": 57
   },
-  "durationMs": 5959
+  "durationMs": 5248
 }

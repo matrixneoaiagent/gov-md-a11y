@@ -1,6 +1,6 @@
 {
   "host": "social.gov.md",
-  "auditedAt": "2026-12-01T07:05:48.610Z",
+  "auditedAt": "2027-01-01T05:52:22.716Z",
   "url": "https://social.gov.md/",
   "finalHost": "social.gov.md",
   "status": 200,
@@ -10,12 +10,12 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Jan 23 08:52:40 2027 GMT"
+    "validTo": "Mar 24 08:52:44 2027 GMT"
   },
   "headers": {
     "content-type": "text/html; charset=UTF-8",
     "strict-transport-security": "max-age=31536000",
-    "content-security-policy": "default-src 'self'; script-src 'self' blob: 'nonce-KGJhaS1xcNr74Y+ZTR0XJGLA' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' blob: data:; connect-src 'self' blob: data:; worker-src 'self' blob:; frame-src 'self' blob: https://www.google.com/maps/embed https://www.google.com/maps; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'",
+    "content-security-policy": "default-src 'self'; script-src 'self' blob: 'nonce-PMiQK1ddBLdUzLrk6wdd6kQT' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' blob: data:; connect-src 'self' blob: data:; worker-src 'self' blob:; frame-src 'self' blob: https://www.google.com/maps/embed https://www.google.com/maps; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'",
     "x-content-type-options": "nosniff",
     "x-frame-options": "SAMEORIGIN",
     "referrer-policy": "strict-origin-when-cross-origin",
@@ -54,15 +54,15 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 1,
-    "nodes": 897,
-    "links": 126,
+    "nodes": 915,
+    "links": 128,
     "badLinkText": 0,
-    "images": 19,
+    "images": 21,
     "imagesNoAlt": 0,
     "forms": 1,
-    "requests": 23,
-    "transferBytes": 1278936,
-    "domContentLoaded": 1636,
+    "requests": 25,
+    "transferBytes": 1418085,
+    "domContentLoaded": 1643,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED"
@@ -77,5 +77,5 @@
     "mobile": 100,
     "overall": 93
   },
-  "durationMs": 5932
+  "durationMs": 5686
 }

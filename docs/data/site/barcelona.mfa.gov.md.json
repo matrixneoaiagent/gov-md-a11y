@@ -1,6 +1,6 @@
 {
   "host": "barcelona.mfa.gov.md",
-  "auditedAt": "2026-12-01T07:04:59.342Z",
+  "auditedAt": "2027-01-01T05:48:31.636Z",
   "url": "https://barcelona.mfa.gov.md/",
   "finalHost": "barcelona.mfa.gov.md",
   "status": 200,
@@ -56,15 +56,15 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 1,
-    "nodes": 588,
+    "nodes": 584,
     "links": 160,
     "badLinkText": 7,
     "images": 17,
     "imagesNoAlt": 0,
     "forms": 1,
     "requests": 128,
-    "transferBytes": 561224,
-    "domContentLoaded": 1739,
+    "transferBytes": 583546,
+    "domContentLoaded": 1872,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Mixed Content: The page at 'https://barcelona.mfa.gov.md/' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,7",
@@ -86,5 +86,5 @@
     "mobile": 100,
     "overall": 62
   },
-  "durationMs": 6709
+  "durationMs": 7499
 }

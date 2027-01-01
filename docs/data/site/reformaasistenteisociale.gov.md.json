@@ -1,6 +1,6 @@
 {
   "host": "reformaasistenteisociale.gov.md",
-  "auditedAt": "2026-12-01T07:09:29.412Z",
+  "auditedAt": "2027-01-01T05:56:31.515Z",
   "url": "https://restart.gov.md/",
   "finalHost": "restart.gov.md",
   "status": 200,
@@ -110,15 +110,15 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 0,
-    "nodes": 327,
+    "nodes": 326,
     "links": 33,
     "badLinkText": 0,
     "images": 19,
     "imagesNoAlt": 0,
     "forms": 1,
-    "requests": 44,
-    "transferBytes": 3548733,
-    "domContentLoaded": 2517,
+    "requests": 43,
+    "transferBytes": 3545527,
+    "domContentLoaded": 1772,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -144,5 +144,5 @@
     "mobile": 100,
     "overall": 65
   },
-  "durationMs": 6869
+  "durationMs": 5683
 }

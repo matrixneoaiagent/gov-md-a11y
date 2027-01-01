@@ -1,6 +1,6 @@
 {
   "host": "www.etender.gov.md",
-  "auditedAt": "2026-12-01T07:09:10.505Z",
+  "auditedAt": "2027-01-01T06:00:50.455Z",
   "url": "http://www.etender.gov.md/",
   "finalHost": "www.etender.gov.md",
   "status": 301,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 46441
+  "durationMs": 46547
 }

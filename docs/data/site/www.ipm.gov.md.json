@@ -1,6 +1,6 @@
 {
   "host": "www.ipm.gov.md",
-  "auditedAt": "2026-12-01T07:07:14.308Z",
+  "auditedAt": "2027-01-01T05:54:45.037Z",
   "url": "https://www.ipm.gov.md/",
   "finalHost": "www.ipm.gov.md",
   "status": 200,
@@ -76,15 +76,15 @@
     "hasViewport": true,
     "hasDescription": true,
     "h1": 0,
-    "nodes": 988,
-    "links": 256,
+    "nodes": 995,
+    "links": 259,
     "badLinkText": 0,
     "images": 39,
     "imagesNoAlt": 0,
     "forms": 1,
     "requests": 50,
-    "transferBytes": 2327326,
-    "domContentLoaded": 1271,
+    "transferBytes": 2292931,
+    "domContentLoaded": 1466,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -107,5 +107,5 @@
     "mobile": 100,
     "overall": 75
   },
-  "durationMs": 5191
+  "durationMs": 5152
 }

@@ -1,6 +1,6 @@
 {
   "host": "ance.gov.md",
-  "auditedAt": "2026-12-01T07:04:49.964Z",
+  "auditedAt": "2027-01-01T05:47:13.747Z",
   "url": "https://ance.gov.md/",
   "finalHost": "ance.gov.md",
   "status": 200,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Jan 23 06:53:01 2027 GMT"
+    "validTo": "Mar 24 06:53:14 2027 GMT"
   },
   "headers": {
     "content-type": "text/html; charset=utf-8",
@@ -33,7 +33,7 @@
         "help": "Links must have discernible text",
         "description": "Ensure links have discernible text",
         "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
-        "nodes": 9,
+        "nodes": 10,
         "sample": [
           ".views-field-field-cover-image > .field-content > a[href=\"/node/2074\"]",
           ".views-row-2.views-row-even.views-row > .views-field-field-cover-image > .field-content > a",
@@ -76,18 +76,17 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 1,
-    "nodes": 529,
-    "links": 125,
+    "nodes": 533,
+    "links": 126,
     "badLinkText": 9,
-    "images": 14,
+    "images": 15,
     "imagesNoAlt": 0,
     "forms": 1,
-    "requests": 44,
-    "transferBytes": 401548,
-    "domContentLoaded": 1502,
+    "requests": 45,
+    "transferBytes": 422723,
+    "domContentLoaded": 1028,
     "mobileOverflowPx": 0,
     "consoleErrors": [
-      "Failed to load resource: net::ERR_FAILED",
       "Failed to load resource: net::ERR_FAILED",
       "Failed to load resource: net::ERR_FAILED",
       "Failed to load resource: net::ERR_FAILED",
@@ -111,5 +110,5 @@
     "mobile": 100,
     "overall": 77
   },
-  "durationMs": 5411
+  "durationMs": 4415
 }

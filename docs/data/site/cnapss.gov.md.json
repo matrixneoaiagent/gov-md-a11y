@@ -1,6 +1,6 @@
 {
   "host": "cnapss.gov.md",
-  "auditedAt": "2026-12-01T07:05:50.304Z",
+  "auditedAt": "2027-01-01T05:49:28.496Z",
   "url": "https://cnapss.gov.md/",
   "finalHost": "cnapss.gov.md",
   "status": 200,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Jan 23 12:35:41 2027 GMT"
+    "validTo": "Mar 24 15:35:41 2027 GMT"
   },
   "headers": {
     "content-type": "text/html",
@@ -87,7 +87,7 @@
     "forms": 0,
     "requests": 62,
     "transferBytes": 2543922,
-    "domContentLoaded": 1739,
+    "domContentLoaded": 2289,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
@@ -113,5 +113,5 @@
     "mobile": 100,
     "overall": 70
   },
-  "durationMs": 5366
+  "durationMs": 6905
 }

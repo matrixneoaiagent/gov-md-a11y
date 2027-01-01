@@ -1,6 +1,6 @@
 {
   "host": "essc-testpay.gov.md",
-  "auditedAt": "2026-12-01T07:05:18.355Z",
+  "auditedAt": "2027-01-01T05:48:59.735Z",
   "url": "https://essc-testpay.gov.md/",
   "finalHost": "essc-testpay.gov.md",
   "status": null,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 66091
+  "durationMs": 66068
 }

@@ -1,6 +1,6 @@
 {
   "host": "api.cnddcm.gov.md",
-  "auditedAt": "2026-12-01T07:04:55.704Z",
+  "auditedAt": "2027-01-01T05:48:12.698Z",
   "url": "https://api.cnddcm.gov.md/",
   "finalHost": "api.cnddcm.gov.md",
   "status": 404,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Jan  2 09:09:16 2027 GMT"
+    "validTo": "Jun 28 12:07:23 2027 GMT"
   },
   "headers": {
     "content-type": "text/html",
@@ -26,5 +26,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 786
+  "durationMs": 1131
 }

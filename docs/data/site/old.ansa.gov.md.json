@@ -1,6 +1,6 @@
 {
   "host": "old.ansa.gov.md",
-  "auditedAt": "2026-12-01T07:15:02.614Z",
+  "auditedAt": "2027-01-01T05:48:48.569Z",
   "url": "https://old.ansa.gov.md/",
   "finalHost": "old.ansa.gov.md",
   "status": null,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 66070
+  "durationMs": 66085
 }

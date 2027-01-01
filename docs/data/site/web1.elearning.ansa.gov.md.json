@@ -1,6 +1,6 @@
 {
   "host": "web1.elearning.ansa.gov.md",
-  "auditedAt": "2026-12-01T07:07:55.229Z",
+  "auditedAt": "2027-01-01T05:51:29.497Z",
   "url": "https://web1.elearning.ansa.gov.md/",
   "finalHost": "web1.elearning.ansa.gov.md",
   "status": 200,
@@ -75,7 +75,7 @@
     "forms": 0,
     "requests": 41,
     "transferBytes": 896120,
-    "domContentLoaded": 2900,
+    "domContentLoaded": 2589,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -101,5 +101,5 @@
     "mobile": 100,
     "overall": 59
   },
-  "durationMs": 6687
+  "durationMs": 6139
 }

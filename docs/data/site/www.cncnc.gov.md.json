@@ -1,6 +1,6 @@
 {
   "host": "www.cncnc.gov.md",
-  "auditedAt": "2026-12-01T07:09:24.380Z",
+  "auditedAt": "2027-01-01T05:56:57.978Z",
   "url": "https://cncnc.gov.md/",
   "finalHost": "www.cncnc.gov.md",
   "status": 200,
@@ -26,9 +26,9 @@
         "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
         "nodes": 11,
         "sample": [
-          ".post-3827.category-evenimente.entry-card > .card-content > .entry-meta[data-id=\"j0qilM\"][data-type=\"simple:slash\"] > .m",
-          ".post-3809.category-evenimente.entry-card > .card-content > .entry-meta[data-id=\"j0qilM\"][data-type=\"simple:slash\"] > .m",
-          ".post-3809.category-evenimente.entry-card > .card-content > .entry-meta[data-id=\"j0qilM\"][data-type=\"simple:slash\"] > .m"
+          ".post-3888.entry-card.category-evenimente > .card-content > .entry-meta[data-id=\"j0qilM\"][data-type=\"simple:slash\"] > .m",
+          ".post-3884.entry-card.category-evenimente > .card-content > .entry-meta[data-id=\"j0qilM\"][data-type=\"simple:slash\"] > .m",
+          ".post-3879.entry-card.category-evenimente > .card-content > .entry-meta[data-id=\"j0qilM\"][data-type=\"simple:slash\"] > .m"
         ]
       },
       {
@@ -40,8 +40,8 @@
         "nodes": 3,
         "sample": [
           ".ct-trending-block-item:nth-child(2) > .ct-trending-block-item-content > .entry-meta > .meta-categories[data-type=\"simpl",
-          ".ct-trending-block-item:nth-child(3) > .ct-trending-block-item-content > .entry-meta > .meta-categories[data-type=\"simpl",
-          ".ct-trending-block-item:nth-child(4) > .ct-trending-block-item-content > .entry-meta > .meta-categories[data-type=\"simpl"
+          ".ct-trending-block-item:nth-child(4) > .ct-trending-block-item-content > .entry-meta > .meta-categories[data-type=\"simpl",
+          ".ct-trending-block-item:nth-child(5) > .ct-trending-block-item-content > .entry-meta > .meta-categories[data-type=\"simpl"
         ]
       },
       {
@@ -69,15 +69,15 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 0,
-    "nodes": 785,
-    "links": 129,
+    "nodes": 788,
+    "links": 130,
     "badLinkText": 0,
     "images": 25,
     "imagesNoAlt": 0,
     "forms": 1,
-    "requests": 75,
-    "transferBytes": 1218227,
-    "domContentLoaded": 3181,
+    "requests": 76,
+    "transferBytes": 3819783,
+    "domContentLoaded": 3171,
     "mobileOverflowPx": 0,
     "consoleErrors": [],
     "failedRequests": []
@@ -89,9 +89,9 @@
   "scores": {
     "a11y": 62,
     "security": 0,
-    "performance": 100,
+    "performance": 90,
     "mobile": 100,
-    "overall": 56
+    "overall": 55
   },
-  "durationMs": 7715
+  "durationMs": 7873
 }

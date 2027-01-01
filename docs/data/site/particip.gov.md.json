@@ -1,6 +1,6 @@
 {
   "host": "particip.gov.md",
-  "auditedAt": "2026-12-01T07:05:39.746Z",
+  "auditedAt": "2027-01-01T05:51:44.730Z",
   "url": "https://particip.gov.md/ro",
   "finalHost": "particip.gov.md",
   "status": 200,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Dec 20 05:07:49 2026 GMT"
+    "validTo": "Jun  4 05:07:49 2027 GMT"
   },
   "headers": {
     "content-type": "text/html; charset=UTF-8",
@@ -73,9 +73,9 @@
     "images": 59,
     "imagesNoAlt": 0,
     "forms": 0,
-    "requests": 79,
-    "transferBytes": 4890017,
-    "domContentLoaded": 2434,
+    "requests": 78,
+    "transferBytes": 4887779,
+    "domContentLoaded": 2562,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -101,5 +101,5 @@
     "mobile": 100,
     "overall": 69
   },
-  "durationMs": 7572
+  "durationMs": 7520
 }

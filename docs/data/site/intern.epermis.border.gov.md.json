@@ -1,6 +1,6 @@
 {
   "host": "intern.epermis.border.gov.md",
-  "auditedAt": "2026-12-01T07:07:35.945Z",
+  "auditedAt": "2027-01-01T05:50:51.561Z",
   "url": "https://intern.epermis.border.gov.md/",
   "finalHost": "intern.epermis.border.gov.md",
   "status": 403,
@@ -8,9 +8,8 @@
   "stub": false,
   "error": "http 403",
   "tls": {
-    "ok": true,
-    "error": null,
-    "validTo": "Dec 26 20:56:05 2026 GMT"
+    "ok": false,
+    "error": "DEPTH_ZERO_SELF_SIGNED_CERT"
   },
   "headers": {
     "content-type": "text/html; charset=iso-8859-1",
@@ -26,5 +25,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 2562
+  "durationMs": 3529
 }

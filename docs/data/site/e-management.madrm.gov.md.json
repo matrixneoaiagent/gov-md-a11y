@@ -1,6 +1,6 @@
 {
   "host": "e-management.madrm.gov.md",
-  "auditedAt": "2026-12-01T07:06:01.292Z",
+  "auditedAt": "2027-01-01T05:49:41.596Z",
   "url": "https://e-management.madrm.gov.md/",
   "finalHost": "e-management.madrm.gov.md",
   "status": null,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 66131
+  "durationMs": 66125
 }

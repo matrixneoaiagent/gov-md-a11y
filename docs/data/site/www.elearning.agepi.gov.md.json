@@ -1,21 +1,21 @@
 {
   "host": "www.elearning.agepi.gov.md",
-  "auditedAt": "2026-12-01T07:08:24.847Z",
+  "auditedAt": "2027-01-01T05:55:52.652Z",
   "url": "https://www.elearning.agepi.gov.md/",
   "finalHost": "www.elearning.agepi.gov.md",
-  "status": null,
+  "status": 404,
   "ok": false,
   "stub": false,
-  "error": "probe: ECONNREFUSED",
+  "error": "http 404",
   "tls": {
     "ok": false,
-    "error": "ECONNREFUSED"
+    "error": "ERR_TLS_CERT_ALTNAME_INVALID"
   },
   "headers": {},
-  "redirects": 0,
+  "redirects": 1,
   "axe": null,
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 605
+  "durationMs": 3927
 }

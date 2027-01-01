@@ -1,70 +1,21 @@
 {
   "host": "old.border.gov.md",
-  "auditedAt": "2026-12-01T07:05:37.309Z",
+  "auditedAt": "2027-01-01T05:49:20.729Z",
   "url": "https://old.border.gov.md/",
   "finalHost": "old.border.gov.md",
-  "status": 200,
-  "ok": true,
-  "stub": true,
-  "error": null,
+  "status": null,
+  "ok": false,
+  "stub": false,
+  "error": "probe: UND_ERR_CONNECT_TIMEOUT",
   "tls": {
     "ok": false,
-    "error": "CERT_HAS_EXPIRED"
+    "error": "timeout"
   },
-  "headers": {
-    "content-type": "text/html",
-    "strict-transport-security": null,
-    "content-security-policy": null,
-    "x-content-type-options": null,
-    "x-frame-options": null,
-    "referrer-policy": null,
-    "permissions-policy": null
-  },
+  "headers": {},
   "redirects": 0,
-  "axe": {
-    "version": "4.14.0",
-    "passes": 15,
-    "incomplete": 2,
-    "violations": [],
-    "impactCounts": {
-      "critical": 0,
-      "serious": 0,
-      "moderate": 0,
-      "minor": 0
-    }
-  },
-  "meta": {
-    "lang": "en",
-    "title": "Web Server's Default Page",
-    "hasViewport": true,
-    "hasDescription": false,
-    "h1": 1,
-    "nodes": 90,
-    "links": 15,
-    "badLinkText": 0,
-    "images": 2,
-    "imagesNoAlt": 0,
-    "forms": 0,
-    "requests": 11,
-    "transferBytes": 968,
-    "domContentLoaded": 766,
-    "mobileOverflowPx": 0,
-    "consoleErrors": [
-      "Failed to load resource: net::ERR_FAILED",
-      "Failed to load resource: net::ERR_FAILED"
-    ],
-    "failedRequests": []
-  },
-  "flags": [
-    "stub",
-    "tls-error"
-  ],
-  "scores": {
-    "a11y": 100,
-    "security": 0,
-    "performance": 100,
-    "mobile": 100,
-    "overall": 75
-  },
-  "durationMs": 4250
+  "axe": null,
+  "meta": null,
+  "flags": [],
+  "scores": null,
+  "durationMs": 66120
 }

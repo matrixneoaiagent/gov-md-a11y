@@ -1,6 +1,6 @@
 {
   "host": "admin.particip.gov.md",
-  "auditedAt": "2026-12-01T07:04:43.995Z",
+  "auditedAt": "2027-01-01T05:47:31.649Z",
   "url": "https://admin-particip.gov.md/login",
   "finalHost": "admin-particip.gov.md",
   "status": 200,
@@ -104,8 +104,8 @@
     "imagesNoAlt": 1,
     "forms": 1,
     "requests": 11,
-    "transferBytes": 312978,
-    "domContentLoaded": 1912,
+    "transferBytes": 312940,
+    "domContentLoaded": 2280,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -124,5 +124,5 @@
     "mobile": 100,
     "overall": 70
   },
-  "durationMs": 9914
+  "durationMs": 9267
 }

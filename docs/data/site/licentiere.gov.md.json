@@ -1,6 +1,6 @@
 {
   "host": "licentiere.gov.md",
-  "auditedAt": "2026-12-01T07:05:24.756Z",
+  "auditedAt": "2027-01-01T05:49:46.928Z",
   "url": "https://licentiere.gov.md/",
   "finalHost": "licentiere.gov.md",
   "status": 200,
@@ -45,9 +45,9 @@
     "images": 2,
     "imagesNoAlt": 0,
     "forms": 0,
-    "requests": 11,
+    "requests": 10,
     "transferBytes": 968,
-    "domContentLoaded": 884,
+    "domContentLoaded": 825,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -66,5 +66,5 @@
     "mobile": 100,
     "overall": 75
   },
-  "durationMs": 4337
+  "durationMs": 4183
 }

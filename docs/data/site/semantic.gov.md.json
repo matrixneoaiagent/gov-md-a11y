@@ -1,0 +1,22 @@
+{
+  "host": "semantic.gov.md",
+  "auditedAt": "2027-01-01T05:51:16.432Z",
+  "url": "https://semantic.gov.md/",
+  "finalHost": "semantic.gov.md",
+  "status": 301,
+  "ok": false,
+  "stub": false,
+  "error": "TimeoutError: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://semantic.gov.md/\", waiting until \"domcontentloaded\"\n",
+  "tls": {
+    "ok": true,
+    "error": null,
+    "validTo": "Jun  4 05:07:49 2027 GMT"
+  },
+  "headers": {},
+  "redirects": 3,
+  "axe": null,
+  "meta": null,
+  "flags": [],
+  "scores": null,
+  "durationMs": 67775
+}

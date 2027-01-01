@@ -1,6 +1,6 @@
 {
   "host": "www.evisa.gov.md",
-  "auditedAt": "2026-12-01T07:09:22.285Z",
+  "auditedAt": "2027-01-01T05:53:47.910Z",
   "url": "https://www.evisa.gov.md/",
   "finalHost": "www.evisa.gov.md",
   "status": 200,
@@ -84,7 +84,7 @@
     "forms": 1,
     "requests": 23,
     "transferBytes": 170890,
-    "domContentLoaded": 1938,
+    "domContentLoaded": 1342,
     "mobileOverflowPx": 570,
     "consoleErrors": [
       "Unrecognized Content-Security-Policy directive 'SELF'."
@@ -102,5 +102,5 @@
     "mobile": 55,
     "overall": 76
   },
-  "durationMs": 5348
+  "durationMs": 4482
 }

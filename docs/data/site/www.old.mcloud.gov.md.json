@@ -1,69 +1,21 @@
 {
   "host": "www.old.mcloud.gov.md",
-  "auditedAt": "2026-12-01T07:10:35.286Z",
+  "auditedAt": "2027-01-01T05:55:56.691Z",
   "url": "https://www.old.mcloud.gov.md/",
   "finalHost": "www.old.mcloud.gov.md",
-  "status": 200,
-  "ok": true,
+  "status": null,
+  "ok": false,
   "stub": false,
-  "error": null,
+  "error": "probe: UND_ERR_CONNECT_TIMEOUT",
   "tls": {
-    "ok": true,
-    "error": null,
-    "validTo": "Jan 23 09:49:47 2027 GMT"
+    "ok": false,
+    "error": "timeout"
   },
-  "headers": {
-    "content-type": "text/html",
-    "strict-transport-security": null,
-    "content-security-policy": "script-src 'nonce-50B8s++kHLFCjkea4jk5Dw=='; style-src 'nonce-50B8s++kHLFCjkea4jk5Dw=='; frame-ancestors 'self'",
-    "x-content-type-options": "nosniff",
-    "x-frame-options": "SAMEORIGIN",
-    "referrer-policy": "strict-origin-when-cross-origin",
-    "permissions-policy": null
-  },
+  "headers": {},
   "redirects": 0,
-  "axe": {
-    "version": "4.14.0",
-    "passes": 6,
-    "incomplete": 0,
-    "violations": [],
-    "impactCounts": {
-      "critical": 0,
-      "serious": 0,
-      "moderate": 0,
-      "minor": 0
-    }
-  },
-  "meta": {
-    "lang": "en",
-    "title": "Un moment, vă rog…",
-    "hasViewport": true,
-    "hasDescription": false,
-    "h1": 0,
-    "nodes": 34,
-    "links": 0,
-    "badLinkText": 0,
-    "images": 0,
-    "imagesNoAlt": 0,
-    "forms": 0,
-    "requests": 2,
-    "transferBytes": 12854,
-    "domContentLoaded": 563,
-    "mobileOverflowPx": 0,
-    "consoleErrors": [
-      "Failed to load resource: the server responded with a status of 404 ()"
-    ],
-    "failedRequests": []
-  },
-  "flags": [
-    "no-h1"
-  ],
-  "scores": {
-    "a11y": 100,
-    "security": 85,
-    "performance": 100,
-    "mobile": 100,
-    "overall": 96
-  },
-  "durationMs": 3678
+  "axe": null,
+  "meta": null,
+  "flags": [],
+  "scores": null,
+  "durationMs": 66081
 }

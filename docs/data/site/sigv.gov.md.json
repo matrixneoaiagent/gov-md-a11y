@@ -1,6 +1,6 @@
 {
   "host": "sigv.gov.md",
-  "auditedAt": "2026-12-01T07:07:07.406Z",
+  "auditedAt": "2027-01-01T05:52:53.350Z",
   "url": "https://sigv.gov.md/",
   "finalHost": "sigv.gov.md",
   "status": 403,
@@ -26,5 +26,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 2975
+  "durationMs": 3119
 }

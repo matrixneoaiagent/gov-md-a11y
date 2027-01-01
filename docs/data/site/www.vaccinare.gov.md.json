@@ -1,6 +1,6 @@
 {
   "host": "www.vaccinare.gov.md",
-  "auditedAt": "2026-12-01T07:09:38.782Z",
+  "auditedAt": "2027-01-01T05:55:58.018Z",
   "url": "https://www.vaccinare.gov.md/",
   "finalHost": "www.vaccinare.gov.md",
   "status": 200,
@@ -73,7 +73,7 @@
     "forms": 0,
     "requests": 51,
     "transferBytes": 6319645,
-    "domContentLoaded": 1953,
+    "domContentLoaded": 1608,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -89,5 +89,5 @@
     "mobile": 100,
     "overall": 74
   },
-  "durationMs": 5843
+  "durationMs": 5765
 }

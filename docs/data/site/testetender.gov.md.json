@@ -1,6 +1,6 @@
 {
   "host": "testetender.gov.md",
-  "auditedAt": "2026-12-01T07:05:54.542Z",
+  "auditedAt": "2027-01-01T05:52:28.406Z",
   "url": "http://testetender.gov.md/",
   "finalHost": "testetender.gov.md",
   "status": 301,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 46486
+  "durationMs": 46798
 }

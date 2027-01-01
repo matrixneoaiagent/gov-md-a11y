@@ -1,6 +1,6 @@
 {
   "host": "isc.gov.md",
-  "auditedAt": "2026-12-01T07:05:26.814Z",
+  "auditedAt": "2027-01-01T05:48:50.168Z",
   "url": "https://ast.gov.md/index.php?l=ro",
   "finalHost": "isc.gov.md",
   "status": 200,
@@ -69,8 +69,8 @@
     "images": 0,
     "imagesNoAlt": 0,
     "forms": 0,
-    "requests": 46,
-    "transferBytes": 578170,
+    "requests": 45,
+    "transferBytes": 518840,
     "domContentLoaded": 0,
     "mobileOverflowPx": 0,
     "consoleErrors": [
@@ -96,5 +96,5 @@
     "mobile": 100,
     "overall": 86
   },
-  "durationMs": 3560
+  "durationMs": 3515
 }

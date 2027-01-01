@@ -1,6 +1,6 @@
 {
   "host": "demo.transplant.gov.md",
-  "auditedAt": "2026-12-01T07:06:05.569Z",
+  "auditedAt": "2027-01-01T05:48:24.019Z",
   "url": "https://demo.transplant.gov.md/",
   "finalHost": "demo.transplant.gov.md",
   "status": null,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 66114
+  "durationMs": 66070
 }

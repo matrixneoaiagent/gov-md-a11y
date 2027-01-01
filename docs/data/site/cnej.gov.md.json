@@ -1,6 +1,6 @@
 {
   "host": "cnej.gov.md",
-  "auditedAt": "2026-12-01T07:05:03.839Z",
+  "auditedAt": "2027-01-01T05:49:19.953Z",
   "url": "https://cnej.gov.md/",
   "finalHost": "cnej.gov.md",
   "status": 200,
@@ -24,7 +24,7 @@
   "redirects": 0,
   "axe": {
     "version": "4.14.0",
-    "passes": 24,
+    "passes": 17,
     "incomplete": 1,
     "violations": [
       {
@@ -78,15 +78,15 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 1,
-    "nodes": 723,
-    "links": 134,
+    "nodes": 702,
+    "links": 136,
     "badLinkText": 0,
-    "images": 28,
+    "images": 25,
     "imagesNoAlt": 0,
     "forms": 1,
-    "requests": 151,
-    "transferBytes": 2215367,
-    "domContentLoaded": 1580,
+    "requests": 142,
+    "transferBytes": 1593856,
+    "domContentLoaded": 1652,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -106,9 +106,9 @@
   "scores": {
     "a11y": 55,
     "security": 60,
-    "performance": 87,
+    "performance": 90,
     "mobile": 100,
-    "overall": 66
+    "overall": 67
   },
-  "durationMs": 5573
+  "durationMs": 5882
 }

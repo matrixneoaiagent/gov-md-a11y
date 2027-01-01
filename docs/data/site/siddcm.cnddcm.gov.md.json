@@ -1,6 +1,6 @@
 {
   "host": "siddcm.cnddcm.gov.md",
-  "auditedAt": "2026-12-01T07:09:36.282Z",
+  "auditedAt": "2027-01-01T05:56:37.204Z",
   "url": "https://siddcm.cnddcm.gov.md/",
   "finalHost": "siddcm.cnddcm.gov.md",
   "status": 200,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Jan  2 09:09:16 2027 GMT"
+    "validTo": "Jun 28 12:07:23 2027 GMT"
   },
   "headers": {
     "content-type": "text/html;charset=utf-8",
@@ -35,9 +35,9 @@
         "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright",
         "nodes": 5,
         "sample": [
-          ".d-flex.align-center.v-container > .v-responsive.v-img.v-img--booting > .fade-transition-enter-from.fade-transition-ente",
-          ".d-flex.align-center.v-container > .v-responsive.v-img.v-img--booting > .fade-transition-leave-from.fade-transition-leav",
-          ".router-link-active > .v-responsive.v-img.v-img--booting > .fade-transition-enter-from.fade-transition-enter-active.fade"
+          ".d-flex.align-center.v-container > .v-responsive.v-img > .fade-transition-enter-active.fade-transition-enter-to",
+          ".d-flex.align-center.v-container > .v-responsive.v-img > .fade-transition-leave-active.fade-transition-leave-to.v-img__i",
+          ".v-responsive.v-img[data-v-2eeffab8=\"\"] > .fade-transition-enter-active.fade-transition-enter-to"
         ]
       },
       {
@@ -95,7 +95,7 @@
     "forms": 0,
     "requests": 154,
     "transferBytes": 1093127,
-    "domContentLoaded": 1421,
+    "domContentLoaded": 1445,
     "mobileOverflowPx": 12,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -121,5 +121,5 @@
     "mobile": 55,
     "overall": 66
   },
-  "durationMs": 4902
+  "durationMs": 4693
 }

@@ -1,6 +1,6 @@
 {
   "host": "bac.gov.md",
-  "auditedAt": "2026-12-01T07:04:58.957Z",
+  "auditedAt": "2027-01-01T05:48:46.010Z",
   "url": "https://bac.gov.md/",
   "finalHost": "bac.gov.md",
   "status": 404,
@@ -9,7 +9,7 @@
   "error": "http 404",
   "tls": {
     "ok": false,
-    "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
+    "error": "CERT_HAS_EXPIRED"
   },
   "headers": {},
   "redirects": 1,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 3096
+  "durationMs": 3134
 }

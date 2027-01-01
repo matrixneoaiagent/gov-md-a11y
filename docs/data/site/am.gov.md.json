@@ -1,6 +1,6 @@
 {
   "host": "am.gov.md",
-  "auditedAt": "2026-12-01T07:04:47.586Z",
+  "auditedAt": "2027-01-01T05:47:10.304Z",
   "url": "https://am.gov.md/ro",
   "finalHost": "am.gov.md",
   "status": 200,
@@ -25,7 +25,7 @@
   "axe": {
     "version": "4.14.0",
     "passes": 28,
-    "incomplete": 1,
+    "incomplete": 2,
     "violations": [
       {
         "id": "color-contrast",
@@ -33,28 +33,17 @@
         "help": "Elements must meet minimum color contrast ratio thresholds",
         "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
         "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
-        "nodes": 25,
+        "nodes": 20,
         "sample": [
           ".nav-link-search",
-          ".pb-2.pt-2.post-meta > .post-date:nth-child(1) > span > time[datetime=\"2026-11-13T13:18:07+02:00\"]",
-          "div[aria-label=\"1 / 5\"] > .swiper-slide-inner > .swiper-slide-body-content > .card-footer > .pb-2.pt-2.post-meta > .post"
-        ]
-      },
-      {
-        "id": "link-in-text-block",
-        "impact": "serious",
-        "help": "Links must be distinguishable without relying on color",
-        "description": "Ensure links are distinguished from surrounding text in a way that does not rely on color",
-        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=playwright",
-        "nodes": 1,
-        "sample": [
-          "div[aria-label=\"1 / 5\"] > .swiper-slide-inner > .swiper-slide-body-content > .swiper-slide-body-content-body > .views-mo"
+          ".pb-2.pt-2.post-meta > .post-date:nth-child(1) > span > time[datetime=\"2026-12-31T16:17:08+02:00\"]",
+          ".card > .card-footer > .post-meta.mb-0.d-flex > .post-date:nth-child(1) > span > time[datetime=\"2026-12-31T16:17:08+02:0"
         ]
       }
     ],
     "impactCounts": {
       "critical": 0,
-      "serious": 2,
+      "serious": 1,
       "moderate": 0,
       "minor": 0
     }
@@ -64,16 +53,16 @@
     "title": "Agenția de Mediu",
     "hasViewport": true,
     "hasDescription": false,
-    "h1": 0,
-    "nodes": 1230,
-    "links": 267,
+    "h1": 1,
+    "nodes": 1144,
+    "links": 253,
     "badLinkText": 0,
-    "images": 38,
+    "images": 35,
     "imagesNoAlt": 0,
     "forms": 1,
-    "requests": 61,
-    "transferBytes": 2272774,
-    "domContentLoaded": 2860,
+    "requests": 52,
+    "transferBytes": 2212328,
+    "domContentLoaded": 2799,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -88,15 +77,13 @@
     ],
     "failedRequests": []
   },
-  "flags": [
-    "no-h1"
-  ],
+  "flags": [],
   "scores": {
-    "a11y": 67,
+    "a11y": 73,
     "security": 70,
     "performance": 99,
     "mobile": 100,
-    "overall": 76
+    "overall": 79
   },
-  "durationMs": 10279
+  "durationMs": 9674
 }

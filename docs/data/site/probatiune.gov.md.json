@@ -1,6 +1,6 @@
 {
   "host": "probatiune.gov.md",
-  "auditedAt": "2026-12-01T07:05:44.536Z",
+  "auditedAt": "2027-01-01T05:51:10.355Z",
   "url": "https://probatiune.gov.md/",
   "finalHost": "probatiune.gov.md",
   "status": 200,
@@ -24,7 +24,7 @@
   "redirects": 0,
   "axe": {
     "version": "4.14.0",
-    "passes": 28,
+    "passes": 29,
     "incomplete": 1,
     "violations": [
       {
@@ -109,8 +109,8 @@
     "imagesNoAlt": 0,
     "forms": 2,
     "requests": 70,
-    "transferBytes": 14349070,
-    "domContentLoaded": 1375,
+    "transferBytes": 14358671,
+    "domContentLoaded": 1415,
     "mobileOverflowPx": 7,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -135,5 +135,5 @@
     "mobile": 100,
     "overall": 55
   },
-  "durationMs": 5692
+  "durationMs": 6077
 }

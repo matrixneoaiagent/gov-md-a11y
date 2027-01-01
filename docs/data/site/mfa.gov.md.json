@@ -1,6 +1,6 @@
 {
   "host": "mfa.gov.md",
-  "auditedAt": "2026-12-01T07:06:28.546Z",
+  "auditedAt": "2027-01-01T05:51:58.333Z",
   "url": "https://mfa.gov.md/",
   "finalHost": "mfa.gov.md",
   "status": 200,
@@ -106,9 +106,9 @@
     "images": 25,
     "imagesNoAlt": 9,
     "forms": 1,
-    "requests": 67,
-    "transferBytes": 23264006,
-    "domContentLoaded": 2287,
+    "requests": 68,
+    "transferBytes": 16625476,
+    "domContentLoaded": 2145,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -129,9 +129,9 @@
   "scores": {
     "a11y": 39,
     "security": 80,
-    "performance": 0,
+    "performance": 17,
     "mobile": 100,
-    "overall": 55
+    "overall": 56
   },
-  "durationMs": 6063
+  "durationMs": 6277
 }

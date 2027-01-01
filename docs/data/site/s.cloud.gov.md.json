@@ -1,30 +1,21 @@
 {
   "host": "s.cloud.gov.md",
-  "auditedAt": "2026-12-01T07:07:10.468Z",
+  "auditedAt": "2027-01-01T05:51:58.294Z",
   "url": "https://s.cloud.gov.md/",
   "finalHost": "s.cloud.gov.md",
-  "status": 502,
+  "status": null,
   "ok": false,
   "stub": false,
-  "error": "http 502",
+  "error": "probe: UND_ERR_CONNECT_TIMEOUT",
   "tls": {
-    "ok": true,
-    "error": null,
-    "validTo": "Apr 24 13:25:12 2027 GMT"
+    "ok": false,
+    "error": "timeout"
   },
-  "headers": {
-    "content-type": "text/html",
-    "strict-transport-security": "max-age=31536000",
-    "content-security-policy": null,
-    "x-content-type-options": null,
-    "x-frame-options": null,
-    "referrer-policy": null,
-    "permissions-policy": null
-  },
+  "headers": {},
   "redirects": 0,
   "axe": null,
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 3584
+  "durationMs": 66074
 }

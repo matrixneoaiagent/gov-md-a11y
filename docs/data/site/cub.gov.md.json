@@ -1,6 +1,6 @@
 {
   "host": "cub.gov.md",
-  "auditedAt": "2026-12-01T07:05:14.106Z",
+  "auditedAt": "2027-01-01T05:48:47.688Z",
   "url": "https://cub.gov.md/",
   "finalHost": "cub.gov.md",
   "status": 403,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 3815
+  "durationMs": 4378
 }

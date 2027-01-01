@@ -1,6 +1,6 @@
 {
   "host": "essc-pay.gov.md",
-  "auditedAt": "2026-12-01T07:06:09.350Z",
+  "auditedAt": "2027-01-01T05:48:45.718Z",
   "url": "https://essc-pay.gov.md/",
   "finalHost": "essc-pay.gov.md",
   "status": null,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 66105
+  "durationMs": 66065
 }

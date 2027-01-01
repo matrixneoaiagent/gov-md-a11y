@@ -1,6 +1,6 @@
 {
   "host": "porumbeni.gov.md",
-  "auditedAt": "2026-12-01T07:07:28.998Z",
+  "auditedAt": "2027-01-01T05:55:08.237Z",
   "url": "https://cncps.maia.gov.md/",
   "finalHost": "cncps.maia.gov.md",
   "status": 200,
@@ -72,9 +72,9 @@
         "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
         "nodes": 30,
         "sample": [
-          ".flex-active-slide[data-thumb-alt=\"\"] > .prettyphoto[rel=\"prettyPhoto[rel-417425391]\"]",
-          "li[data-thumb-alt=\"\"]:nth-child(2) > .prettyphoto[rel=\"prettyPhoto[rel-417425391]\"]",
-          "li[data-thumb-alt=\"\"]:nth-child(3) > .prettyphoto[rel=\"prettyPhoto[rel-417425391]\"]"
+          ".flex-active-slide[data-thumb-alt=\"\"] > .prettyphoto[rel=\"prettyPhoto[rel-941702716]\"]",
+          "li[data-thumb-alt=\"\"]:nth-child(2) > .prettyphoto[rel=\"prettyPhoto[rel-941702716]\"]",
+          "li[data-thumb-alt=\"\"]:nth-child(3) > .prettyphoto[rel=\"prettyPhoto[rel-941702716]\"]"
         ]
       },
       {
@@ -109,8 +109,8 @@
     "imagesNoAlt": 3,
     "forms": 0,
     "requests": 84,
-    "transferBytes": 2372701,
-    "domContentLoaded": 1686,
+    "transferBytes": 2372702,
+    "domContentLoaded": 1542,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -136,5 +136,5 @@
     "mobile": 100,
     "overall": 54
   },
-  "durationMs": 6320
+  "durationMs": 6021
 }

@@ -1,6 +1,6 @@
 {
   "host": "madrm.gov.md",
-  "auditedAt": "2026-12-01T07:05:24.041Z",
+  "auditedAt": "2027-01-01T05:49:05.764Z",
   "url": "https://maia.gov.md/",
   "finalHost": "maia.gov.md",
   "status": 200,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Jan 21 11:35:49 2027 GMT"
+    "validTo": "Mar 22 11:35:50 2027 GMT"
   },
   "headers": {
     "content-type": "text/html; charset=utf-8",
@@ -123,15 +123,15 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 1,
-    "nodes": 1238,
+    "nodes": 1262,
     "links": 277,
     "badLinkText": 0,
     "images": 56,
     "imagesNoAlt": 0,
     "forms": 2,
     "requests": 186,
-    "transferBytes": 1787815,
-    "domContentLoaded": 1073,
+    "transferBytes": 3743506,
+    "domContentLoaded": 1836,
     "mobileOverflowPx": 830,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -145,9 +145,7 @@
       "Failed to load resource: net::ERR_FAILED",
       "Failed to load resource: net::ERR_FAILED"
     ],
-    "failedRequests": [
-      "https://code.jivosite.com/css/2a78eb3/widget.css (net::ERR_FAILED)"
-    ]
+    "failedRequests": []
   },
   "flags": [
     "mobile-overflow"
@@ -155,9 +153,9 @@
   "scores": {
     "a11y": 36,
     "security": 65,
-    "performance": 82,
+    "performance": 73,
     "mobile": 55,
-    "overall": 51
+    "overall": 50
   },
-  "durationMs": 6183
+  "durationMs": 7541
 }

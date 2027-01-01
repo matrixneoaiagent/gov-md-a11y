@@ -1,6 +1,6 @@
 {
   "host": "mded.gov.md",
-  "auditedAt": "2026-12-01T07:07:35.028Z",
+  "auditedAt": "2027-01-01T05:52:10.348Z",
   "url": "https://mded.gov.md/",
   "finalHost": "mded.gov.md",
   "status": 200,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Jan 23 10:53:22 2027 GMT"
+    "validTo": "Mar 24 13:53:18 2027 GMT"
   },
   "headers": {
     "content-type": "text/html; charset=UTF-8",
@@ -63,15 +63,15 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 0,
-    "nodes": 677,
-    "links": 188,
+    "nodes": 682,
+    "links": 190,
     "badLinkText": 1,
-    "images": 39,
+    "images": 40,
     "imagesNoAlt": 0,
     "forms": 2,
-    "requests": 74,
-    "transferBytes": 19745422,
-    "domContentLoaded": 1902,
+    "requests": 75,
+    "transferBytes": 9047409,
+    "domContentLoaded": 1839,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -94,9 +94,9 @@
   "scores": {
     "a11y": 91,
     "security": 60,
-    "performance": 0,
+    "performance": 60,
     "mobile": 100,
-    "overall": 76
+    "overall": 82
   },
-  "durationMs": 5820
+  "durationMs": 6296
 }

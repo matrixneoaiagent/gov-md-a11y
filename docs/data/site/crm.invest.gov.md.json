@@ -1,6 +1,6 @@
 {
   "host": "crm.invest.gov.md",
-  "auditedAt": "2026-12-01T07:04:55.986Z",
+  "auditedAt": "2027-01-01T05:50:28.451Z",
   "url": "https://crm.invest.gov.md/",
   "finalHost": "crm.invest.gov.md",
   "status": null,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 66106
+  "durationMs": 66098
 }

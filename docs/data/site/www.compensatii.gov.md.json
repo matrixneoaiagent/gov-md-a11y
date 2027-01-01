@@ -1,6 +1,6 @@
 {
   "host": "www.compensatii.gov.md",
-  "auditedAt": "2026-12-01T07:07:16.838Z",
+  "auditedAt": "2027-01-01T05:54:01.818Z",
   "url": "https://compensatii.gov.md/ro/home",
   "finalHost": "www.compensatii.gov.md",
   "status": 200,
@@ -26,7 +26,7 @@
     }
   },
   "meta": {
-    "lang": "en",
+    "lang": "ro",
     "title": "Programul “Ajutor la contor” - Guvernul Republicii Moldova.-Acasă",
     "hasViewport": true,
     "hasDescription": true,
@@ -37,9 +37,9 @@
     "images": 9,
     "imagesNoAlt": 0,
     "forms": 0,
-    "requests": 69,
-    "transferBytes": 1037224,
-    "domContentLoaded": 3402,
+    "requests": 93,
+    "transferBytes": 1061373,
+    "domContentLoaded": 4056,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -55,9 +55,9 @@
   "scores": {
     "a11y": 100,
     "security": 0,
-    "performance": 100,
+    "performance": 98,
     "mobile": 100,
     "overall": 75
   },
-  "durationMs": 7387
+  "durationMs": 8137
 }

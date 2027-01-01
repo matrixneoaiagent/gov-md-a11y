@@ -1,6 +1,6 @@
 {
   "host": "bizradar.gov.md",
-  "auditedAt": "2026-12-01T07:05:46.494Z",
+  "auditedAt": "2027-01-01T05:49:24.320Z",
   "url": "https://bizradar.gov.md/",
   "finalHost": "bizradar.gov.md",
   "status": 200,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Dec 28 11:11:19 2026 GMT"
+    "validTo": "Feb 26 20:53:05 2027 GMT"
   },
   "headers": {
     "content-type": "text/html; charset=UTF-8",
@@ -83,7 +83,7 @@
     "forms": 0,
     "requests": 9,
     "transferBytes": 1478817,
-    "domContentLoaded": 515,
+    "domContentLoaded": 631,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -101,5 +101,5 @@
     "mobile": 100,
     "overall": 87
   },
-  "durationMs": 3809
+  "durationMs": 4171
 }

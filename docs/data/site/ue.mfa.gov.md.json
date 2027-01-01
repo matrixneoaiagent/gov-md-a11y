@@ -1,6 +1,6 @@
 {
   "host": "ue.mfa.gov.md",
-  "auditedAt": "2026-12-01T07:08:20.163Z",
+  "auditedAt": "2027-01-01T05:54:10.458Z",
   "url": "https://ue.mfa.gov.md/",
   "finalHost": "ue.mfa.gov.md",
   "status": 200,
@@ -63,8 +63,8 @@
     "imagesNoAlt": 0,
     "forms": 1,
     "requests": 131,
-    "transferBytes": 636246,
-    "domContentLoaded": 1073,
+    "transferBytes": 636253,
+    "domContentLoaded": 1094,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Mixed Content: The page at 'https://ue.mfa.gov.md/' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700itali",
@@ -86,5 +86,5 @@
     "mobile": 100,
     "overall": 62
   },
-  "durationMs": 5210
+  "durationMs": 5309
 }

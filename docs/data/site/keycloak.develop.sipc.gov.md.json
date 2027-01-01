@@ -1,6 +1,6 @@
 {
   "host": "keycloak.develop.sipc.gov.md",
-  "auditedAt": "2026-12-01T07:05:16.189Z",
+  "auditedAt": "2027-01-01T05:50:17.119Z",
   "url": "https://keycloak.develop.sipc.gov.md/",
   "finalHost": "keycloak.develop.sipc.gov.md",
   "status": 502,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 18859
+  "durationMs": 17388
 }

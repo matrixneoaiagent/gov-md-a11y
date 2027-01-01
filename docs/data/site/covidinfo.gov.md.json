@@ -1,6 +1,6 @@
 {
   "host": "covidinfo.gov.md",
-  "auditedAt": "2026-12-01T07:05:04.563Z",
+  "auditedAt": "2027-01-01T05:48:45.045Z",
   "url": "https://covidinfo.gov.md/",
   "finalHost": "covidinfo.gov.md",
   "status": 200,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Jan  5 02:52:49 2027 GMT"
+    "validTo": "Mar  6 05:52:48 2027 GMT"
   },
   "headers": {
     "content-type": "text/html; charset=UTF-8",
@@ -96,7 +96,7 @@
     "forms": 1,
     "requests": 38,
     "transferBytes": 672792,
-    "domContentLoaded": 1473,
+    "domContentLoaded": 1464,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -119,5 +119,5 @@
     "mobile": 100,
     "overall": 70
   },
-  "durationMs": 5158
+  "durationMs": 5614
 }

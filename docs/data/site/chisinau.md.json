@@ -1,6 +1,6 @@
 {
   "host": "chisinau.md",
-  "auditedAt": "2026-12-01T07:04:58.320Z",
+  "auditedAt": "2027-01-01T05:47:21.146Z",
   "url": "https://www.chisinau.md/ro",
   "finalHost": "www.chisinau.md",
   "status": 200,
@@ -48,9 +48,9 @@
         "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
         "nodes": 29,
         "sample": [
-          ".col-sm-6:nth-child(1) > .small-news > a:nth-child(1) > .short-info > .date[datetime=\"2026-11-30T00:00:00.000000Z\"]",
+          ".col-sm-6:nth-child(1) > .small-news > a:nth-child(1) > .short-info > .date[datetime=\"2026-12-31T00:00:00.000000Z\"]",
           ".top-slider-item.slick-current[data-slick-index=\"0\"] > .container-fluid > .row > .col-sm-6:nth-child(1) > .small-news > ",
-          ".col-sm-6:nth-child(2) > .small-news > a:nth-child(1) > .short-info > .date[datetime=\"2026-11-30T00:00:00.000000Z\"]"
+          ".col-sm-6:nth-child(2) > .small-news > a:nth-child(1) > .short-info > .date[datetime=\"2026-12-31T00:00:00.000000Z\"]"
         ]
       },
       {
@@ -102,15 +102,15 @@
     "hasViewport": true,
     "hasDescription": true,
     "h1": 0,
-    "nodes": 2262,
-    "links": 378,
+    "nodes": 2294,
+    "links": 386,
     "badLinkText": 0,
-    "images": 209,
+    "images": 214,
     "imagesNoAlt": 1,
     "forms": 0,
     "requests": 205,
-    "transferBytes": 5305371,
-    "domContentLoaded": 8386,
+    "transferBytes": 5482232,
+    "domContentLoaded": 6300,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -133,9 +133,9 @@
   "scores": {
     "a11y": 37,
     "security": 100,
-    "performance": 48,
+    "performance": 47,
     "mobile": 100,
     "overall": 63
   },
-  "durationMs": 17207
+  "durationMs": 13482
 }

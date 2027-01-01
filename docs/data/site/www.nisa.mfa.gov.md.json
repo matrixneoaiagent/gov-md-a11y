@@ -1,6 +1,6 @@
 {
   "host": "www.nisa.mfa.gov.md",
-  "auditedAt": "2026-12-01T07:08:49.310Z",
+  "auditedAt": "2027-01-01T05:55:40.776Z",
   "url": "https://www.nisa.mfa.gov.md/",
   "finalHost": "www.nisa.mfa.gov.md",
   "status": 200,
@@ -63,8 +63,8 @@
     "imagesNoAlt": 0,
     "forms": 1,
     "requests": 128,
-    "transferBytes": 547629,
-    "domContentLoaded": 1333,
+    "transferBytes": 547635,
+    "domContentLoaded": 1337,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Mixed Content: The page at 'https://www.nisa.mfa.gov.md/' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,70",
@@ -86,5 +86,5 @@
     "mobile": 100,
     "overall": 62
   },
-  "durationMs": 5716
+  "durationMs": 5946
 }

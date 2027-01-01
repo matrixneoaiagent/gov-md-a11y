@@ -1,6 +1,6 @@
 {
   "host": "monitorul.gov.md",
-  "auditedAt": "2026-12-01T07:08:28.165Z",
+  "auditedAt": "2027-01-01T05:51:03.203Z",
   "url": "https://monitorul.gov.md/",
   "finalHost": "monitorul.gov.md",
   "status": 200,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Jan  1 06:19:39 2027 GMT"
+    "validTo": "Mar  2 08:59:18 2027 GMT"
   },
   "headers": {
     "content-type": "text/html; charset=UTF-8",
@@ -24,8 +24,8 @@
   "redirects": 0,
   "axe": {
     "version": "4.14.0",
-    "passes": 26,
-    "incomplete": 2,
+    "passes": 27,
+    "incomplete": 1,
     "violations": [
       {
         "id": "button-name",
@@ -100,17 +100,18 @@
     "hasViewport": true,
     "hasDescription": true,
     "h1": 1,
-    "nodes": 770,
+    "nodes": 728,
     "links": 64,
     "badLinkText": 0,
     "images": 19,
     "imagesNoAlt": 3,
     "forms": 2,
     "requests": 61,
-    "transferBytes": 1141672,
-    "domContentLoaded": 2138,
+    "transferBytes": 1147048,
+    "domContentLoaded": 1711,
     "mobileOverflowPx": 0,
     "consoleErrors": [
+      "Error\n    at HW.I (https://www.gstatic.com/recaptcha/releases/HzvUlBBhftrPtgXS-eyBM8Au/recaptcha__ro.js:806:216)\n    at Array.<anonymous> (https://www.gstatic.com/recaptcha/releases/HzvUlBBhftrPtgXS-e",
       "Failed to load resource: net::ERR_FAILED"
     ],
     "failedRequests": []
@@ -123,5 +124,5 @@
     "mobile": 100,
     "overall": 69
   },
-  "durationMs": 5772
+  "durationMs": 5399
 }

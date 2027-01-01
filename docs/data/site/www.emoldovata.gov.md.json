@@ -1,6 +1,6 @@
 {
   "host": "www.emoldovata.gov.md",
-  "auditedAt": "2026-12-01T07:08:39.350Z",
+  "auditedAt": "2027-01-01T05:55:28.732Z",
   "url": "https://www.emoldovata.gov.md/",
   "finalHost": "www.emoldovata.gov.md",
   "status": 200,
@@ -39,7 +39,7 @@
     "forms": 0,
     "requests": 12,
     "transferBytes": 957,
-    "domContentLoaded": 697,
+    "domContentLoaded": 877,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -58,5 +58,5 @@
     "mobile": 100,
     "overall": 75
   },
-  "durationMs": 4307
+  "durationMs": 4989
 }

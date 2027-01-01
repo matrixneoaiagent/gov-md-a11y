@@ -1,6 +1,6 @@
 {
   "host": "www.midr.gov.md",
-  "auditedAt": "2026-12-01T07:10:58.120Z",
+  "auditedAt": "2027-01-01T05:59:55.464Z",
   "url": "https://www.midr.gov.md/",
   "finalHost": "www.midr.gov.md",
   "status": 403,
@@ -26,5 +26,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 45825
+  "durationMs": 46023
 }

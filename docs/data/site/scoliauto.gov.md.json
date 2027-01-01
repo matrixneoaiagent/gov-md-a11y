@@ -1,6 +1,6 @@
 {
   "host": "scoliauto.gov.md",
-  "auditedAt": "2026-12-01T07:07:35.319Z",
+  "auditedAt": "2027-01-01T05:55:14.259Z",
   "url": "https://scoliauto.gov.md/dashboard/user",
   "finalHost": "scoliauto.gov.md",
   "status": 200,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Dec  4 23:59:59 2026 GMT"
+    "validTo": "Jun 23 23:59:59 2027 GMT"
   },
   "headers": {
     "content-type": "text/html",
@@ -24,7 +24,7 @@
   "redirects": 0,
   "axe": {
     "version": "4.14.0",
-    "passes": 27,
+    "passes": 28,
     "incomplete": 1,
     "violations": [
       {
@@ -35,9 +35,9 @@
         "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label?application=playwright",
         "nodes": 12,
         "sample": [
-          "input[autocomplete=\"a7a2acba3a76\"]",
-          "input[autocomplete=\"a4a05831ee2d\"]",
-          "input[autocomplete=\"a370a31c9b1d\"]"
+          "input[autocomplete=\"a7b5fa6ea0d4\"]",
+          "input[autocomplete=\"a46ece2b3fb1\"]",
+          "input[autocomplete=\"a81d44fcc16b\"]"
         ]
       },
       {
@@ -72,9 +72,9 @@
         "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/autocomplete-valid?application=playwright",
         "nodes": 6,
         "sample": [
-          "input[autocomplete=\"a7a2acba3a76\"]",
-          "input[autocomplete=\"a4a05831ee2d\"]",
-          "input[autocomplete=\"a4c29c077f06\"]"
+          "input[autocomplete=\"a7b5fa6ea0d4\"]",
+          "input[autocomplete=\"a46ece2b3fb1\"]",
+          "input[autocomplete=\"a88fed1e6119\"]"
         ]
       },
       {
@@ -114,15 +114,15 @@
     "hasViewport": true,
     "hasDescription": true,
     "h1": 1,
-    "nodes": 832,
-    "links": 37,
+    "nodes": 846,
+    "links": 38,
     "badLinkText": 0,
     "images": 38,
     "imagesNoAlt": 0,
     "forms": 2,
     "requests": 50,
-    "transferBytes": 1332540,
-    "domContentLoaded": 1744,
+    "transferBytes": 1366035,
+    "domContentLoaded": 1721,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -146,5 +146,5 @@
     "mobile": 100,
     "overall": 60
   },
-  "durationMs": 5870
+  "durationMs": 5667
 }

@@ -1,6 +1,6 @@
 {
   "host": "statistica.gov.md",
-  "auditedAt": "2026-12-01T07:05:56.331Z",
+  "auditedAt": "2027-01-01T05:52:24.210Z",
   "url": "https://statistica.gov.md/ro",
   "finalHost": "statistica.gov.md",
   "status": 200,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Jan 21 11:08:39 2027 GMT"
+    "validTo": "Mar 22 12:10:53 2027 GMT"
   },
   "headers": {
     "content-type": "text/html; charset=UTF-8",
@@ -78,11 +78,22 @@
           ".keyindicator > .flickity-viewport > .flickity-slider > .polo-carousel-item[aria-hidden=\"true\"]:nth-child(3)",
           ".keyindicator > .flickity-viewport > .flickity-slider > .polo-carousel-item[aria-hidden=\"true\"]:nth-child(4)"
         ]
+      },
+      {
+        "id": "target-size",
+        "impact": "serious",
+        "help": "All touch targets must be 24px large, or leave sufficient space",
+        "description": "Ensure touch targets have sufficient size and space",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=playwright",
+        "nodes": 1,
+        "sample": [
+          ".cal_dis_1.all:nth-child(8) > .row > .disemcategory.col-md-3.col-sm-12 > .underline-links"
+        ]
       }
     ],
     "impactCounts": {
       "critical": 1,
-      "serious": 3,
+      "serious": 4,
       "moderate": 0,
       "minor": 0
     }
@@ -93,15 +104,15 @@
     "hasViewport": true,
     "hasDescription": true,
     "h1": 1,
-    "nodes": 2487,
-    "links": 356,
+    "nodes": 2388,
+    "links": 348,
     "badLinkText": 0,
-    "images": 98,
+    "images": 95,
     "imagesNoAlt": 90,
     "forms": 1,
-    "requests": 151,
-    "transferBytes": 4279867,
-    "domContentLoaded": 10627,
+    "requests": 146,
+    "transferBytes": 4264703,
+    "domContentLoaded": 7034,
     "mobileOverflowPx": 14,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -121,11 +132,11 @@
     "mobile-overflow"
   ],
   "scores": {
-    "a11y": 25,
+    "a11y": 23,
     "security": 75,
-    "performance": 59,
+    "performance": 62,
     "mobile": 55,
     "overall": 45
   },
-  "durationMs": 18485
+  "durationMs": 15463
 }

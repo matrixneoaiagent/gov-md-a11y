@@ -1,6 +1,6 @@
 {
   "host": "seq.cnddcm.gov.md",
-  "auditedAt": "2026-12-01T07:08:52.054Z",
+  "auditedAt": "2027-01-01T05:52:20.851Z",
   "url": "https://seq.cnddcm.gov.md/#/login",
   "finalHost": "seq.cnddcm.gov.md",
   "status": 200,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Jan  2 09:09:16 2027 GMT"
+    "validTo": "Jun 28 12:07:23 2027 GMT"
   },
   "headers": {
     "content-type": "text/html",
@@ -48,7 +48,7 @@
     "forms": 3,
     "requests": 19,
     "transferBytes": 1167404,
-    "domContentLoaded": 2172,
+    "domContentLoaded": 1665,
     "mobileOverflowPx": 510,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED"
@@ -67,5 +67,5 @@
     "mobile": 55,
     "overall": 93
   },
-  "durationMs": 5514
+  "durationMs": 4748
 }

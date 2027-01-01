@@ -1,6 +1,6 @@
 {
   "host": "siadr-mdrc.gov.md",
-  "auditedAt": "2026-12-01T07:08:00.620Z",
+  "auditedAt": "2027-01-01T05:53:36.036Z",
   "url": "https://siadr-mdrc.gov.md/",
   "finalHost": "siadr-mdrc.gov.md",
   "status": null,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 66125
+  "durationMs": 66073
 }

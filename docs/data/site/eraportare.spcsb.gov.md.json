@@ -1,6 +1,6 @@
 {
   "host": "eraportare.spcsb.gov.md",
-  "auditedAt": "2026-12-01T07:06:02.570Z",
+  "auditedAt": "2027-01-01T05:52:40.643Z",
   "url": "https://eraportare.spcsb.gov.md/",
   "finalHost": "eraportare.spcsb.gov.md",
   "status": null,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 65644
+  "durationMs": 66078
 }

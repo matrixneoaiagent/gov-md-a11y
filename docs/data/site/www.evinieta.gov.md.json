@@ -1,6 +1,6 @@
 {
   "host": "www.evinieta.gov.md",
-  "auditedAt": "2026-12-01T07:07:39.337Z",
+  "auditedAt": "2027-01-01T05:56:04.077Z",
   "url": "https://www.evinieta.gov.md/",
   "finalHost": "www.evinieta.gov.md",
   "status": 200,
@@ -24,7 +24,7 @@
   "redirects": 0,
   "axe": {
     "version": "4.14.0",
-    "passes": 27,
+    "passes": 24,
     "incomplete": 1,
     "violations": [],
     "impactCounts": {
@@ -47,8 +47,8 @@
     "imagesNoAlt": 0,
     "forms": 1,
     "requests": 108,
-    "transferBytes": 114824,
-    "domContentLoaded": 664,
+    "transferBytes": 115064,
+    "domContentLoaded": 725,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -66,5 +66,5 @@
     "mobile": 100,
     "overall": 93
   },
-  "durationMs": 5616
+  "durationMs": 5775
 }

@@ -1,6 +1,6 @@
 {
   "host": "e-permis.border.gov.md",
-  "auditedAt": "2026-12-01T07:07:11.684Z",
+  "auditedAt": "2027-01-01T05:49:30.095Z",
   "url": "https://epermis.border.gov.md/",
   "finalHost": "epermis.border.gov.md",
   "status": 200,
@@ -59,8 +59,8 @@
     "imagesNoAlt": 0,
     "forms": 0,
     "requests": 29,
-    "transferBytes": 296595,
-    "domContentLoaded": 2330,
+    "transferBytes": 296594,
+    "domContentLoaded": 1987,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -85,5 +85,5 @@
     "mobile": 100,
     "overall": 89
   },
-  "durationMs": 7126
+  "durationMs": 6357
 }

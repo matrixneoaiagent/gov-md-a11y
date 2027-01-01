@@ -1,6 +1,6 @@
 {
   "host": "www.dtc.gov.md",
-  "auditedAt": "2026-12-01T07:10:45.645Z",
+  "auditedAt": "2027-01-01T05:59:43.678Z",
   "url": "https://www.dtc.gov.md/",
   "finalHost": "www.dtc.gov.md",
   "status": 200,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Jan 23 10:53:11 2027 GMT"
+    "validTo": "Mar 24 10:53:23 2027 GMT"
   },
   "headers": {
     "content-type": "text/html; charset=utf-8",
@@ -24,7 +24,7 @@
   "redirects": 0,
   "axe": {
     "version": "4.14.0",
-    "passes": 30,
+    "passes": 20,
     "incomplete": 1,
     "violations": [
       {
@@ -78,15 +78,15 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 1,
-    "nodes": 1235,
+    "nodes": 1209,
     "links": 278,
     "badLinkText": 6,
-    "images": 108,
+    "images": 102,
     "imagesNoAlt": 0,
     "forms": 1,
-    "requests": 229,
-    "transferBytes": 4512416,
-    "domContentLoaded": 1902,
+    "requests": 221,
+    "transferBytes": 4417028,
+    "domContentLoaded": 2040,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Mixed Content: The page at 'https://www.dtc.gov.md/' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700ital",
@@ -104,9 +104,9 @@
   "scores": {
     "a11y": 53,
     "security": 65,
-    "performance": 61,
+    "performance": 63,
     "mobile": 100,
     "overall": 64
   },
-  "durationMs": 6597
+  "durationMs": 6464
 }

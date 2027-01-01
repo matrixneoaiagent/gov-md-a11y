@@ -1,21 +1,30 @@
 {
   "host": "doc.anta.gov.md",
-  "auditedAt": "2026-12-01T07:09:32.137Z",
+  "auditedAt": "2027-01-01T05:47:41.535Z",
   "url": "https://doc.anta.gov.md/",
   "finalHost": "doc.anta.gov.md",
-  "status": null,
+  "status": 403,
   "ok": false,
   "stub": false,
-  "error": "probe: UND_ERR_CONNECT_TIMEOUT",
+  "error": "http 403",
   "tls": {
-    "ok": false,
-    "error": "timeout"
+    "ok": true,
+    "error": null,
+    "validTo": "Mar  4 18:43:17 2027 GMT"
   },
-  "headers": {},
+  "headers": {
+    "content-type": "text/html; charset=UTF-8",
+    "strict-transport-security": null,
+    "content-security-policy": null,
+    "x-content-type-options": null,
+    "x-frame-options": null,
+    "referrer-policy": null,
+    "permissions-policy": null
+  },
   "redirects": 0,
   "axe": null,
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 66101
+  "durationMs": 2884
 }

@@ -1,6 +1,6 @@
 {
   "host": "locatiivaccinare.gov.md",
-  "auditedAt": "2026-12-01T07:06:09.134Z",
+  "auditedAt": "2027-01-01T05:50:37.721Z",
   "url": "https://locatiivaccinare.gov.md/",
   "finalHost": "locatiivaccinare.gov.md",
   "status": 200,
@@ -72,8 +72,8 @@
     "imagesNoAlt": 0,
     "forms": 0,
     "requests": 40,
-    "transferBytes": 1145349,
-    "domContentLoaded": 1490,
+    "transferBytes": 1145547,
+    "domContentLoaded": 1404,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -94,5 +94,5 @@
     "mobile": 100,
     "overall": 78
   },
-  "durationMs": 5172
+  "durationMs": 4913
 }

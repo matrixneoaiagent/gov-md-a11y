@@ -1,6 +1,6 @@
 {
   "host": "cna.gov.md",
-  "auditedAt": "2026-12-01T07:05:06.051Z",
+  "auditedAt": "2027-01-01T05:48:39.136Z",
   "url": "https://cna.md/ro",
   "finalHost": "cna.md",
   "status": 200,
@@ -33,11 +33,11 @@
         "help": "Elements must meet minimum color contrast ratio thresholds",
         "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
         "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
-        "nodes": 17,
+        "nodes": 16,
         "sample": [
           ".nav-link-search",
-          "time[datetime=\"2026-11-30T10:05:13+02:00\"]",
-          ".isotope > .item.post:nth-child(1) > .card > .card-footer > .post-meta.mb-0.d-flex > .post-date:nth-child(2) > span"
+          "time[datetime=\"2026-12-31T12:02:52+02:00\"]",
+          "time[datetime=\"2026-12-28T09:06:04+02:00\"]"
         ]
       }
     ],
@@ -54,15 +54,15 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 0,
-    "nodes": 1032,
-    "links": 246,
+    "nodes": 1046,
+    "links": 251,
     "badLinkText": 0,
-    "images": 18,
+    "images": 19,
     "imagesNoAlt": 0,
     "forms": 1,
-    "requests": 109,
-    "transferBytes": 904258,
-    "domContentLoaded": 1918,
+    "requests": 110,
+    "transferBytes": 896101,
+    "domContentLoaded": 2316,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -87,5 +87,5 @@
     "mobile": 100,
     "overall": 79
   },
-  "durationMs": 8055
+  "durationMs": 8551
 }

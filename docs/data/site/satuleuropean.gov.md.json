@@ -1,6 +1,6 @@
 {
   "host": "satuleuropean.gov.md",
-  "auditedAt": "2026-12-01T07:05:46.345Z",
+  "auditedAt": "2027-01-01T05:51:32.923Z",
   "url": "https://satuleuropean.gov.md/",
   "finalHost": "satuleuropean.gov.md",
   "status": 200,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Jan 23 14:52:54 2027 GMT"
+    "validTo": "Mar 24 14:53:05 2027 GMT"
   },
   "headers": {
     "content-type": "text/html; charset=UTF-8",
@@ -35,9 +35,9 @@
         "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-required-parent?application=playwright",
         "nodes": 6,
         "sample": [
-          "#brz-tabs-tab-1796108749766-c37uqneleii-0",
-          "#brz-tabs-tab-1796108749766-c37uqneleii-1",
-          "#brz-tabs-tab-1796108749766-c37uqneleii-2"
+          "#brz-tabs-tab-1798782695928-fturafhk80j-0",
+          "#brz-tabs-tab-1798782695928-fturafhk80j-1",
+          "#brz-tabs-tab-1798782695928-fturafhk80j-2"
         ]
       },
       {
@@ -111,15 +111,15 @@
     "hasViewport": true,
     "hasDescription": true,
     "h1": 0,
-    "nodes": 774,
+    "nodes": 773,
     "links": 18,
     "badLinkText": 0,
     "images": 7,
     "imagesNoAlt": 0,
     "forms": 0,
-    "requests": 30,
-    "transferBytes": 583102,
-    "domContentLoaded": 2493,
+    "requests": 29,
+    "transferBytes": 579753,
+    "domContentLoaded": 1900,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -145,5 +145,5 @@
     "mobile": 100,
     "overall": 59
   },
-  "durationMs": 6094
+  "durationMs": 5868
 }

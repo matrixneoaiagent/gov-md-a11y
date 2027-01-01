@@ -1,70 +1,21 @@
 {
   "host": "msign.gov.md",
-  "auditedAt": "2026-12-01T07:07:43.470Z",
-  "url": "https://msign.gov.md/#/",
+  "auditedAt": "2027-01-01T05:52:01.176Z",
+  "url": "https://msign.gov.md/",
   "finalHost": "msign.gov.md",
-  "status": 200,
-  "ok": true,
+  "status": null,
+  "ok": false,
   "stub": false,
-  "error": null,
+  "error": "probe: UND_ERR_CONNECT_TIMEOUT",
   "tls": {
-    "ok": true,
-    "error": null,
-    "validTo": "Dec 20 05:07:49 2026 GMT"
+    "ok": false,
+    "error": "timeout"
   },
-  "headers": {
-    "content-type": "text/html",
-    "strict-transport-security": null,
-    "content-security-policy": null,
-    "x-content-type-options": null,
-    "x-frame-options": null,
-    "referrer-policy": null,
-    "permissions-policy": null
-  },
+  "headers": {},
   "redirects": 0,
-  "axe": {
-    "version": "4.14.0",
-    "passes": 25,
-    "incomplete": 1,
-    "violations": [],
-    "impactCounts": {
-      "critical": 0,
-      "serious": 0,
-      "moderate": 0,
-      "minor": 0
-    }
-  },
-  "meta": {
-    "lang": "ro",
-    "title": "MSign - Serviciul guvernamental de semnătură electronică",
-    "hasViewport": true,
-    "hasDescription": false,
-    "h1": 1,
-    "nodes": 275,
-    "links": 21,
-    "badLinkText": 0,
-    "images": 1,
-    "imagesNoAlt": 0,
-    "forms": 0,
-    "requests": 103,
-    "transferBytes": 575632,
-    "domContentLoaded": 1819,
-    "mobileOverflowPx": 0,
-    "consoleErrors": [
-      "Failed to load resource: net::ERR_FAILED",
-      "Failed to load resource: net::ERR_FAILED",
-      "Failed to load resource: net::ERR_FAILED",
-      "Failed to load resource: net::ERR_FAILED"
-    ],
-    "failedRequests": []
-  },
+  "axe": null,
+  "meta": null,
   "flags": [],
-  "scores": {
-    "a11y": 100,
-    "security": 60,
-    "performance": 96,
-    "mobile": 100,
-    "overall": 90
-  },
-  "durationMs": 4993
+  "scores": null,
+  "durationMs": 66078
 }

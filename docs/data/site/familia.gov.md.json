@@ -1,6 +1,6 @@
 {
   "host": "familia.gov.md",
-  "auditedAt": "2026-12-01T07:05:21.028Z",
+  "auditedAt": "2027-01-01T05:48:44.311Z",
   "url": "https://familia.gov.md/",
   "finalHost": "familia.gov.md",
   "status": 200,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Jan 23 11:52:53 2027 GMT"
+    "validTo": "Mar 24 11:53:10 2027 GMT"
   },
   "headers": {
     "content-type": "text/html; charset=UTF-8",
@@ -67,15 +67,15 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 0,
-    "nodes": 753,
+    "nodes": 752,
     "links": 47,
     "badLinkText": 4,
     "images": 26,
     "imagesNoAlt": 0,
     "forms": 0,
-    "requests": 44,
-    "transferBytes": 1722603,
-    "domContentLoaded": 1986,
+    "requests": 43,
+    "transferBytes": 1719316,
+    "domContentLoaded": 2034,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -99,5 +99,5 @@
     "mobile": 100,
     "overall": 61
   },
-  "durationMs": 5785
+  "durationMs": 5857
 }

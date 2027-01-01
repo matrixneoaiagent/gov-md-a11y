@@ -1,6 +1,6 @@
 {
   "host": "www.mec.gov.md",
-  "auditedAt": "2026-12-01T07:11:11.706Z",
+  "auditedAt": "2027-01-01T05:58:42.400Z",
   "url": "https://www.mec.gov.md/",
   "finalHost": "www.mec.gov.md",
   "status": 200,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Jan 23 09:52:49 2027 GMT"
+    "validTo": "Mar 24 09:52:50 2027 GMT"
   },
   "headers": {
     "content-type": "text/html; charset=utf-8",
@@ -111,15 +111,15 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 1,
-    "nodes": 964,
-    "links": 236,
+    "nodes": 965,
+    "links": 237,
     "badLinkText": 9,
     "images": 54,
     "imagesNoAlt": 1,
     "forms": 1,
-    "requests": 194,
-    "transferBytes": 3272635,
-    "domContentLoaded": 1100,
+    "requests": 190,
+    "transferBytes": 2913638,
+    "domContentLoaded": 1353,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -139,9 +139,9 @@
   "scores": {
     "a11y": 39,
     "security": 70,
-    "performance": 74,
+    "performance": 77,
     "mobile": 100,
-    "overall": 59
+    "overall": 60
   },
-  "durationMs": 5037
+  "durationMs": 6168
 }

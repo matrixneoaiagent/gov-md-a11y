@@ -1,6 +1,6 @@
 {
   "host": "100.gov.md",
-  "auditedAt": "2026-12-01T07:04:43.986Z",
+  "auditedAt": "2027-01-01T05:47:07.359Z",
   "url": "https://100.gov.md/",
   "finalHost": "100.gov.md",
   "status": 200,
@@ -45,9 +45,9 @@
     "images": 2,
     "imagesNoAlt": 0,
     "forms": 0,
-    "requests": 10,
+    "requests": 11,
     "transferBytes": 968,
-    "domContentLoaded": 1350,
+    "domContentLoaded": 1076,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -66,5 +66,5 @@
     "mobile": 100,
     "overall": 75
   },
-  "durationMs": 5976
+  "durationMs": 6387
 }

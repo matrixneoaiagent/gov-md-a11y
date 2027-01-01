@@ -1,6 +1,6 @@
 {
   "host": "agepi.gov.md",
-  "auditedAt": "2026-12-01T07:04:40.208Z",
+  "auditedAt": "2027-01-01T05:47:10.431Z",
   "url": "https://agepi.gov.md/",
   "finalHost": "agepi.gov.md",
   "status": 200,
@@ -35,8 +35,8 @@
         "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright",
         "nodes": 3,
         "sample": [
-          ".next > .views-field-field-feature-image.views-field > .field-content > a > img[width=\"980\"][height=\"350\"][typeof=\"foaf:",
-          ".views-row-2.views-row-even.views-row > .views-field-field-cover-image.views-field > .field-content > img[width=\"175\"][h",
+          ".selected > .views-field-field-feature-image.views-field > .field-content > a > img[width=\"980\"][height=\"350\"][typeof=\"f",
+          ".views-row-1.views-row-first.views-row-odd > .views-field-field-cover-image.views-field > .field-content > img[width=\"17",
           ".views-row-3.views-row-last.views-row-odd > .views-field-field-cover-image.views-field > .field-content > img[width=\"175"
         ]
       },
@@ -61,7 +61,7 @@
         "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
         "nodes": 1,
         "sample": [
-          ".next > .views-field-field-feature-image.views-field > .field-content > a"
+          ".selected > .views-field-field-feature-image.views-field > .field-content > a"
         ]
       },
       {
@@ -89,15 +89,15 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 1,
-    "nodes": 653,
-    "links": 122,
+    "nodes": 663,
+    "links": 124,
     "badLinkText": 3,
-    "images": 25,
-    "imagesNoAlt": 3,
+    "images": 26,
+    "imagesNoAlt": 4,
     "forms": 1,
-    "requests": 69,
-    "transferBytes": 1583915,
-    "domContentLoaded": 1504,
+    "requests": 70,
+    "transferBytes": 1738806,
+    "domContentLoaded": 1533,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Mixed Content: The page at 'https://agepi.gov.md/' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic",
@@ -119,5 +119,5 @@
     "mobile": 100,
     "overall": 69
   },
-  "durationMs": 5681
+  "durationMs": 7180
 }

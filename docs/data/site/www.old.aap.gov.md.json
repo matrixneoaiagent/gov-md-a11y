@@ -1,6 +1,6 @@
 {
   "host": "www.old.aap.gov.md",
-  "auditedAt": "2026-12-01T07:08:33.854Z",
+  "auditedAt": "2027-01-01T05:55:19.586Z",
   "url": "https://old.aap.gov.md/",
   "finalHost": "www.old.aap.gov.md",
   "status": 200,
@@ -162,8 +162,8 @@
     "imagesNoAlt": 2,
     "forms": 2,
     "requests": 98,
-    "transferBytes": 11241347,
-    "domContentLoaded": 1967,
+    "transferBytes": 11241354,
+    "domContentLoaded": 2100,
     "mobileOverflowPx": 151,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -194,5 +194,5 @@
     "mobile": 55,
     "overall": 18
   },
-  "durationMs": 6630
+  "durationMs": 7129
 }

@@ -1,6 +1,6 @@
 {
   "host": "arfc.gov.md",
-  "auditedAt": "2026-12-01T07:04:44.931Z",
+  "auditedAt": "2027-01-01T05:47:49.157Z",
   "url": "https://www.agcc.gov.md/",
   "finalHost": "www.agcc.gov.md",
   "status": 200,
@@ -15,101 +15,55 @@
   "headers": {
     "content-type": "text/html; charset=utf-8",
     "strict-transport-security": null,
-    "content-security-policy": null,
+    "content-security-policy": "default-src 'none'; script-src 'nonce-mH69+sJ4K+s25HyU4AvF7A=='; style-src 'nonce-mH69+sJ4K+s25HyU4AvF7A=='; img-src data:; connect-src 'self'; base-uri 'none'; frame-ancestors 'self'",
     "x-content-type-options": "nosniff",
-    "x-frame-options": null,
-    "referrer-policy": null,
+    "x-frame-options": "SAMEORIGIN",
+    "referrer-policy": "strict-origin-when-cross-origin",
     "permissions-policy": null
   },
   "redirects": 2,
   "axe": {
     "version": "4.14.0",
-    "passes": 28,
-    "incomplete": 1,
-    "violations": [
-      {
-        "id": "link-name",
-        "impact": "serious",
-        "help": "Links must have discernible text",
-        "description": "Ensure links have discernible text",
-        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
-        "nodes": 13,
-        "sample": [
-          ".fb-link > a",
-          ".slick-current > div > .slide--0.slick__slide.slide > .slide__content > .views-field-field-cover-image.views-field > .fi",
-          ".pane-block-3 > .pane-content > div > .effect-block > .block-info-text > a[target=\"_blank\"]"
-        ]
-      },
-      {
-        "id": "color-contrast",
-        "impact": "serious",
-        "help": "Elements must meet minimum color contrast ratio thresholds",
-        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
-        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
-        "nodes": 1,
-        "sample": [
-          ".info-text"
-        ]
-      },
-      {
-        "id": "meta-viewport",
-        "impact": "moderate",
-        "help": "Zooming and scaling must not be disabled",
-        "description": "Ensure <meta name=\"viewport\"> does not disable text scaling and zooming",
-        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=playwright",
-        "nodes": 1,
-        "sample": [
-          "meta[name=\"viewport\"]"
-        ]
-      }
-    ],
+    "passes": 6,
+    "incomplete": 0,
+    "violations": [],
     "impactCounts": {
       "critical": 0,
-      "serious": 2,
-      "moderate": 1,
+      "serious": 0,
+      "moderate": 0,
       "minor": 0
     }
   },
   "meta": {
-    "lang": "ro",
-    "title": "Agenția Geodezie, Cartografie și Cadastru",
+    "lang": "en",
+    "title": "Un moment, vă rog…",
     "hasViewport": true,
     "hasDescription": false,
-    "h1": 1,
-    "nodes": 788,
-    "links": 141,
+    "h1": 0,
+    "nodes": 34,
+    "links": 0,
     "badLinkText": 0,
-    "images": 25,
+    "images": 0,
     "imagesNoAlt": 0,
-    "forms": 1,
-    "requests": 60,
-    "transferBytes": 4445624,
-    "domContentLoaded": 1678,
+    "forms": 0,
+    "requests": 2,
+    "transferBytes": 5378,
+    "domContentLoaded": 590,
     "mobileOverflowPx": 0,
     "consoleErrors": [
-      "Mixed Content: The page at 'https://www.agcc.gov.md/' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700ita",
-      "Failed to load resource: net::ERR_FAILED",
-      "Failed to load resource: net::ERR_FAILED",
-      "Failed to load resource: net::ERR_FAILED",
-      "Failed to load resource: net::ERR_FAILED",
-      "Failed to load resource: net::ERR_FAILED",
-      "Failed to load resource: net::ERR_FAILED",
-      "Failed to load resource: net::ERR_FAILED",
-      "Failed to load resource: net::ERR_FAILED",
-      "Mixed Content: The page at 'https://www.agcc.gov.md/' was loaded over HTTPS, but requested an insecure XMLHttpRequest endpoint 'http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600"
+      "Failed to load resource: the server responded with a status of 404 ()"
     ],
-    "failedRequests": [
-      "http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,800,700,600,300 (mixed-content)",
-      "http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,800,700,600,300 (mixed-content)"
-    ]
+    "failedRequests": []
   },
-  "flags": [],
+  "flags": [
+    "no-h1"
+  ],
   "scores": {
-    "a11y": 69,
-    "security": 65,
-    "performance": 87,
+    "a11y": 100,
+    "security": 85,
+    "performance": 100,
     "mobile": 100,
-    "overall": 74
+    "overall": 96
   },
-  "durationMs": 6367
+  "durationMs": 4703
 }

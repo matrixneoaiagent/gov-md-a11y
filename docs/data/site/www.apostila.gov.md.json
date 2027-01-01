@@ -1,6 +1,6 @@
 {
   "host": "www.apostila.gov.md",
-  "auditedAt": "2026-12-01T07:09:37.425Z",
+  "auditedAt": "2027-01-01T05:55:23.631Z",
   "url": "https://apostila.gov.md/",
   "finalHost": "www.apostila.gov.md",
   "status": 200,
@@ -112,7 +112,7 @@
     "forms": 0,
     "requests": 18,
     "transferBytes": 215761,
-    "domContentLoaded": 2402,
+    "domContentLoaded": 3650,
     "mobileOverflowPx": 321,
     "consoleErrors": [],
     "failedRequests": []
@@ -131,5 +131,5 @@
     "mobile": 55,
     "overall": 39
   },
-  "durationMs": 6803
+  "durationMs": 8348
 }

@@ -1,6 +1,6 @@
 {
   "host": "documente.anp.gov.md",
-  "auditedAt": "2026-12-01T07:05:58.195Z",
+  "auditedAt": "2027-01-01T05:49:24.550Z",
   "url": "https://documente.anp.gov.md/",
   "finalHost": "documente.anp.gov.md",
   "status": 403,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Dec  8 10:19:31 2026 GMT"
+    "validTo": "Mar  8 10:51:40 2027 GMT"
   },
   "headers": {
     "content-type": "text/html; charset=UTF-8",
@@ -26,5 +26,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 2431
+  "durationMs": 2570
 }

@@ -1,21 +1,30 @@
 {
   "host": "midr.gov.md",
-  "auditedAt": "2026-12-01T07:13:56.513Z",
+  "auditedAt": "2027-01-01T05:48:02.823Z",
   "url": "https://midr.gov.md/",
   "finalHost": "midr.gov.md",
-  "status": null,
+  "status": 403,
   "ok": false,
   "stub": false,
-  "error": "probe: UND_ERR_CONNECT_TIMEOUT",
+  "error": "TimeoutError: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://midr.gov.md/\", waiting until \"domcontentloaded\"\n",
   "tls": {
-    "ok": false,
-    "error": "timeout"
+    "ok": true,
+    "error": null,
+    "validTo": "Feb 12 07:35:50 2027 GMT"
   },
-  "headers": {},
+  "headers": {
+    "content-type": "text/html",
+    "strict-transport-security": null,
+    "content-security-policy": null,
+    "x-content-type-options": null,
+    "x-frame-options": null,
+    "referrer-policy": null,
+    "permissions-policy": null
+  },
   "redirects": 0,
   "axe": null,
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 66100
+  "durationMs": 45745
 }

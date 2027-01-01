@@ -1,6 +1,6 @@
 {
   "host": "docs.msmps.gov.md",
-  "auditedAt": "2026-12-01T07:05:16.664Z",
+  "auditedAt": "2027-01-01T05:49:39.865Z",
   "url": "http://docs.msmps.gov.md/",
   "finalHost": "docs.msmps.gov.md",
   "status": 404,
@@ -25,5 +25,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 775
+  "durationMs": 719
 }

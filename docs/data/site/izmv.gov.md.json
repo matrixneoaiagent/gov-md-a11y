@@ -1,6 +1,6 @@
 {
   "host": "izmv.gov.md",
-  "auditedAt": "2026-12-01T07:06:23.475Z",
+  "auditedAt": "2027-01-01T05:51:53.148Z",
   "url": "https://izmv.gov.md/",
   "finalHost": "izmv.gov.md",
   "status": 200,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Jan 21 17:18:41 2027 GMT"
+    "validTo": "Mar 22 17:18:42 2027 GMT"
   },
   "headers": {
     "content-type": "text/html; charset=utf-8",
@@ -82,7 +82,7 @@
     "forms": 1,
     "requests": 106,
     "transferBytes": 467003,
-    "domContentLoaded": 1330,
+    "domContentLoaded": 1308,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Mixed Content: The page at 'https://izmv.gov.md/' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,",
@@ -103,5 +103,5 @@
     "mobile": 100,
     "overall": 83
   },
-  "durationMs": 5070
+  "durationMs": 5184
 }

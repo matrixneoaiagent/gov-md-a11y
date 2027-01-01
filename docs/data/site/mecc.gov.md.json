@@ -1,6 +1,6 @@
 {
   "host": "mecc.gov.md",
-  "auditedAt": "2026-12-01T07:07:28.823Z",
+  "auditedAt": "2027-01-01T05:49:46.541Z",
   "url": "https://mecc.gov.md/",
   "finalHost": "mecc.gov.md",
   "status": 200,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Jan 23 06:53:34 2027 GMT"
+    "validTo": "Mar 24 06:53:52 2027 GMT"
   },
   "headers": {
     "content-type": "text/html; charset=utf-8",
@@ -111,15 +111,15 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 1,
-    "nodes": 963,
-    "links": 236,
+    "nodes": 965,
+    "links": 237,
     "badLinkText": 9,
     "images": 54,
     "imagesNoAlt": 1,
     "forms": 1,
-    "requests": 189,
-    "transferBytes": 2851082,
-    "domContentLoaded": 1423,
+    "requests": 188,
+    "transferBytes": 2913633,
+    "domContentLoaded": 1255,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -139,9 +139,9 @@
   "scores": {
     "a11y": 39,
     "security": 70,
-    "performance": 78,
+    "performance": 77,
     "mobile": 100,
     "overall": 60
   },
-  "durationMs": 5809
+  "durationMs": 5553
 }

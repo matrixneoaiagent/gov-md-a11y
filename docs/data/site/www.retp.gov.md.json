@@ -1,6 +1,6 @@
 {
   "host": "www.retp.gov.md",
-  "auditedAt": "2026-12-01T07:07:29.045Z",
+  "auditedAt": "2027-01-01T05:54:32.337Z",
   "url": "https://www.retp.gov.md/#/",
   "finalHost": "www.retp.gov.md",
   "status": 200,
@@ -31,15 +31,15 @@
     "hasViewport": true,
     "hasDescription": true,
     "h1": 0,
-    "nodes": 9063,
-    "links": 785,
+    "nodes": 9074,
+    "links": 786,
     "badLinkText": 0,
     "images": 63,
     "imagesNoAlt": 0,
     "forms": 0,
     "requests": 56,
-    "transferBytes": 1843762,
-    "domContentLoaded": 12487,
+    "transferBytes": 1843804,
+    "domContentLoaded": 12366,
     "mobileOverflowPx": 729,
     "consoleErrors": [
       "Permissions policy violation: unload is not allowed in this document.",
@@ -66,5 +66,5 @@
     "mobile": 55,
     "overall": 58
   },
-  "durationMs": 17332
+  "durationMs": 17202
 }

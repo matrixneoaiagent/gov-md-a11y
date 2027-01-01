@@ -1,30 +1,30 @@
 {
   "host": "ajutoare.gov.md",
-  "auditedAt": "2026-12-01T07:04:39.904Z",
+  "auditedAt": "2027-01-01T05:47:42.524Z",
   "url": "https://ajutoare.gov.md/",
   "finalHost": "ajutoare.gov.md",
   "status": 200,
   "ok": true,
-  "stub": true,
+  "stub": false,
   "error": null,
   "tls": {
     "ok": false,
     "error": "CERT_HAS_EXPIRED"
   },
   "headers": {
-    "content-type": "text/html",
+    "content-type": "text/html; charset=utf-8",
     "strict-transport-security": null,
-    "content-security-policy": null,
-    "x-content-type-options": null,
-    "x-frame-options": null,
-    "referrer-policy": null,
+    "content-security-policy": "default-src 'none'; script-src 'nonce-thOdBPKt2Q/IQVB1Xhl2kw=='; style-src 'nonce-thOdBPKt2Q/IQVB1Xhl2kw=='; img-src data:; connect-src 'self'; base-uri 'none'; frame-ancestors 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "referrer-policy": "strict-origin-when-cross-origin",
     "permissions-policy": null
   },
   "redirects": 0,
   "axe": {
     "version": "4.14.0",
-    "passes": 15,
-    "incomplete": 2,
+    "passes": 6,
+    "incomplete": 0,
     "violations": [],
     "impactCounts": {
       "critical": 0,
@@ -35,36 +35,35 @@
   },
   "meta": {
     "lang": "en",
-    "title": "Web Server's Default Page",
+    "title": "Un moment, vă rog…",
     "hasViewport": true,
     "hasDescription": false,
-    "h1": 1,
-    "nodes": 90,
-    "links": 15,
+    "h1": 0,
+    "nodes": 34,
+    "links": 0,
     "badLinkText": 0,
-    "images": 2,
+    "images": 0,
     "imagesNoAlt": 0,
     "forms": 0,
-    "requests": 11,
-    "transferBytes": 968,
-    "domContentLoaded": 953,
+    "requests": 2,
+    "transferBytes": 5390,
+    "domContentLoaded": 1170,
     "mobileOverflowPx": 0,
     "consoleErrors": [
-      "Failed to load resource: net::ERR_FAILED",
-      "Failed to load resource: net::ERR_FAILED"
+      "Failed to load resource: the server responded with a status of 404 ()"
     ],
     "failedRequests": []
   },
   "flags": [
-    "stub",
+    "no-h1",
     "tls-error"
   ],
   "scores": {
     "a11y": 100,
-    "security": 0,
+    "security": 15,
     "performance": 100,
     "mobile": 100,
-    "overall": 75
+    "overall": 79
   },
-  "durationMs": 5025
+  "durationMs": 6632
 }

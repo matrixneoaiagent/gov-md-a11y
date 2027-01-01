@@ -1,6 +1,6 @@
 {
   "host": "minio.develop.sipc.gov.md",
-  "auditedAt": "2026-12-01T07:05:29.102Z",
+  "auditedAt": "2027-01-01T05:49:51.112Z",
   "url": "https://minio.develop.sipc.gov.md/",
   "finalHost": "minio.develop.sipc.gov.md",
   "status": 502,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 16975
+  "durationMs": 18383
 }

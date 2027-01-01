@@ -1,21 +1,30 @@
 {
   "host": "ordine.mediu.gov.md",
-  "auditedAt": "2026-12-01T07:16:08.686Z",
+  "auditedAt": "2027-01-01T05:49:54.655Z",
   "url": "https://ordine.mediu.gov.md/",
   "finalHost": "ordine.mediu.gov.md",
-  "status": null,
+  "status": 403,
   "ok": false,
   "stub": false,
-  "error": "probe: UND_ERR_CONNECT_TIMEOUT",
+  "error": "TimeoutError: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://ordine.mediu.gov.md/\", waiting until \"domcontentloaded\"\n",
   "tls": {
-    "ok": false,
-    "error": "timeout"
+    "ok": true,
+    "error": null,
+    "validTo": "Mar 25 04:52:41 2027 GMT"
   },
-  "headers": {},
+  "headers": {
+    "content-type": "text/html",
+    "strict-transport-security": null,
+    "content-security-policy": null,
+    "x-content-type-options": null,
+    "x-frame-options": null,
+    "referrer-policy": null,
+    "permissions-policy": null
+  },
   "redirects": 0,
   "axe": null,
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 66096
+  "durationMs": 45911
 }

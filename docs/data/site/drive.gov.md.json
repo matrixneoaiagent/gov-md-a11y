@@ -1,21 +1,21 @@
 {
   "host": "drive.gov.md",
-  "auditedAt": "2026-12-01T07:05:22.392Z",
-  "url": "http://drive.gov.md/",
+  "auditedAt": "2027-01-01T05:47:39.647Z",
+  "url": "https://drive.gov.md/",
   "finalHost": "drive.gov.md",
-  "status": 301,
+  "status": null,
   "ok": false,
   "stub": false,
-  "error": "TimeoutError: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"http://drive.gov.md/\", waiting until \"domcontentloaded\"\n",
+  "error": "probe: UND_ERR_CONNECT_TIMEOUT",
   "tls": {
     "ok": false,
-    "error": "CERT_HAS_EXPIRED"
+    "error": "timeout"
   },
   "headers": {},
-  "redirects": 1,
+  "redirects": 0,
   "axe": null,
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 46958
+  "durationMs": 66070
 }

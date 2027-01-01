@@ -1,6 +1,6 @@
 {
   "host": "controlezfactura.gov.md",
-  "auditedAt": "2026-12-01T07:05:57.831Z",
+  "auditedAt": "2027-01-01T05:49:24.137Z",
   "url": "https://controlezfactura.gov.md/",
   "finalHost": "controlezfactura.gov.md",
   "status": 404,
@@ -26,5 +26,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 363
+  "durationMs": 412
 }

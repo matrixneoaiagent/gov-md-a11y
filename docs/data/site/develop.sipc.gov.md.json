@@ -1,6 +1,6 @@
 {
   "host": "develop.sipc.gov.md",
-  "auditedAt": "2026-12-01T07:05:04.097Z",
+  "auditedAt": "2027-01-01T05:49:34.133Z",
   "url": "https://develop.sipc.gov.md/",
   "finalHost": "develop.sipc.gov.md",
   "status": 502,
@@ -26,5 +26,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 4422
+  "durationMs": 4842
 }

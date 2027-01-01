@@ -1,6 +1,6 @@
 {
   "host": "customs.gov.md",
-  "auditedAt": "2026-12-01T07:05:55.670Z",
+  "auditedAt": "2027-01-01T05:49:35.402Z",
   "url": "https://customs.gov.md/ro",
   "finalHost": "customs.gov.md",
   "status": 200,
@@ -24,7 +24,7 @@
   "redirects": 0,
   "axe": {
     "version": "4.14.0",
-    "passes": 25,
+    "passes": 24,
     "incomplete": 2,
     "violations": [
       {
@@ -72,10 +72,11 @@
         "help": "<svg> elements with an img or image role must have alternative text",
         "description": "Ensure <svg> elements with an img, image, graphics-document or graphics-symbol role have accessible text",
         "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/svg-img-alt?application=playwright",
-        "nodes": 2,
+        "nodes": 6,
         "sample": [
-          "svg[aria-labelledby=\":r4:-aria\"]",
-          "svg[aria-labelledby=\":r6:-aria\"]"
+          "svg[aria-labelledby=\":r5:-aria\"]",
+          "svg[aria-labelledby=\":r6:-aria\"]",
+          "svg[aria-labelledby=\":r7:-aria\"]"
         ]
       },
       {
@@ -103,15 +104,15 @@
     "hasViewport": true,
     "hasDescription": true,
     "h1": 0,
-    "nodes": 536,
+    "nodes": 542,
     "links": 76,
     "badLinkText": 0,
     "images": 16,
     "imagesNoAlt": 6,
     "forms": 0,
-    "requests": 56,
-    "transferBytes": 2151135,
-    "domContentLoaded": 1768,
+    "requests": 55,
+    "transferBytes": 1119791,
+    "domContentLoaded": 2350,
     "mobileOverflowPx": 126,
     "consoleErrors": [
       "Failed to load resource: net::ERR_BLOCKED_BY_RESPONSE.NotSameOrigin",
@@ -130,11 +131,11 @@
     "mobile-overflow"
   ],
   "scores": {
-    "a11y": 31,
+    "a11y": 28,
     "security": 60,
     "performance": 100,
     "mobile": 55,
-    "overall": 49
+    "overall": 47
   },
-  "durationMs": 5621
+  "durationMs": 6193
 }

@@ -1,6 +1,6 @@
 {
   "host": "e-servicii.agepi.gov.md",
-  "auditedAt": "2026-12-01T07:05:15.929Z",
+  "auditedAt": "2027-01-01T05:48:39.007Z",
   "url": "https://e-servicii.agepi.gov.md/",
   "finalHost": "e-servicii.agepi.gov.md",
   "status": 200,
@@ -11,16 +11,8 @@
     "ok": false,
     "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
   },
-  "headers": {
-    "content-type": "text/html",
-    "strict-transport-security": null,
-    "content-security-policy": "frame-ancestors 'self'",
-    "x-content-type-options": "nosniff",
-    "x-frame-options": "SAMEORIGIN",
-    "referrer-policy": null,
-    "permissions-policy": null
-  },
-  "redirects": 0,
+  "headers": {},
+  "redirects": 1,
   "axe": {
     "version": "4.14.0",
     "passes": 16,
@@ -96,15 +88,18 @@
     "images": 9,
     "imagesNoAlt": 7,
     "forms": 1,
-    "requests": 43,
-    "transferBytes": 510150,
-    "domContentLoaded": 1317,
+    "requests": 44,
+    "transferBytes": 510148,
+    "domContentLoaded": 1321,
     "mobileOverflowPx": 850,
     "consoleErrors": [
+      "Access to fetch at 'https://va.tawk.to/v1/session/start' from origin 'https://e-servicii.agepi.gov.md' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the reques",
+      "Failed to load resource: net::ERR_FAILED",
       "Access to fetch at 'https://va.tawk.to/v1/session/start' from origin 'https://e-servicii.agepi.gov.md' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the reques",
       "Failed to load resource: net::ERR_FAILED"
     ],
     "failedRequests": [
+      "https://va.tawk.to/v1/session/start (net::ERR_FAILED)",
       "https://va.tawk.to/v1/session/start (net::ERR_FAILED)"
     ]
   },
@@ -117,10 +112,10 @@
   ],
   "scores": {
     "a11y": 41,
-    "security": 10,
+    "security": 0,
     "performance": 100,
     "mobile": 55,
-    "overall": 41
+    "overall": 39
   },
-  "durationMs": 5099
+  "durationMs": 5303
 }

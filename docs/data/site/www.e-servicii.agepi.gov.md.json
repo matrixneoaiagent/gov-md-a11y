@@ -1,6 +1,6 @@
 {
   "host": "www.e-servicii.agepi.gov.md",
-  "auditedAt": "2026-12-01T07:07:08.293Z",
+  "auditedAt": "2027-01-01T05:54:38.103Z",
   "url": "https://www.e-servicii.agepi.gov.md/",
   "finalHost": "www.e-servicii.agepi.gov.md",
   "status": 200,
@@ -11,16 +11,8 @@
     "ok": false,
     "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
   },
-  "headers": {
-    "content-type": "text/html",
-    "strict-transport-security": null,
-    "content-security-policy": "frame-ancestors 'self'",
-    "x-content-type-options": "nosniff",
-    "x-frame-options": "SAMEORIGIN",
-    "referrer-policy": null,
-    "permissions-policy": null
-  },
-  "redirects": 0,
+  "headers": {},
+  "redirects": 1,
   "axe": {
     "version": "4.14.0",
     "passes": 16,
@@ -97,8 +89,8 @@
     "imagesNoAlt": 7,
     "forms": 1,
     "requests": 43,
-    "transferBytes": 510149,
-    "domContentLoaded": 2011,
+    "transferBytes": 510148,
+    "domContentLoaded": 2691,
     "mobileOverflowPx": 850,
     "consoleErrors": [
       "Access to fetch at 'https://va.tawk.to/v1/session/start' from origin 'https://www.e-servicii.agepi.gov.md' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the re",
@@ -117,10 +109,10 @@
   ],
   "scores": {
     "a11y": 41,
-    "security": 10,
+    "security": 0,
     "performance": 100,
     "mobile": 55,
-    "overall": 41
+    "overall": 39
   },
-  "durationMs": 6015
+  "durationMs": 6933
 }

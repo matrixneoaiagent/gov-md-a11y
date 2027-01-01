@@ -1,6 +1,6 @@
 {
   "host": "rezerve.gov.md",
-  "auditedAt": "2026-12-01T07:17:14.783Z",
+  "auditedAt": "2027-01-01T05:50:40.567Z",
   "url": "https://rezerve.gov.md/",
   "finalHost": "rezerve.gov.md",
   "status": null,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 66065
+  "durationMs": 66062
 }

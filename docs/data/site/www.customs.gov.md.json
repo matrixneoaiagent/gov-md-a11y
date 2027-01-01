@@ -1,6 +1,6 @@
 {
   "host": "www.customs.gov.md",
-  "auditedAt": "2026-12-01T07:08:14.549Z",
+  "auditedAt": "2027-01-01T05:52:49.021Z",
   "url": "https://www.customs.gov.md/",
   "finalHost": "www.customs.gov.md",
   "status": 403,
@@ -26,5 +26,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 2987
+  "durationMs": 2785
 }

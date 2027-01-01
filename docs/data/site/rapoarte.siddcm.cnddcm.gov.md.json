@@ -1,6 +1,6 @@
 {
   "host": "rapoarte.siddcm.cnddcm.gov.md",
-  "auditedAt": "2026-12-01T07:07:52.067Z",
+  "auditedAt": "2027-01-01T05:53:07.848Z",
   "url": "https://rapoarte.siddcm.cnddcm.gov.md/",
   "finalHost": "rapoarte.siddcm.cnddcm.gov.md",
   "status": 401,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Jan  2 09:09:16 2027 GMT"
+    "validTo": "Jun 28 12:07:23 2027 GMT"
   },
   "headers": {
     "content-type": "text/html",
@@ -26,5 +26,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 551
+  "durationMs": 690
 }

@@ -1,6 +1,6 @@
 {
   "host": "www.cnapss.gov.md",
-  "auditedAt": "2026-12-01T07:07:07.979Z",
+  "auditedAt": "2027-01-01T05:54:35.799Z",
   "url": "https://www.cnapss.gov.md/",
   "finalHost": "www.cnapss.gov.md",
   "status": 200,
@@ -76,9 +76,9 @@
     "images": 32,
     "imagesNoAlt": 0,
     "forms": 0,
-    "requests": 61,
-    "transferBytes": 2539679,
-    "domContentLoaded": 2105,
+    "requests": 62,
+    "transferBytes": 2543926,
+    "domContentLoaded": 2632,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
@@ -106,5 +106,5 @@
     "mobile": 100,
     "overall": 55
   },
-  "durationMs": 6269
+  "durationMs": 7136
 }

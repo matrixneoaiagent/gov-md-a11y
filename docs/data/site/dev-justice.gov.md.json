@@ -1,11 +1,11 @@
 {
   "host": "dev-justice.gov.md",
-  "auditedAt": "2026-12-01T07:05:16.225Z",
+  "auditedAt": "2027-01-01T05:47:57.878Z",
   "url": "https://dev-justice.gov.md/",
   "finalHost": "dev-justice.gov.md",
   "status": 200,
   "ok": true,
-  "stub": true,
+  "stub": false,
   "error": null,
   "tls": {
     "ok": false,
@@ -15,8 +15,8 @@
   "redirects": 1,
   "axe": {
     "version": "4.14.0",
-    "passes": 15,
-    "incomplete": 2,
+    "passes": 6,
+    "incomplete": 0,
     "violations": [],
     "impactCounts": {
       "critical": 0,
@@ -27,28 +27,27 @@
   },
   "meta": {
     "lang": "en",
-    "title": "Domain Default page",
+    "title": "Un moment, vă rog…",
     "hasViewport": true,
     "hasDescription": false,
-    "h1": 1,
-    "nodes": 93,
-    "links": 16,
+    "h1": 0,
+    "nodes": 34,
+    "links": 0,
     "badLinkText": 0,
-    "images": 3,
+    "images": 0,
     "imagesNoAlt": 0,
     "forms": 0,
-    "requests": 12,
-    "transferBytes": 957,
-    "domContentLoaded": 951,
+    "requests": 2,
+    "transferBytes": 5380,
+    "domContentLoaded": 971,
     "mobileOverflowPx": 0,
     "consoleErrors": [
-      "Failed to load resource: net::ERR_FAILED",
-      "Failed to load resource: net::ERR_FAILED"
+      "Failed to load resource: the server responded with a status of 404 ()"
     ],
     "failedRequests": []
   },
   "flags": [
-    "stub",
+    "no-h1",
     "tls-error"
   ],
   "scores": {
@@ -58,5 +57,5 @@
     "mobile": 100,
     "overall": 75
   },
-  "durationMs": 4901
+  "durationMs": 4694
 }

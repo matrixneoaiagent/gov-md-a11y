@@ -1,6 +1,6 @@
 {
   "host": "www.amdm.gov.md",
-  "auditedAt": "2026-12-01T07:20:32.992Z",
+  "auditedAt": "2027-01-01T05:53:58.789Z",
   "url": "https://www.amdm.gov.md/",
   "finalHost": "www.amdm.gov.md",
   "status": null,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 66087
+  "durationMs": 66094
 }

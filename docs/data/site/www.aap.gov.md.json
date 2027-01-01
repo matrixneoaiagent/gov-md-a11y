@@ -1,6 +1,6 @@
 {
   "host": "www.aap.gov.md",
-  "auditedAt": "2026-12-01T07:08:51.333Z",
+  "auditedAt": "2027-01-01T05:54:36.246Z",
   "url": "http://www.aap.gov.md/",
   "finalHost": "www.aap.gov.md",
   "status": 301,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 46080
+  "durationMs": 47385
 }

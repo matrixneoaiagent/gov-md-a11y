@@ -1,6 +1,6 @@
 {
   "host": "mediere.gov.md",
-  "auditedAt": "2026-12-01T07:05:30.374Z",
+  "auditedAt": "2027-01-01T05:48:53.684Z",
   "url": "https://mediere.gov.md/",
   "finalHost": "mediere.gov.md",
   "status": 200,
@@ -10,14 +10,14 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Jan 20 03:36:51 2027 GMT"
+    "validTo": "Mar 21 03:35:40 2027 GMT"
   },
   "headers": {
     "content-type": "text/html; charset=utf-8",
     "strict-transport-security": null,
     "content-security-policy": null,
     "x-content-type-options": "nosniff",
-    "x-frame-options": null,
+    "x-frame-options": "SAMEORIGIN",
     "referrer-policy": null,
     "permissions-policy": null
   },
@@ -120,8 +120,8 @@
     "imagesNoAlt": 0,
     "forms": 1,
     "requests": 121,
-    "transferBytes": 574353,
-    "domContentLoaded": 1173,
+    "transferBytes": 574349,
+    "domContentLoaded": 1396,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -139,10 +139,10 @@
   ],
   "scores": {
     "a11y": 33,
-    "security": 65,
+    "security": 70,
     "performance": 93,
     "mobile": 100,
-    "overall": 57
+    "overall": 58
   },
-  "durationMs": 5192
+  "durationMs": 5805
 }

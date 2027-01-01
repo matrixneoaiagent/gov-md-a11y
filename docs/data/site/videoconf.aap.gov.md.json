@@ -1,6 +1,6 @@
 {
   "host": "videoconf.aap.gov.md",
-  "auditedAt": "2026-12-01T07:06:14.821Z",
+  "auditedAt": "2027-01-01T05:52:39.674Z",
   "url": "https://videoconf.aap.gov.md/",
   "finalHost": "videoconf.aap.gov.md",
   "status": null,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 66138
+  "durationMs": 66127
 }

@@ -1,6 +1,6 @@
 {
   "host": "bma.migrare.gov.md",
-  "auditedAt": "2026-12-01T07:05:55.003Z",
+  "auditedAt": "2027-01-01T05:48:15.268Z",
   "url": "https://bma.migrare.gov.md/",
   "finalHost": "bma.migrare.gov.md",
   "status": 403,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Jan 15 07:33:38 2027 GMT"
+    "validTo": "Mar 15 17:17:19 2027 GMT"
   },
   "headers": {
     "content-type": "text/html",
@@ -26,5 +26,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 3540
+  "durationMs": 2817
 }

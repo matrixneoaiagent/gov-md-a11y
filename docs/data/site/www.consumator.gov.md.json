@@ -1,8 +1,8 @@
 {
-  "host": "www.resurse-educationale.mec.gov.md",
-  "auditedAt": "2026-12-01T07:27:09.508Z",
-  "url": "https://www.resurse-educationale.mec.gov.md/",
-  "finalHost": "www.resurse-educationale.mec.gov.md",
+  "host": "www.consumator.gov.md",
+  "auditedAt": "2027-01-01T05:59:44.342Z",
+  "url": "https://www.consumator.gov.md/",
+  "finalHost": "www.consumator.gov.md",
   "status": null,
   "ok": false,
   "stub": false,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 66092
+  "durationMs": 66111
 }

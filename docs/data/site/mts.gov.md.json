@@ -1,6 +1,6 @@
 {
   "host": "mts.gov.md",
-  "auditedAt": "2026-12-01T07:09:18.140Z",
+  "auditedAt": "2027-01-01T05:55:20.639Z",
   "url": "https://mts.gov.md/",
   "finalHost": "mts.gov.md",
   "status": 200,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Jan 23 08:53:13 2027 GMT"
+    "validTo": "Mar 24 08:53:20 2027 GMT"
   },
   "headers": {
     "content-type": "text/html; charset=utf-8",
@@ -111,15 +111,15 @@
     "hasViewport": true,
     "hasDescription": false,
     "h1": 1,
-    "nodes": 964,
-    "links": 236,
+    "nodes": 966,
+    "links": 237,
     "badLinkText": 9,
     "images": 54,
     "imagesNoAlt": 1,
     "forms": 1,
     "requests": 194,
-    "transferBytes": 3272405,
-    "domContentLoaded": 1022,
+    "transferBytes": 3334776,
+    "domContentLoaded": 990,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -143,5 +143,5 @@
     "mobile": 100,
     "overall": 59
   },
-  "durationMs": 5334
+  "durationMs": 4788
 }

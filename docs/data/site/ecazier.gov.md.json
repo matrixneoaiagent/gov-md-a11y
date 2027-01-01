@@ -1,6 +1,6 @@
 {
   "host": "ecazier.gov.md",
-  "auditedAt": "2026-12-01T07:05:12.071Z",
+  "auditedAt": "2027-01-01T05:50:41.668Z",
   "url": "https://ecazier.gov.md/",
   "finalHost": "ecazier.gov.md",
   "status": null,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 66117
+  "durationMs": 66078
 }

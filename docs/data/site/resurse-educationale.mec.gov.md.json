@@ -1,6 +1,6 @@
 {
   "host": "resurse-educationale.mec.gov.md",
-  "auditedAt": "2026-12-01T07:05:44.041Z",
+  "auditedAt": "2027-01-01T05:52:17.841Z",
   "url": "https://resurse-educationale.mec.gov.md/login",
   "finalHost": "resurse-educationale.mec.gov.md",
   "status": 200,
@@ -24,34 +24,11 @@
   "redirects": 0,
   "axe": {
     "version": "4.14.0",
-    "passes": 21,
-    "incomplete": 1,
-    "violations": [
-      {
-        "id": "button-name",
-        "impact": "critical",
-        "help": "Buttons must have discernible text",
-        "description": "Ensure buttons have discernible text",
-        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=playwright",
-        "nodes": 1,
-        "sample": [
-          ".MuiIconButton-root"
-        ]
-      },
-      {
-        "id": "image-alt",
-        "impact": "critical",
-        "help": "Images must have alternative text",
-        "description": "Ensure <img> elements have alternative text or a role of none or presentation",
-        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright",
-        "nodes": 1,
-        "sample": [
-          "#logo"
-        ]
-      }
-    ],
+    "passes": 5,
+    "incomplete": 0,
+    "violations": [],
     "impactCounts": {
-      "critical": 2,
+      "critical": 0,
       "serious": 0,
       "moderate": 0,
       "minor": 0
@@ -59,19 +36,19 @@
   },
   "meta": {
     "lang": "ro",
-    "title": "Conectare - CoffeeLMS",
+    "title": "CoffeeLMS",
     "hasViewport": true,
     "hasDescription": false,
     "h1": 0,
-    "nodes": 69,
-    "links": 1,
+    "nodes": 33,
+    "links": 0,
     "badLinkText": 0,
     "images": 1,
     "imagesNoAlt": 1,
-    "forms": 1,
-    "requests": 14,
-    "transferBytes": 2658576,
-    "domContentLoaded": 322,
+    "forms": 0,
+    "requests": 10,
+    "transferBytes": 2634029,
+    "domContentLoaded": 382,
     "mobileOverflowPx": 0,
     "consoleErrors": [
       "Failed to load resource: net::ERR_FAILED",
@@ -81,19 +58,17 @@
       "Failed to load resource: net::ERR_FAILED",
       "Failed to load resource: the server responded with a status of 404 ()"
     ],
-    "failedRequests": [
-      "https://lms.elearning.ro/api/repository/favicon.png (net::ERR_BLOCKED_BY_ORB)"
-    ]
+    "failedRequests": []
   },
   "flags": [
     "no-h1"
   ],
   "scores": {
-    "a11y": 79,
+    "a11y": 100,
     "security": 80,
     "performance": 97,
     "mobile": 100,
-    "overall": 84
+    "overall": 95
   },
-  "durationMs": 4568
+  "durationMs": 4875
 }

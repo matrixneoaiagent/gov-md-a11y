@@ -1,6 +1,6 @@
 {
   "host": "hosting.epermis.border.gov.md",
-  "auditedAt": "2026-12-01T07:05:20.469Z",
+  "auditedAt": "2027-01-01T05:49:01.948Z",
   "url": "https://hosting.epermis.border.gov.md/",
   "finalHost": "hosting.epermis.border.gov.md",
   "status": 200,
@@ -24,94 +24,42 @@
   "redirects": 0,
   "axe": {
     "version": "4.14.0",
-    "passes": 7,
+    "passes": 6,
     "incomplete": 0,
-    "violations": [
-      {
-        "id": "image-alt",
-        "impact": "critical",
-        "help": "Images must have alternative text",
-        "description": "Ensure <img> elements have alternative text or a role of none or presentation",
-        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright",
-        "nodes": 2,
-        "sample": [
-          "center > a[href$=\"control-webpanel.com/\"] > img",
-          "img[width=\"20%\"]"
-        ]
-      },
-      {
-        "id": "link-in-text-block",
-        "impact": "serious",
-        "help": "Links must be distinguishable without relying on color",
-        "description": "Ensure links are distinguished from surrounding text in a way that does not rely on color",
-        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=playwright",
-        "nodes": 2,
-        "sample": [
-          "b:nth-child(4) > p > a[href$=\"control-webpanel.com/\"]",
-          "a[href$=\"whois.domaintools.com\"]"
-        ]
-      },
-      {
-        "id": "link-name",
-        "impact": "serious",
-        "help": "Links must have discernible text",
-        "description": "Ensure links have discernible text",
-        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
-        "nodes": 2,
-        "sample": [
-          "center > a[href$=\"control-webpanel.com/\"]",
-          "p:nth-child(4) > a[href$=\"control-webpanel.com/\"]"
-        ]
-      },
-      {
-        "id": "html-has-lang",
-        "impact": "serious",
-        "help": "<html> element must have a lang attribute",
-        "description": "Ensure every HTML document has a lang attribute",
-        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=playwright",
-        "nodes": 1,
-        "sample": [
-          "html"
-        ]
-      }
-    ],
+    "violations": [],
     "impactCounts": {
-      "critical": 1,
-      "serious": 3,
+      "critical": 0,
+      "serious": 0,
       "moderate": 0,
       "minor": 0
     }
   },
   "meta": {
-    "lang": "",
-    "title": "HTTP Server Test Page powered by CentOS-WebPanel.com",
-    "hasViewport": false,
+    "lang": "en",
+    "title": "Web server",
+    "hasViewport": true,
     "hasDescription": false,
     "h1": 1,
-    "nodes": 56,
-    "links": 4,
+    "nodes": 12,
+    "links": 0,
     "badLinkText": 0,
-    "images": 2,
-    "imagesNoAlt": 2,
+    "images": 0,
+    "imagesNoAlt": 0,
     "forms": 0,
-    "requests": 3,
-    "transferBytes": 2253,
-    "domContentLoaded": 419,
-    "mobileOverflowPx": 24,
+    "requests": 2,
+    "transferBytes": 895,
+    "domContentLoaded": 544,
+    "mobileOverflowPx": 0,
     "consoleErrors": [],
     "failedRequests": []
   },
-  "flags": [
-    "no-lang",
-    "no-viewport",
-    "mobile-overflow"
-  ],
+  "flags": [],
   "scores": {
-    "a11y": 58,
+    "a11y": 100,
     "security": 60,
     "performance": 100,
-    "mobile": 55,
-    "overall": 62
+    "mobile": 100,
+    "overall": 90
   },
-  "durationMs": 3571
+  "durationMs": 3816
 }

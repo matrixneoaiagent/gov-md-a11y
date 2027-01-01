@@ -1,6 +1,6 @@
 {
   "host": "www.avls.mai.gov.md",
-  "auditedAt": "2026-12-01T07:21:39.081Z",
+  "auditedAt": "2027-01-01T05:55:04.883Z",
   "url": "https://www.avls.mai.gov.md/",
   "finalHost": "www.avls.mai.gov.md",
   "status": null,
@@ -17,5 +17,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 66076
+  "durationMs": 66083
 }

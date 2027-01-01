@@ -1,6 +1,6 @@
 {
   "host": "test.ast.gov.md",
-  "auditedAt": "2026-12-01T07:09:41.187Z",
+  "auditedAt": "2027-01-01T05:56:41.898Z",
   "url": "https://test.ast.gov.md/",
   "finalHost": "test.ast.gov.md",
   "status": 403,
@@ -10,7 +10,7 @@
   "tls": {
     "ok": true,
     "error": null,
-    "validTo": "Jan  1 08:54:07 2027 GMT"
+    "validTo": "Mar  2 08:52:45 2027 GMT"
   },
   "headers": {
     "content-type": "text/html",
@@ -26,5 +26,5 @@
   "meta": null,
   "flags": [],
   "scores": null,
-  "durationMs": 45565
+  "durationMs": 45779
 }
